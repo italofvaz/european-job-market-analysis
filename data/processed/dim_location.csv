@@ -34,7 +34,7 @@ loc-9ac1f5681039293a,"Givisiez, Saane",Givisiez,Kanton Freiburg,46.811953,7.1263
 loc-cf9f53f53d6687ad,"Villars-sur-Glâne, Saane",Villars-sur-Glâne,Kanton Freiburg,46.793891,7.126898,ch
 loc-04d55f8d76bc1481,"Bardonnex, Genf",Bardonnex,Kanton Genf,46.161017,6.10626,ch
 loc-547901c272856755,"Bellevue, Genf",Bellevue,Kanton Genf,46.255638,6.155861,ch
-loc-508b00c0579238be,"Carouge, Genf",Carouge,Kanton Genf,46.185719,6.140324,ch
+loc-508b00c0579238be,"Carouge, Genf",Carouge,Kanton Genf,46.19639,6.141138,ch
 loc-3c6e94bc6681ce3d,"Choulex, Genf",Choulex,Kanton Genf,46.220717,6.224729,ch
 loc-ffcecd85186c02eb,"Chêne-Bougeries, Genf",Chêne-Bougeries,Kanton Genf,46.198283,6.166045,ch
 loc-1117e1e8db95a754,Genf,Genf,Kanton Genf,46.206338,6.146335,ch
@@ -455,6 +455,7 @@ loc-d450a384a9dc54f4,"Soltau, Soltau-Fallingbostel (Kreis)",Soltau,Niedersachsen
 loc-314d5f9d60ef25a7,"Stiddien, Braunschweig",Stiddien,Niedersachsen,52.22806,10.45588,de
 loc-1443546304065c0f,"Visselhövede, Rotenburg (Kreis)",Visselhövede,Niedersachsen,52.98581,9.58722,de
 loc-3d0c668d25db3ba5,"Volkmarode, Braunschweig",Volkmarode,Niedersachsen,52.29133,10.60051,de
+loc-f2efa5da431c6808,"Wallenhorst, Osnabrück (Kreis)",Wallenhorst,Niedersachsen,52.34923,8.01356,de
 loc-457f1592a96305bc,"Watenbüttel, Braunschweig",Watenbüttel,Niedersachsen,52.30542,10.46624,de
 loc-cafcbe287f436a9b,"Wolfsburg, Niedersachsen",Wolfsburg,Niedersachsen,52.41453,10.786696,de
 loc-91b11aa5daa7cc03,"Aachen, Aachen (Kreis)",Aachen,Nordrhein-Westfalen,50.773914,6.089788,de
@@ -500,6 +501,7 @@ loc-30de69b876b790ed,"Friedrichstadt, Düsseldorf",Friedrichstadt,Nordrhein-West
 loc-4f0233c78da40ec4,"Frillendorf, Essen",Frillendorf,Nordrhein-Westfalen,51.46284,7.04683,de
 loc-15c22a17fc030264,"Geist, Münster",Geist,Nordrhein-Westfalen,51.9397,7.60952,de
 loc-a9726b63819b8bd6,"Geneicken, Mönchengladbach",Geneicken,Nordrhein-Westfalen,51.18151,6.46079,de
+loc-81c19d77afd16155,"Gnadental, Neuss",Gnadental,Nordrhein-Westfalen,51.1789,6.71328,de
 loc-e4ff5a2117ddf313,"Golzheim, Düsseldorf",Golzheim,Nordrhein-Westfalen,51.24346,6.77216,de
 loc-50520c694498f8b4,"Gremberghoven, Köln",Gremberghoven,Nordrhein-Westfalen,50.90343,7.06065,de
 loc-31da65e6fd1b636b,"Gremmendorf, Münster",Gremmendorf,Nordrhein-Westfalen,51.95368,7.67925,de
@@ -734,7 +736,7 @@ loc-b528bfe7cbf9d6a2,"Elche/Elx, Alicante",Elche/Elx,Comunidad Valenciana,38.267
 loc-a503bbd8dead65d7,"Oliva, Valencia",Oliva,Comunidad Valenciana,38.912189,-0.075681,es
 loc-e6187161390d7bfe,"Paterna, Valencia",Paterna,Comunidad Valenciana,39.502737,-0.442574,es
 loc-aba4d7165ad99fc0,"Valencia, Comunidad Valenciana",Valencia,Comunidad Valenciana,39.4699,-0.3763,es
-loc-de2d9c2b31a49d7c,Valencia,Valencia,Comunidad Valenciana,39.458652,-0.37423,es
+loc-de2d9c2b31a49d7c,Valencia,Valencia,Comunidad Valenciana,39.459142,-0.349047,es
 loc-e0f383e08f7cf73c,"Alcobendas, Madrid",Alcobendas,Comunidad de Madrid,40.541042,-3.632402,es
 loc-0d2a846ea4a721a1,"Alcorcón, Madrid",Alcorcón,Comunidad de Madrid,40.348581,-3.828151,es
 loc-467d537a749b31a5,"Boadilla del Monte, Madrid",Boadilla del Monte,Comunidad de Madrid,40.406701,-3.872969,es
@@ -764,7 +766,7 @@ loc-8b00ec4522496185,"Majadas, Cáceres",Majadas,Extremadura,39.990693,-5.714893
 loc-3a3ce75f7a22fb26,"Mirabel, Cáceres",Mirabel,Extremadura,39.859508,-6.236183,es
 loc-d24f085ad78e8dda,"Zafra, Badajoz",Zafra,Extremadura,38.426179,-6.419306,es
 loc-977b0055becf37cb,A Coruña,A Coruña,Galicia,43.380758,-8.402597,es
-loc-ba39c233f8ebc7bd,"A Coruña, Galicia",A Coruña,Galicia,,,es
+loc-ba39c233f8ebc7bd,"A Coruña, Galicia",A Coruña,Galicia,43.3623,-8.4115,es
 loc-95aef74ae06b3b0c,"Arteixo, A Coruña",Arteixo,Galicia,43.304594,-8.508275,es
 loc-4deac2e22d818332,"Galicia, España",Galicia,Galicia,42.5751,-8.1339,es
 loc-3a2fe3389b6f9fe1,"Lousame, A Coruña",Lousame,Galicia,42.785363,-8.865243,es
@@ -851,6 +853,7 @@ loc-2c3e49b9a0398383,"Lincolnshire, East Midlands",Lincolnshire,East Midlands,53
 loc-c0d27de5978b9a95,"Little Oakley, Corby",Little Oakley,East Midlands,52.495418,-0.682204,gb
 loc-84fa4f142c2401a6,"Littleover, Derby",Littleover,East Midlands,52.910347,-1.513825,gb
 loc-f9f5d9de6edd17af,"Loughborough, Leicestershire",Loughborough,East Midlands,52.770802,-1.20435,gb
+loc-da270688a8a35501,"Mansfield, Nottinghamshire",Mansfield,East Midlands,53.143902,-1.1991,gb
 loc-6010ae9f4f258488,"Mansfield Woodhouse, Mansfield",Mansfield Woodhouse,East Midlands,53.144079,-1.197067,gb
 loc-b7d9703210389521,"Marehay, Ripley",Marehay,East Midlands,53.026571,-1.414354,gb
 loc-89132046a853583d,"New Ollerton, Newark",New Ollerton,East Midlands,53.214001,-1.00655,gb
@@ -1065,6 +1068,7 @@ loc-4b105651c50f96ff,"Kingston Upon Thames, South West London",Kingston Upon Tha
 loc-1293e849ce66ebde,"Knightsbridge, South West London",Knightsbridge,London,51.500121,-0.161665,gb
 loc-7068b6b558197a22,"Lea Bridge, East London",Lea Bridge,London,51.569302,-0.027842,gb
 loc-2e52c7f8c9afcb91,"Leamouth, East London",Leamouth,London,51.501571,0.005531,gb
+loc-87571b25a7a8f720,"Lewisham, South East London",Lewisham,London,51.457447,-0.013159,gb
 loc-5ab3922e0812c356,"Leyton, East London",Leyton,London,51.560212,-0.011886,gb
 loc-6832699ee5d1be26,"Liverpool Street, Central London",Liverpool Street,London,51.515503,-0.08263,gb
 loc-a297889e3d16bdb9,"London, UK",London,London,51.503378,-0.139134,gb
@@ -1101,6 +1105,7 @@ loc-a09a58c913df1b20,"South Wimbledon, South West London",South Wimbledon,London
 loc-db7fbd04978a779e,"Southgate, North London",Southgate,London,51.633528,-0.126711,gb
 loc-5ca07b75e0911779,"Southwark, South East London",Southwark,London,51.506065,-0.084722,gb
 loc-0cb97658329bc401,"Spitalfields, East London",Spitalfields,London,51.52019,-0.077975,gb
+loc-c2091f9bc3642ac4,"St John's Wood, North West London",St John's Wood,London,51.518663,-0.174871,gb
 loc-eaf19fc3739a85db,"St Lukes, Central London",St Lukes,London,51.52727,-0.089124,gb
 loc-ca8ba0418cc5f90e,"St Paul's, Central London",St Paul's,London,51.514278,-0.093838,gb
 loc-11963168b64933cc,"St. Mary Cray, Orpington",St. Mary Cray,London,51.375941,0.101985,gb
@@ -1158,6 +1163,7 @@ loc-ba0ba23664dcec7e,"Prestwick, Newcastle Upon Tyne",Prestwick,North East Engla
 loc-4c9d8ddc63159bce,"Shieldfield, Newcastle Upon Tyne",Shieldfield,North East England,54.969452,-1.60807,gb
 loc-f0a4ef3042f47a8d,"Shilbottle, Alnwick",Shilbottle,North East England,55.397702,-1.692059,gb
 loc-dc858b926043cea0,"South Shields, Tyne & Wear",South Shields,North East England,54.995193,-1.427677,gb
+loc-a23cbe1b7f323133,"Spennymoor, County Durham",Spennymoor,North East England,54.695301,-1.60887,gb
 loc-48bb810148269480,"Spital Tongues, Newcastle Upon Tyne",Spital Tongues,North East England,54.979755,-1.61811,gb
 loc-49b95f23f5c716f4,"Sunderland, Tyne & Wear",Sunderland,North East England,54.8993,-1.411795,gb
 loc-0eafe044ebf98e8e,"The Headland, Hartlepool",The Headland,North East England,54.684275,-1.214096,gb
@@ -1208,6 +1214,7 @@ loc-761fb68828166fa8,"Hazel Grove, Stockport",Hazel Grove,North West England,53.
 loc-48ece74a4de9ab91,"Healey, Rochdale",Healey,North West England,53.602664,-2.163621,gb
 loc-8ce4775c1bbac758,"Heap, Bury",Heap,North West England,53.59166,-2.261281,gb
 loc-f56e910615c62660,"Heapey, Chorley",Heapey,North West England,53.667207,-2.612378,gb
+loc-b03f94480e038d9b,"Heaton Chapel, Stockport",Heaton Chapel,North West England,53.406362,-2.159888,gb
 loc-cd4400730bc821bf,"Heyside, Royton",Heyside,North West England,53.541497,-2.099827,gb
 loc-4d69c9975a93f432,"Higher Ferry, Chester",Higher Ferry,North West England,53.20161,-2.90765,gb
 loc-522710e0fdce65ca,"Hulme, Manchester",Hulme,North West England,53.48013,-2.245526,gb
@@ -1329,6 +1336,7 @@ loc-de599fed3a258716,"Holytown, Motherwell",Holytown,Scotland,55.834245,-3.98015
 loc-89690db933adb06c,"Irvine, North Ayrshire",Irvine,Scotland,55.615601,-4.66488,gb
 loc-e6e6c1e2b31079e6,"Larbert, Falkirk County",Larbert,Scotland,56.024899,-3.82828,gb
 loc-0e15768bde7cd310,"Leachkin, Inverness",Leachkin,Scotland,57.471199,-4.2751,gb
+loc-ec519601fe477d92,"Leith, Edinburgh",Leith,Scotland,55.976756,-3.173158,gb
 loc-505c4f3f418d1d49,"Motherwell, North Lanarkshire",Motherwell,Scotland,55.789101,-3.99546,gb
 loc-06d042651fa10eca,"New Stevenston, Motherwell",New Stevenston,Scotland,55.791931,-3.987113,gb
 loc-8846105994968f19,"Newbattle, Dalkeith",Newbattle,Scotland,55.892262,-3.057573,gb
@@ -1354,6 +1362,7 @@ loc-1f6957e76ed4ba75,"Aylesford, Kent",Aylesford,South East England,51.303501,0.
 loc-c8e30500c86f93ac,"Badgemore, Henley-On-Thames",Badgemore,South East England,51.544614,-0.924816,gb
 loc-5d8a49b4e35dfa25,"Basingstoke, Hampshire",Basingstoke,South East England,51.262501,-1.08402,gb
 loc-05bde63a9c6aaed7,"Berkshire, South East England",Berkshire,South East England,51.452002,-0.937789,gb
+loc-bb4e73e99ff536e0,"Bexhill-On-Sea, East Sussex",Bexhill-On-Sea,South East England,50.849899,0.470544,gb
 loc-f28129d15832a845,"Bexley, Kent",Bexley,South East England,51.441399,0.14861,gb
 loc-3b60e4b7bbd71a0c,"Bexleyheath, Kent",Bexleyheath,South East England,51.462799,0.139205,gb
 loc-22c923789141bc46,"Bicester, Oxfordshire",Bicester,South East England,51.902,-1.15422,gb
@@ -1402,6 +1411,7 @@ loc-cc7969eff68a66fc,"Ditton, Aylesford",Ditton,South East England,51.299165,0.4
 loc-b1b61cf9da60193a,"Earlswood, Redhill",Earlswood,South East England,51.244304,-0.167843,gb
 loc-9973f7412e6183d1,"East Sussex, South East England",East Sussex,South East England,50.926542,0.239511,gb
 loc-9b144e31c8892389,"Eastbourne, East Sussex",Eastbourne,South East England,50.766899,0.284804,gb
+loc-60501218160b80b6,"Eastleigh, Hampshire",Eastleigh,South East England,50.9879,-1.3741,gb
 loc-5425db2703e3200f,"Eastry, Sandwich",Eastry,South East England,51.24723,1.307829,gb
 loc-ad3ba1666b773227,"Eddington, Hungerford",Eddington,South East England,51.412354,-1.51148,gb
 loc-ed8bbf09a1469290,"Emberton, Olney",Emberton,South East England,52.1523,-0.70313,gb
@@ -1424,6 +1434,7 @@ loc-8cfb9446f70f8573,"Hampton Poyle, Kidlington",Hampton Poyle,South East Englan
 loc-fc44c5b3530a1372,"Hartwell, Aylesbury",Hartwell,South East England,51.797308,-0.819402,gb
 loc-76f9cea1583f2a43,"Harwell Intnl Business Centre, Didcot",Harwell Intnl Business Centre,South East England,51.594281,-1.2898,gb
 loc-e3bd20ece57b5f48,"Hastings, East Sussex",Hastings,South East England,50.855301,0.572475,gb
+loc-d2882ebfcc398d30,"Haywards Heath, West Sussex",Haywards Heath,South East England,50.997299,-0.103108,gb
 loc-4827acc98868beed,"Hedge End, Southampton",Hedge End,South East England,50.919047,-1.291589,gb
 loc-76a040d50ca78baa,"Henley-On-Thames, Oxfordshire",Henley-On-Thames,South East England,51.537498,-0.904635,gb
 loc-ff80e3bcdbd80c89,"High Wycombe, Buckinghamshire",High Wycombe,South East England,51.628799,-0.749466,gb
@@ -1703,7 +1714,7 @@ loc-62dcfe3750d14087,"Hockley, Birmingham",Hockley,West Midlands,52.484226,-1.90
 loc-512669f21870f24e,"Hyde Lea, Stafford",Hyde Lea,West Midlands,52.806101,-2.115545,gb
 loc-5069f1608ba05214,"Kingfisher Shopping Centre, Redditch",Kingfisher Shopping Centre,West Midlands,52.30886,-1.940685,gb
 loc-7fb338256e1c1fad,"Kings Norton, Birmingham",Kings Norton,West Midlands,52.413133,-1.933445,gb
-loc-10fbc1318f91b6da,"Ladywood, Birmingham",Ladywood,West Midlands,52.474397,-1.914671,gb
+loc-10fbc1318f91b6da,"Ladywood, Birmingham",Ladywood,West Midlands,52.480582,-1.903188,gb
 loc-c0d9c58817a4b589,"Leamington Spa, Warwickshire",Leamington Spa,West Midlands,52.292,-1.53579,gb
 loc-45fddd006796cdcf,"Lichfield, Staffordshire",Lichfield,West Midlands,52.683601,-1.82236,gb
 loc-2c5780f3e8aa4afc,"Lillington, Leamington Spa",Lillington,West Midlands,52.289377,-1.534957,gb
