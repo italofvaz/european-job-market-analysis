@@ -55,6 +55,7 @@ loc-b07cd02c8ef55a1a,"Sursee, Kanton Luzern",Sursee,Kanton Luzern,47.24386,8.083
 loc-41e993236e836746,"Kanton Neuenburg, Schweiz",Kanton Neuenburg,Kanton Neuenburg,,,ch
 loc-e2ca39ff2492d154,"La Sagne, Neuenburg",La Sagne,Kanton Neuenburg,47.049328,6.788867,ch
 loc-536934b08c0d2b91,Neuenburg,Neuenburg,Kanton Neuenburg,46.993036,6.928675,ch
+loc-24a2afa74233938b,"Oberdorf, Nidwalden",Oberdorf,Kanton Nidwalden,46.957901,8.38588,ch
 loc-3641eb4d52246b97,"Obwalden, Kanton Obwalden",Obwalden,Kanton Obwalden,47.047638,8.27431,ch
 loc-80cc19bf4372287c,Schaffhausen,Schaffhausen,Kanton Schaffhausen,47.703581,8.635858,ch
 loc-65a563eeca501ef4,Einsiedeln,Einsiedeln,Kanton Schwyz,47.114379,8.776892,ch
@@ -357,6 +358,7 @@ loc-03e0b6c16b5af03c,"Bad Homburg, Hochtaunuskreis",Bad Homburg,Hessen,50.228422
 loc-58a99fe020b30835,"Bad Homburg vor der Höhe, Hochtaunuskreis",Bad Homburg vor der Höhe,Hessen,50.21936,8.63966,de
 loc-8525877dd8bb1860,"Bahnhofsviertel, Frankfurt am Main",Bahnhofsviertel,Hessen,50.10656,8.67167,de
 loc-8f6a30c40744c5b3,"Battenberg (Eder), Waldeck-Frankenberg (Kreis)",Battenberg (Eder),Hessen,51.02637,8.67311,de
+loc-e60f7c6b51ddf39d,"Bergen-Enkheim, Frankfurt am Main",Bergen-Enkheim,Hessen,50.15474,8.74872,de
 loc-00e1fe50fa7c72e5,"Bettenhausen, Kassel",Bettenhausen,Hessen,51.30435,9.53624,de
 loc-7cfd15b313543570,"Biebertal, Gießen (Kreis)",Biebertal,Hessen,50.62602,8.58246,de
 loc-dd8e395ca473ce36,"Biebrich, Wiesbaden",Biebrich,Hessen,50.04485,8.24105,de
@@ -589,6 +591,7 @@ loc-e93d8eaa0a6666a2,"Trier, Rheinland-Pfalz",Trier,Rheinland-Pfalz,49.754724,6.
 loc-a65ec9a552b2c48f,"Worms, Rheinland-Pfalz",Worms,Rheinland-Pfalz,49.643649,8.323016,de
 loc-8910cbeabbede447,"Bübingen, Saarbrücken",Bübingen,Saarland,49.17851,7.03292,de
 loc-e402a98753390c72,"Illingen, Neunkirchen (Kreis)",Illingen,Saarland,49.37779,7.05016,de
+loc-efea716e2f971fd7,"Malstatt, Saarbrücken",Malstatt,Saarland,49.253,6.96191,de
 loc-130c49ba29f12150,"Merzig, Merzig-Wadern (Kreis)",Merzig,Saarland,49.44205,6.63566,de
 loc-ad4315313ff438f2,"Saarbrücken, Regionalverband Saarbrücken (Kreis)",Saarbrücken,Saarland,49.232146,7.013165,de
 loc-c830d98a79eaf843,"Saarlouis, Saarlouis (Kreis)",Saarlouis,Saarland,49.31568,6.75035,de
@@ -733,10 +736,10 @@ loc-40bcb89cc7fb0096,"Alicante/Alacant, Alicante",Alicante/Alacant,Comunidad Val
 loc-20f3dbb2e579b526,"Almussafes, Valencia",Almussafes,Comunidad Valenciana,,,es
 loc-dd4b89fd63c4e379,"Comunidad Valenciana, España",Comunidad Valenciana,Comunidad Valenciana,39.484,-0.7533,es
 loc-b528bfe7cbf9d6a2,"Elche/Elx, Alicante",Elche/Elx,Comunidad Valenciana,38.267175,-0.698028,es
-loc-a503bbd8dead65d7,"Oliva, Valencia",Oliva,Comunidad Valenciana,38.912189,-0.075681,es
+loc-a503bbd8dead65d7,"Oliva, Valencia",Oliva,Comunidad Valenciana,38.922218,-0.120375,es
 loc-e6187161390d7bfe,"Paterna, Valencia",Paterna,Comunidad Valenciana,39.502737,-0.442574,es
 loc-aba4d7165ad99fc0,"Valencia, Comunidad Valenciana",Valencia,Comunidad Valenciana,39.4699,-0.3763,es
-loc-de2d9c2b31a49d7c,Valencia,Valencia,Comunidad Valenciana,39.459142,-0.349047,es
+loc-de2d9c2b31a49d7c,Valencia,Valencia,Comunidad Valenciana,39.458652,-0.37423,es
 loc-e0f383e08f7cf73c,"Alcobendas, Madrid",Alcobendas,Comunidad de Madrid,40.541042,-3.632402,es
 loc-0d2a846ea4a721a1,"Alcorcón, Madrid",Alcorcón,Comunidad de Madrid,40.348581,-3.828151,es
 loc-467d537a749b31a5,"Boadilla del Monte, Madrid",Boadilla del Monte,Comunidad de Madrid,40.406701,-3.872969,es
@@ -872,6 +875,7 @@ loc-63d8ffce014ef674,"Shirebrook, Mansfield",Shirebrook,East Midlands,53.203098,
 loc-14435501b114f5f7,"Silverstone, Towcester",Silverstone,East Midlands,52.091702,-1.02614,gb
 loc-04a8b3b3f4b0623c,"Sneinton, Nottingham",Sneinton,East Midlands,52.949302,-1.138673,gb
 loc-3a025989a158f3d1,"Somercotes, Alfreton",Somercotes,East Midlands,53.090109,-1.355602,gb
+loc-1803d01978d5dc86,"Spinney Hill, Northampton",Spinney Hill,East Midlands,52.273871,-0.875464,gb
 loc-3450d088bafd4b6d,"Spondon, Derby",Spondon,East Midlands,52.920359,-1.404677,gb
 loc-1d3fbaa1234d6f7f,"St. Martins, Stamford",St. Martins,East Midlands,52.652007,-0.471352,gb
 loc-cf4076d5ca98f6d7,"Stenigot, Louth",Stenigot,East Midlands,53.307263,-0.115886,gb
@@ -982,6 +986,7 @@ loc-8c1d6cb02f0593eb,"Thorpe St. Andrew, Norwich",Thorpe St. Andrew,Eastern Engl
 loc-225e3fb1ebef153b,"Tring, Hertfordshire",Tring,Eastern England,51.794701,-0.658138,gb
 loc-774e7a3351b20c95,"Walkern, Hertfordshire",Walkern,Eastern England,51.928454,-0.150399,gb
 loc-61468da750b5df9d,"Watford, Hertfordshire",Watford,Eastern England,51.6549,-0.398203,gb
+loc-8e5cc38ce3b3ac5a,"Welwyn, Hertfordshire",Welwyn,Eastern England,51.801701,-0.20853,gb
 loc-8a26809e85ba404f,"Welwyn Garden City, Hertfordshire",Welwyn Garden City,Eastern England,51.841806,-0.219628,gb
 loc-12142661e5ab3d21,"West Pottergate, Norwich",West Pottergate,Eastern England,52.640771,1.259946,gb
 loc-a3b528e90704a34c,"Westerfield, Ipswich",Westerfield,Eastern England,52.057724,1.152397,gb
@@ -1021,7 +1026,7 @@ loc-50a56381b25806de,"Catford, South East London",Catford,London,51.445076,-0.02
 loc-d8e26ea776cd413b,"Central London, London",Central London,London,51.51985,-0.11126,gb
 loc-a9ab92e3b86c4ecc,"Charing Cross, Central London",Charing Cross,London,51.507189,-0.126998,gb
 loc-1a4edbc5ee7cceb0,"Chelsea, South West London",Chelsea,London,51.484261,-0.181459,gb
-loc-7df64fe09dcbee5c,"Chiswick, West London",Chiswick,London,51.491244,-0.263832,gb
+loc-7df64fe09dcbee5c,"Chiswick, West London",Chiswick,London,51.4925,-0.258525,gb
 loc-ca6da43c43b6842a,"Clapham Junction, South West London",Clapham Junction,London,51.465,-0.170524,gb
 loc-448750601ae96b69,"Clerkenwell, Central London",Clerkenwell,London,51.526556,-0.100571,gb
 loc-3bbb60ca17efdc65,"Colindale, North West London",Colindale,London,51.594757,-0.254103,gb
@@ -1160,7 +1165,7 @@ loc-a9ab0e18681aeae6,"North Gosforth, Newcastle Upon Tyne",North Gosforth,North 
 loc-c51b8778c0150654,"Northumberland, North East England",Northumberland,North East England,55.251489,-1.91442,gb
 loc-3cf00cc542c71e5e,"Percy Main, North Shields",Percy Main,North East England,55.000702,-1.47609,gb
 loc-ba0ba23664dcec7e,"Prestwick, Newcastle Upon Tyne",Prestwick,North East England,55.046799,-1.70729,gb
-loc-4c9d8ddc63159bce,"Shieldfield, Newcastle Upon Tyne",Shieldfield,North East England,54.969452,-1.60807,gb
+loc-4c9d8ddc63159bce,"Shieldfield, Newcastle Upon Tyne",Shieldfield,North East England,54.977058,-1.612058,gb
 loc-f0a4ef3042f47a8d,"Shilbottle, Alnwick",Shilbottle,North East England,55.397702,-1.692059,gb
 loc-dc858b926043cea0,"South Shields, Tyne & Wear",South Shields,North East England,54.995193,-1.427677,gb
 loc-a23cbe1b7f323133,"Spennymoor, County Durham",Spennymoor,North East England,54.695301,-1.60887,gb
@@ -1772,7 +1777,7 @@ loc-e60f1a8a63653e83,"West Bromwich, West Midlands",West Bromwich,West Midlands,
 loc-e4fd9bc4111f4188,"West Midlands, UK",West Midlands,West Midlands,52.509745,-2.355658,gb
 loc-9b59e38c334d29ee,"Wishaw, Sutton Coldfield",Wishaw,West Midlands,52.55475,-1.733617,gb
 loc-e639b751c366ec6f,"Wolverhampton, West Midlands",Wolverhampton,West Midlands,52.585701,-2.12925,gb
-loc-ce9160ba8a2b773c,"Woodloes Park, Warwick",Woodloes Park,West Midlands,52.286513,-1.581811,gb
+loc-ce9160ba8a2b773c,"Woodloes Park, Warwick",Woodloes Park,West Midlands,52.292446,-1.605068,gb
 loc-336e83eed7f857bb,"Worcester, Worcestershire",Worcester,West Midlands,52.192001,-2.22353,gb
 loc-f6a916dfd13a2321,"Worcestershire, West Midlands",Worcestershire,West Midlands,52.22285,-2.183016,gb
 loc-f1f53161c9b2d8f0,"Allerthorpe, York",Allerthorpe,Yorkshire And The Humber,53.923684,-0.810804,gb
