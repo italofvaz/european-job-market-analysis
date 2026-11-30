@@ -120,7 +120,7 @@ loc-d46afe8ed980f914,"Wallisellen, Bülach",Wallisellen,Kanton Zürich,47.413463
 loc-160f4c45ee0f9b75,"Winterthur, Kanton Zürich",Winterthur,Kanton Zürich,47.59869,8.77916,ch
 loc-c93426854cf1be59,Winterthur,Winterthur,Kanton Zürich,47.501258,8.72733,ch
 loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.557083,ch
-loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.372219,8.541973,ch
+loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.374173,8.523767,ch
 loc-e81b5fe7ffa508f6,Schweiz,,,47.372219,8.541973,ch
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
@@ -223,6 +223,7 @@ loc-8162276a3cda8c6d,"Bad Tölz, Bad Tölz-Wolfratshausen (Kreis)",Bad Tölz,Bay
 loc-875c1411fbea1663,"Bamberg, Bamberg (Kreis)",Bamberg,Bayern,49.898005,10.884888,de
 loc-cb560402300095f0,"Berg am Laim, München",Berg am Laim,Bayern,48.127,11.62959,de
 loc-f71cb018c727faae,"Bergkirchen, Dachau (Kreis)",Bergkirchen,Bayern,48.25415,11.36458,de
+loc-a2a0aec8bcc9e3a3,"Bogenhausen, München",Bogenhausen,Bayern,48.1475,11.62828,de
 loc-c54362c311f6258e,"Brandlberg-Keilberg, Regensburg",Brandlberg-Keilberg,Bayern,49.04105,12.13714,de
 loc-e48cada6e904ce5e,"Brannenburg, Rosenheim (Kreis)",Brannenburg,Bayern,47.7393,12.09176,de
 loc-6b2586243fd9edd2,"Burghausen, Altötting (Kreis)",Burghausen,Bayern,48.17244,12.83048,de
@@ -401,6 +402,7 @@ loc-0d13d7378b462882,"Rheingau-Taunus-Kreis, Hessen",Rheingau-Taunus-Kreis,Hesse
 loc-fb0af3b53bf0b2f1,"Rüsselsheim, Groß-Gerau (Kreis)",Rüsselsheim,Hessen,49.99487,8.41086,de
 loc-75ce4a158ac3ad9d,"Sachsenhausen, Frankfurt am Main",Sachsenhausen,Hessen,50.10198,8.69569,de
 loc-d0522caa7cac6c6f,"Seligenstadt, Offenbach (Kreis)",Seligenstadt,Hessen,50.04337,8.97556,de
+loc-d52e79560df7f530,"Sennhütte, Fulda (Kreis)",Sennhütte,Hessen,50.79947,9.60739,de
 loc-fda090e7a11c63ad,"Sindlingen, Frankfurt am Main",Sindlingen,Hessen,50.08395,8.51537,de
 loc-020b5ffda9b8fc93,"Sonnenberg, Wiesbaden",Sonnenberg,Hessen,50.08407,8.23838,de
 loc-7bdfb7bf69fed03a,"Steinau an der Straße, Main-Kinzig-Kreis",Steinau an der Straße,Hessen,50.31392,9.46457,de
@@ -446,6 +448,7 @@ loc-82f77d96c94844b0,"Isernhagen-Süd, Hannover",Isernhagen-Süd,Niedersachsen,5
 loc-36bddd83ea520f9a,"Langenhagen, Region Hannover (Kreis)",Langenhagen,Niedersachsen,52.44731,9.73965,de
 loc-6f2bef0316f4530a,"Lemwerder, Wesermarsch (Kreis)",Lemwerder,Niedersachsen,53.16025,8.6111,de
 loc-bbd40ae5ae366a6e,"Linden-Süd, Hannover",Linden-Süd,Niedersachsen,52.36232,9.71647,de
+loc-88f3e4d8d0575893,"List, Hannover",List,Niedersachsen,52.39516,9.74445,de
 loc-78ea90ff6aa7ab22,"Mitte, Hannover",Mitte,Niedersachsen,52.37685,9.7368,de
 loc-35cd28b954bdc50a,"Mühlenberg, Hannover",Mühlenberg,Niedersachsen,52.34589,9.68893,de
 loc-4bcca900ef6dd364,"Osnabrück, Osnabrück (Kreis)",Osnabrück,Niedersachsen,52.274227,8.055137,de
@@ -539,6 +542,7 @@ loc-48233bc9ed563627,"Mönchengladbach, Nordrhein-Westfalen",Mönchengladbach,No
 loc-5b87b72b927e894c,"Mülheim, Köln",Mülheim,Nordrhein-Westfalen,50.96313,7.00488,de
 loc-d3e6c967c2ced1a1,"Mülheim an der Ruhr, Nordrhein-Westfalen",Mülheim an der Ruhr,Nordrhein-Westfalen,51.432764,6.947305,de
 loc-936f3362bc10592e,"Münster, Nordrhein-Westfalen",Münster,Nordrhein-Westfalen,51.955292,7.621504,de
+loc-282cf279302a74b6,"Neuss, Rhein-Kreis Neuss",Neuss,Nordrhein-Westfalen,51.175121,6.684807,de
 loc-bcdd6a37878e288f,"Nordlünen, Lünen",Nordlünen,Nordrhein-Westfalen,51.62931,7.52301,de
 loc-24c8f08867b36192,"Nordrhein-Westfalen, Deutschland",Nordrhein-Westfalen,Nordrhein-Westfalen,51.406213,7.331769,de
 loc-563941dd484a5227,"Oberhausen, Nordrhein-Westfalen",Oberhausen,Nordrhein-Westfalen,51.497588,6.856883,de
@@ -666,6 +670,7 @@ loc-f8032bc9afec0660,"Torremolinos, Málaga",Torremolinos,Andalucía,36.622554,-
 loc-04a35ad0bf6f2e05,"Cariñena, Zaragoza",Cariñena,Aragón,41.33817,-1.223271,es
 loc-475f128e0f676946,"Zaragoza, Aragón",Zaragoza,Aragón,41.6488,-0.8891,es
 loc-d9f44c7bc36526ad,Zaragoza,Zaragoza,Aragón,41.652134,-0.880943,es
+loc-2bec295e906114f4,"Camargo, Cantabria",Camargo,Cantabria,43.406667,-3.883333,es
 loc-98a66a08d1e178a5,"Las Rozas de Valdearroyo, Cantabria",Las Rozas de Valdearroyo,Cantabria,42.972351,-4.03187,es
 loc-2486008f68ab001d,"Santa Cruz de Bezana, Cantabria",Santa Cruz de Bezana,Cantabria,43.452793,-3.865101,es
 loc-afd117d7f7a63017,"Santander, Cantabria",Santander,Cantabria,43.465115,-3.808676,es
@@ -728,6 +733,7 @@ loc-3a5badbc6ffb95ca,"Tordera, Barcelona",Tordera,Cataluña,41.697204,2.717846,e
 loc-acb1f3916e0f4afe,"Vic, Barcelona",Vic,Cataluña,41.930437,2.254434,es
 loc-002a2391513557cc,"Viladecans, Barcelona",Viladecans,Cataluña,41.317325,2.018247,es
 loc-9f65499d77400c16,"Burlada/Burlata, Navarra",Burlada/Burlata,Comunidad Foral de Navarra,42.815597,-1.60822,es
+loc-4b7c57903346fddc,"Puente la Reina/Gares, Navarra",Puente la Reina/Gares,Comunidad Foral de Navarra,,,es
 loc-62664e1e872a03a9,"Tudela, Navarra",Tudela,Comunidad Foral de Navarra,42.063464,-1.605781,es
 loc-1e4d7fede27b07f3,"Albuixech, Valencia",Albuixech,Comunidad Valenciana,39.544825,-0.324844,es
 loc-7ee781cd7dbc5a21,"Alcoy/Alcoi, Alicante",Alcoy/Alcoi,Comunidad Valenciana,38.698552,-0.477191,es
@@ -994,6 +1000,7 @@ loc-78fe7cfcc373db35,"Wherstead, Ipswich",Wherstead,Eastern England,52.052848,1.
 loc-a289a3ba81d63ec7,"White Roding, Dunmow",White Roding,Eastern England,51.803347,0.266943,gb
 loc-ad475157accf7093,"Whitton Leyer, Bramford",Whitton Leyer,Eastern England,52.0815,1.116031,gb
 loc-4c37a1ccb2858dd6,"Wickford, Essex",Wickford,Eastern England,51.6106,0.523168,gb
+loc-51e3d752dbf78fb1,"Wickham Bishops, Witham",Wickham Bishops,Eastern England,51.796858,0.65023,gb
 loc-95485e521e8445bd,"Willows Green, Chelmsford",Willows Green,Eastern England,51.734788,0.472396,gb
 loc-6a51723ee391363d,"Witham, Essex",Witham,Eastern England,51.798401,0.638568,gb
 loc-8af4c2013f126ba6,"Woodside, Luton",Woodside,Eastern England,51.874788,-0.426385,gb
@@ -1600,6 +1607,7 @@ loc-72d9bc2a9879845a,"Oxenhall, Newent",Oxenhall,South West England,51.941739,-2
 loc-37ac10ad631d6eb5,"Parkstone, Poole",Parkstone,South West England,50.72522,-1.944877,gb
 loc-442bca5438b2fbb7,"Parrett Works, Martock",Parrett Works,South West England,50.964906,-2.79002,gb
 loc-6b0aa4e3b0eb956d,"Patchway, Bristol",Patchway,South West England,51.538854,-2.576186,gb
+loc-d39739b4c189b46e,"Patterdown, Chippenham",Patterdown,South West England,51.450596,-2.12737,gb
 loc-b0891e15466a977d,"Pillaton, Saltash",Pillaton,South West England,50.470617,-4.301132,gb
 loc-8868b3ce5062aa2f,"Plymouth, South West England",Plymouth,South West England,50.370399,-4.14265,gb
 loc-0c9b16d26e7a3ec0,"Poole, Dorset",Poole,South West England,50.719398,-1.98113,gb
@@ -1648,6 +1656,7 @@ loc-2c85c5ab4c6cc8b9,"Caerphilly, Caerphilly County",Caerphilly,Wales,51.578602,
 loc-71830656f078ed82,"Cardiff, Cardiff County",Cardiff,Wales,51.4813,-3.1805,gb
 loc-b7fe6e1b29ec9c0f,"Cardiff County, Wales",Cardiff County,Wales,51.5078,-3.210445,gb
 loc-54d411e2a81b0fa4,"Carmarthenshire, Wales",Carmarthenshire,Wales,51.874401,-4.214381,gb
+loc-b8c7a79a4f2ffe2b,"Conwy, Conwy County",Conwy,Wales,53.2817,-3.82844,gb
 loc-7cfd04503a4fadc1,"Cwmoody, Pontypool",Cwmoody,Wales,51.718431,-2.997468,gb
 loc-957e9fec31996e25,"Deeside, Flintshire",Deeside,Wales,53.202702,-3.03035,gb
 loc-fc8c18ad6c746770,"Grangetown, Cardiff",Grangetown,Wales,51.475306,-3.176029,gb
