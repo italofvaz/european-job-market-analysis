@@ -48,7 +48,7 @@ loc-02d40e2ec3efbb4b,"Zizers, Landquart",Zizers,Kanton Graubünden,46.936766,9.5
 loc-c8ca7c21ece557e9,"Le Noirmont, Franches-Montagnes",Le Noirmont,Kanton Jura,47.224053,6.956338,ch
 loc-a1fed004b505e331,"Dagmersellen, Willisau",Dagmersellen,Kanton Luzern,47.216902,7.984184,ch
 loc-8ab3342dc355b85b,"Emmen, Hochdorf",Emmen,Kanton Luzern,47.071441,8.285615,ch
-loc-c90667f75bb1e610,"Kriens, Luzern-Land",Kriens,Kanton Luzern,47.056566,8.303987,ch
+loc-c90667f75bb1e610,"Kriens, Luzern-Land",Kriens,Kanton Luzern,47.052575,8.300189,ch
 loc-f295babd7d9341dc,"Luzern, Luzern-Stadt",Luzern,Kanton Luzern,47.063709,8.2788,ch
 loc-de668ba65980e429,"Rothenburg, Hochdorf",Rothenburg,Kanton Luzern,47.093605,8.271569,ch
 loc-b07cd02c8ef55a1a,"Sursee, Kanton Luzern",Sursee,Kanton Luzern,47.24386,8.08336,ch
@@ -80,6 +80,7 @@ loc-a851d7e169ca3cad,Arbon,Arbon,Kanton Thurgau,47.515064,9.436832,ch
 loc-1df442bec5bc4fe7,"Bussnang, Weinfelden",Bussnang,Kanton Thurgau,47.55731,9.078475,ch
 loc-16c978958f801ad5,Frauenfeld,Frauenfeld,Kanton Thurgau,47.556809,8.90649,ch
 loc-68bf03eaed5b5837,Kreuzlingen,Kreuzlingen,Kanton Thurgau,47.647714,9.175346,ch
+loc-bfae801c77c985d8,"Aubonne, Morges",Aubonne,Kanton Waadt,46.495364,6.39172,ch
 loc-37253401bbefe179,"Denges, Morges",Denges,Kanton Waadt,46.524407,6.540919,ch
 loc-c86e63399d2a9244,"Echandens, Morges",Echandens,Kanton Waadt,46.5349,6.541459,ch
 loc-0d4ef6ba9eb4f590,"Eysins, Nyon",Eysins,Kanton Waadt,46.381806,6.20837,ch
@@ -121,7 +122,7 @@ loc-160f4c45ee0f9b75,"Winterthur, Kanton Zürich",Winterthur,Kanton Zürich,47.5
 loc-c93426854cf1be59,Winterthur,Winterthur,Kanton Zürich,47.501258,8.72733,ch
 loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.557083,ch
 loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.374173,8.523767,ch
-loc-e81b5fe7ffa508f6,Schweiz,,,47.372219,8.541973,ch
+loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
 loc-99209a6684dcf66e,"Bad Buchau, Biberach (Kreis)",Bad Buchau,Baden-Württemberg,48.02833,9.59342,de
@@ -210,6 +211,7 @@ loc-b71025c2eda83363,"Wertheim, Main-Tauber-Kreis",Wertheim,Baden-Württemberg,4
 loc-275b062b428a6281,"Winnenden, Rems-Murr-Kreis",Winnenden,Baden-Württemberg,48.87798,9.39705,de
 loc-f601ab274959c65e,"Wohlgelegen, Mannheim",Wohlgelegen,Baden-Württemberg,49.49619,8.49077,de
 loc-41793c1beff3c29d,"Zunsweier, Offenburg",Zunsweier,Baden-Württemberg,48.42392,7.94837,de
+loc-e94a183f8f3ecf14,"Allach-Untermenzing, München",Allach-Untermenzing,Bayern,48.18449,11.44811,de
 loc-2ee8617d402bc1c9,"Altstadt, Schweinfurt",Altstadt,Bayern,50.05056,10.24833,de
 loc-f6a46e8fc6f5ef7e,"Altstadt-Lehel, München",Altstadt-Lehel,Bayern,48.14093,11.56907,de
 loc-bb395db4829509de,"Anger, Erlangen",Anger,Bayern,49.59899,11.04167,de
@@ -226,6 +228,7 @@ loc-f71cb018c727faae,"Bergkirchen, Dachau (Kreis)",Bergkirchen,Bayern,48.25415,1
 loc-a2a0aec8bcc9e3a3,"Bogenhausen, München",Bogenhausen,Bayern,48.1475,11.62828,de
 loc-c54362c311f6258e,"Brandlberg-Keilberg, Regensburg",Brandlberg-Keilberg,Bayern,49.04105,12.13714,de
 loc-e48cada6e904ce5e,"Brannenburg, Rosenheim (Kreis)",Brannenburg,Bayern,47.7393,12.09176,de
+loc-ee5f5d8d092209a1,"Bruck, Erlangen",Bruck,Bayern,49.57404,10.98517,de
 loc-6b2586243fd9edd2,"Burghausen, Altötting (Kreis)",Burghausen,Bayern,48.17244,12.83048,de
 loc-0977334b2dfb0163,"Bühl, Kempten (Allgäu)",Bühl,Bayern,47.71169,10.29968,de
 loc-6827c592dd2fbb4f,"Cham, Cham (Kreis)",Cham,Bayern,49.2192,12.66759,de
@@ -386,6 +389,7 @@ loc-33522c3dad87c7ab,"Hof Mondschirm, Kassel (Kreis)",Hof Mondschirm,Hessen,51.3
 loc-c73cfed589f12e61,"Homberg (Efze), Schwalm-Eder-Kreis",Homberg (Efze),Hessen,51.03338,9.40541,de
 loc-547f2a64ce6abdfd,"Höchst, Frankfurt am Main",Höchst,Hessen,50.09957,8.54038,de
 loc-f91fba5ee3df938f,"Idstein, Rheingau-Taunus-Kreis",Idstein,Hessen,50.25855,8.35292,de
+loc-d619fbab92d784ad,"Kaiserlei, Offenbach am Main",Kaiserlei,Hessen,50.10532,8.75847,de
 loc-57cf14a88d9acbb4,"Kalbach, Frankfurt am Main",Kalbach,Hessen,50.18595,8.65012,de
 loc-cecf326f8c626d5d,"Kassel, Kassel (Kreis)",Kassel,Hessen,51.30774,9.480905,de
 loc-324adcf55f2b979e,"Kassel (Kreis), Hessen",Kassel (Kreis),Hessen,51.3777,9.444442,de
@@ -536,7 +540,7 @@ loc-2dfd75c44f43cacc,"Lünen, Unna (Kreis)",Lünen,Nordrhein-Westfalen,51.61574,
 loc-9a21f5cb83ae94dd,"Lünen-Süd, Lünen",Lünen-Süd,Nordrhein-Westfalen,51.5906,7.52939,de
 loc-5ed89284261ce1ee,"Minden, Minden-Lübbecke (Kreis)",Minden,Nordrhein-Westfalen,52.297838,8.904587,de
 loc-12f67795cb02f296,"Mitte, Mülheim an der Ruhr",Mitte,Nordrhein-Westfalen,51.43967,6.87276,de
-loc-187d571b78e597a9,"Mitte, Dortmund",Mitte,Nordrhein-Westfalen,51.50795,7.45081,de
+loc-187d571b78e597a9,"Mitte, Dortmund",Mitte,Nordrhein-Westfalen,51.51405,7.4757,de
 loc-ee5d4f06723957cc,"Monheim am Rhein, Mettmann (Kreis)",Monheim am Rhein,Nordrhein-Westfalen,51.09192,6.88881,de
 loc-48233bc9ed563627,"Mönchengladbach, Nordrhein-Westfalen",Mönchengladbach,Nordrhein-Westfalen,51.161752,6.405627,de
 loc-5b87b72b927e894c,"Mülheim, Köln",Mülheim,Nordrhein-Westfalen,50.96313,7.00488,de
@@ -1008,7 +1012,7 @@ loc-851a6d0cae237532,"Woodside Estate, Dunstable",Woodside Estate,Eastern Englan
 loc-2205514f2b182d48,"Woodston, Peterborough",Woodston,Eastern England,52.570938,-0.241985,gb
 loc-78e5af1d458b123e,"Ronaldsway Airport, Ballasalla",Ronaldsway Airport,Isle Of Man,54.086498,-4.63376,gb
 loc-ddad5f3bb6c8caea,"Aldgate, Central London",Aldgate,London,51.512897,-0.077403,gb
-loc-afe55dafdaa87a9e,"Aldwych, Central London",Aldwych,London,51.513664,-0.119728,gb
+loc-afe55dafdaa87a9e,"Aldwych, Central London",Aldwych,London,51.514089,-0.118731,gb
 loc-579da4c2acc2a165,"Angel, North London",Angel,London,51.518591,-0.100139,gb
 loc-2f54b422c437d84f,"Archway, North London",Archway,London,51.573531,-0.140839,gb
 loc-f577a323ae876739,"Bankside, South East London",Bankside,London,51.506744,-0.094911,gb
@@ -1471,6 +1475,7 @@ loc-bef193e7945f9e6d,"Leybourne, West Malling",Leybourne,South East England,51.2
 loc-97ca82208698d9b4,"Linford Wood, Milton Keynes",Linford Wood,South East England,52.06184,-0.758007,gb
 loc-65d8ccd7e9c3a4db,"Little Chalfont, Amersham",Little Chalfont,South East England,51.6713,-0.58647,gb
 loc-223458f73c7af9bd,"Littlemore, Oxford",Littlemore,South East England,51.724373,-1.227769,gb
+loc-a3c9de06f6ffe49d,"Loudwater, High Wycombe",Loudwater,South East England,51.615718,-0.707127,gb
 loc-e39e963c967c270a,"Lower Assendon, Henley-On-Thames",Lower Assendon,South East England,51.552603,-0.925283,gb
 loc-598a7931cd5369a5,"Maidenhead, Windsor & Maidenhead",Maidenhead,South East England,51.515658,-0.736426,gb
 loc-c7a39e500b392731,"Maidstone, Kent",Maidstone,South East England,51.270302,0.523841,gb
@@ -1643,6 +1648,7 @@ loc-855034a0c4a75f32,"West Hill, Portishead",West Hill,South West England,51.478
 loc-86348c113f89796b,"West Town, Backwell",West Town,South West England,51.412918,-2.743655,gb
 loc-9df26572a13244a6,"Westbourne, Bournemouth",Westbourne,South West England,50.722281,-1.878571,gb
 loc-0560b01666d2ce07,"Weston, Bath",Weston,South West England,51.391669,-2.391204,gb
+loc-09e1c67aa82affa5,"Wroughton, Swindon",Wroughton,South West England,51.523201,-1.79151,gb
 loc-a0cff922be0fc4d2,"Yeovil, Somerset",Yeovil,South West England,50.943802,-2.62975,gb
 loc-770f1385598adb80,"Baglan Industrial Park, Port Talbot",Baglan Industrial Park,Wales,51.613372,-3.816178,gb
 loc-6aee498eabfc143a,"Bassaleg, Newport",Bassaleg,Wales,51.578343,-3.046148,gb
@@ -1867,6 +1873,7 @@ loc-fe71e8dd0d777a05,"Wakefield, West Yorkshire",Wakefield,Yorkshire And The Hum
 loc-7f4dd18b5ea2ee42,"West Yorkshire, Yorkshire And The Humber",West Yorkshire,Yorkshire And The Humber,53.747448,-1.673783,gb
 loc-d0f86ae96ea1d17c,"Whitwood, Castleford",Whitwood,Yorkshire And The Humber,53.713532,-1.397375,gb
 loc-784d3b10921de2b1,"Worsbrough Common, Barnsley",Worsbrough Common,Yorkshire And The Humber,53.54186,-1.475071,gb
+loc-911bfe065954cb2c,"Yafforth, Northallerton",Yafforth,Yorkshire And The Humber,54.337925,-1.484356,gb
 loc-e80de3d0630dc68a,"York, North Yorkshire",York,Yorkshire And The Humber,53.957699,-1.08229,gb
 loc-7158898bbbf9d714,"Yorkshire And The Humber, UK",Yorkshire And The Humber,Yorkshire And The Humber,,,gb
 loc-e120cddf15f151bc,UK,,,55.86026,-4.25596,gb
