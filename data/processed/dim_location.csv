@@ -5,6 +5,7 @@ loc-ea2c2d6bfd2c6574,"Ammerswil, Lenzburg",Ammerswil,Kanton Aargau,47.371495,8.2
 loc-2d5247e85c03e1c3,Baden,Baden,Kanton Aargau,47.474492,8.301395,ch
 loc-5e8133dee940ddb3,Brugg,Brugg,Kanton Aargau,47.483805,8.207255,ch
 loc-068cbdcfb026f5c7,"Buchs, Aarau",Buchs,Kanton Aargau,47.388525,8.075502,ch
+loc-b89d04d66a65ee25,"Fislisbach, Baden",Fislisbach,Kanton Aargau,47.454873,8.278308,ch
 loc-b4d1d9509e2a015f,"Kaiseraugst, Rheinfelden",Kaiseraugst,Kanton Aargau,47.539545,7.721751,ch
 loc-811ab36488e5e9e8,Lenzburg,Lenzburg,Kanton Aargau,47.387818,8.179826,ch
 loc-f6b3fe9819f44af1,Rheinfelden,Rheinfelden,Kanton Aargau,47.553291,7.795706,ch
@@ -27,7 +28,7 @@ loc-924f976a48cdb822,"Kehrsatz, Bern-Mittelland",Kehrsatz,Kanton Bern,46.896738,
 loc-3f760159a0975257,"Köniz, Bern-Mittelland",Köniz,Kanton Bern,46.919606,7.439753,ch
 loc-7d7cf3bf32901bf2,"Muri bei Bern, Bern-Mittelland",Muri bei Bern,Kanton Bern,46.938336,7.476958,ch
 loc-091c933483d8929d,"Oberaargau, Kanton Bern",Oberaargau,Kanton Bern,47.36054,7.82921,ch
-loc-c69b1d16eed4fdcc,"Ostermundigen, Bern-Mittelland",Ostermundigen,Kanton Bern,46.945061,7.469654,ch
+loc-c69b1d16eed4fdcc,"Ostermundigen, Bern-Mittelland",Ostermundigen,Kanton Bern,46.956113,7.482843,ch
 loc-e990b1f2f4578cc4,"Zollikofen, Bern-Mittelland",Zollikofen,Kanton Bern,46.991034,7.448315,ch
 loc-6f6a1a121a9c593e,"Bulle, Greyerz",Bulle,Kanton Freiburg,46.617991,7.057158,ch
 loc-9ac1f5681039293a,"Givisiez, Saane",Givisiez,Kanton Freiburg,46.811953,7.126335,ch
@@ -48,6 +49,7 @@ loc-02d40e2ec3efbb4b,"Zizers, Landquart",Zizers,Kanton Graubünden,46.936766,9.5
 loc-c8ca7c21ece557e9,"Le Noirmont, Franches-Montagnes",Le Noirmont,Kanton Jura,47.224053,6.956338,ch
 loc-a1fed004b505e331,"Dagmersellen, Willisau",Dagmersellen,Kanton Luzern,47.216902,7.984184,ch
 loc-8ab3342dc355b85b,"Emmen, Hochdorf",Emmen,Kanton Luzern,47.071441,8.285615,ch
+loc-ac519e00dc605e55,"Horw, Luzern-Land",Horw,Kanton Luzern,47.019828,8.339826,ch
 loc-c90667f75bb1e610,"Kriens, Luzern-Land",Kriens,Kanton Luzern,47.052575,8.300189,ch
 loc-f295babd7d9341dc,"Luzern, Luzern-Stadt",Luzern,Kanton Luzern,47.063709,8.2788,ch
 loc-de668ba65980e429,"Rothenburg, Hochdorf",Rothenburg,Kanton Luzern,47.093605,8.271569,ch
@@ -121,7 +123,7 @@ loc-d46afe8ed980f914,"Wallisellen, Bülach",Wallisellen,Kanton Zürich,47.413463
 loc-160f4c45ee0f9b75,"Winterthur, Kanton Zürich",Winterthur,Kanton Zürich,47.59869,8.77916,ch
 loc-c93426854cf1be59,Winterthur,Winterthur,Kanton Zürich,47.501258,8.72733,ch
 loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.557083,ch
-loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.374173,8.523767,ch
+loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.372219,8.541973,ch
 loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
@@ -474,6 +476,7 @@ loc-c50d42923b4a8096,"Altstadt, Duisburg",Altstadt,Nordrhein-Westfalen,51.43626,
 loc-d0a07b34ccba2556,"Altstadt-Nord, Köln",Altstadt-Nord,Nordrhein-Westfalen,50.93917,6.95684,de
 loc-0bb9ca5f518211de,"Altstadt-Süd, Köln",Altstadt-Süd,Nordrhein-Westfalen,50.93355,6.9594,de
 loc-3be00611e29dcce1,"Bad Godesberg, Bonn",Bad Godesberg,Nordrhein-Westfalen,50.68902,7.14599,de
+loc-14515453a169bd83,"Barbaraviertel, Neuss",Barbaraviertel,Nordrhein-Westfalen,51.21349,6.69279,de
 loc-3c3c6edace49b93d,"Barmen, Wuppertal",Barmen,Nordrhein-Westfalen,51.27066,7.19463,de
 loc-f540530592ff7357,"Baukau-West, Herne",Baukau-West,Nordrhein-Westfalen,51.54386,7.21585,de
 loc-7edee55ece00984e,"Bayenthal, Köln",Bayenthal,Nordrhein-Westfalen,50.91237,6.96679,de
@@ -798,13 +801,14 @@ loc-b27690a69b899c10,"Arrecife, Las Palmas",Arrecife,Islas Canarias,28.961573,-1
 loc-1c18b08e33c21a60,"Las Palmas de Gran Canaria, Las Palmas",Las Palmas de Gran Canaria,Islas Canarias,28.098367,-15.414431,es
 loc-4ab184369690f100,Santa Cruz de Tenerife,Santa Cruz de Tenerife,Islas Canarias,28.462854,-16.247206,es
 loc-8474a1b2061ba959,"Santa Cruz de Tenerife, Islas Canarias",Santa Cruz de Tenerife,Islas Canarias,28.4636,-16.2518,es
+loc-e1ea59ad262c8e76,Melilla,Melilla,Melilla,35.294786,-2.938784,es
 loc-ec367e04ba185c8c,"Arantzazu, Vizcaya",Arantzazu,País Vasco,43.156885,-2.791277,es
 loc-6aeaa95d358ce07b,"Arrasate/Mondragón, Guipúzcoa",Arrasate/Mondragón,País Vasco,43.065678,-2.490078,es
 loc-885ef874cc029b71,"Barakaldo, Vizcaya",Barakaldo,País Vasco,43.29548,-2.990093,es
 loc-da7e65f317fb70b8,"Bilbao, Vizcaya",Bilbao,País Vasco,43.263227,-2.927,es
 loc-e510a620822998a9,"Derio, Vizcaya",Derio,País Vasco,43.273144,-2.885893,es
 loc-11105e391b1a8701,"Getxo, Vizcaya",Getxo,País Vasco,43.347941,-3.008767,es
-loc-6262e0ba65c9a728,"Guipúzcoa, País Vasco",Guipúzcoa,País Vasco,43.065678,-2.490078,es
+loc-6262e0ba65c9a728,"Guipúzcoa, País Vasco",Guipúzcoa,País Vasco,43.0756,-2.2237,es
 loc-d6b404635f1ccea5,"Ibarra, Guipúzcoa",Ibarra,País Vasco,43.1302,-2.059409,es
 loc-73dfc4be6e8c26ea,"Laudio/Llodio, Álava",Laudio/Llodio,País Vasco,43.142519,-2.962565,es
 loc-f9a9935eb0b5405b,"País Vasco, España",País Vasco,País Vasco,42.9896,-2.6189,es
@@ -825,7 +829,7 @@ loc-f6dae9fb58d08758,España,,,,,es
 loc-57529b484d619c80,"Guernsey, Channel Isles",Guernsey,Channel Isles,49.4752,-2.525147,gb
 loc-3eed7575a34ffb04,"Alfreton, Derbyshire",Alfreton,East Midlands,53.0975,-1.38404,gb
 loc-9688299da6f6f842,"Annesley Woodhouse, Kirkby-In-Ashfield",Annesley Woodhouse,East Midlands,53.067965,-1.251956,gb
-loc-2d54b9cceb20ee02,"Barton Seagrave, Kettering",Barton Seagrave,East Midlands,52.394101,-0.7222,gb
+loc-2d54b9cceb20ee02,"Barton Seagrave, Kettering",Barton Seagrave,East Midlands,52.373538,-0.713803,gb
 loc-a4f4683a8b86fab9,"Beeston, Nottingham",Beeston,East Midlands,52.9254,-1.21297,gb
 loc-650a3ae08b958c9a,"Belgrave, Leicester",Belgrave,East Midlands,52.63137,-1.12634,gb
 loc-e40a191e004da60b,"Bestwood Village, Nottingham",Bestwood Village,East Midlands,53.02692,-1.186201,gb
@@ -1086,7 +1090,7 @@ loc-7068b6b558197a22,"Lea Bridge, East London",Lea Bridge,London,51.569302,-0.02
 loc-2e52c7f8c9afcb91,"Leamouth, East London",Leamouth,London,51.501571,0.005531,gb
 loc-87571b25a7a8f720,"Lewisham, South East London",Lewisham,London,51.457447,-0.013159,gb
 loc-5ab3922e0812c356,"Leyton, East London",Leyton,London,51.560212,-0.011886,gb
-loc-6832699ee5d1be26,"Liverpool Street, Central London",Liverpool Street,London,51.515503,-0.08263,gb
+loc-6832699ee5d1be26,"Liverpool Street, Central London",Liverpool Street,London,51.515434,-0.082989,gb
 loc-a297889e3d16bdb9,"London, UK",London,London,51.503378,-0.139134,gb
 loc-e974f06a5ee98bc7,"London Fields, East London",London Fields,London,51.5355,-0.060243,gb
 loc-622a664352096c66,"Marylebone, North West London",Marylebone,London,51.521209,-0.15998,gb
@@ -1368,6 +1372,7 @@ loc-80f3362c18e1a828,"Stirling, County Stirling",Stirling,Scotland,56.1194,-3.93
 loc-41e25d5684235115,"Torwood, Larbert",Torwood,Scotland,56.03343,-3.835968,gb
 loc-20014550e3079e77,"Whiteinch, Glasgow",Whiteinch,Scotland,55.883691,-4.322786,gb
 loc-825b340c93ed484c,"Abbotts Barton, Winchester",Abbotts Barton,South East England,51.075629,-1.316338,gb
+loc-e7e3ab9d269eb2d2,"Abingdon, Oxfordshire",Abingdon,South East England,51.670101,-1.28501,gb
 loc-418fd3443fc1efed,"Addlestone, Surrey",Addlestone,South East England,51.370899,-0.492792,gb
 loc-5906d91512a9fc56,"Alton, Hampshire",Alton,South East England,51.150799,-0.975245,gb
 loc-6b941e69e3e4afc1,"Ash Vale, Aldershot",Ash Vale,South East England,51.274847,-0.723028,gb
@@ -1403,10 +1408,12 @@ loc-63d365e09cd2a716,"Burnham, Slough",Burnham,South East England,51.535087,-0.6
 loc-bd1d6d647786479d,"Calmore, Southampton",Calmore,South East England,50.930659,-1.528807,gb
 loc-a71c4a0f9b03e287,"Camberley, Surrey",Camberley,South East England,51.340199,-0.744399,gb
 loc-ae060a9636593edc,"Canterbury, Kent",Canterbury,South East England,51.277302,1.08052,gb
+loc-4dc64dca04034909,"Catsfield, Battle",Catsfield,South East England,50.916534,0.446009,gb
 loc-9b81a77367e445a4,"Caversham, Reading",Caversham,South East England,51.458934,-0.9734,gb
 loc-6eea8eb23aa344e0,"Chandler's Ford, Eastleigh",Chandler's Ford,South East England,50.96648,-1.383076,gb
 loc-26b4e8c192493f89,"Chequers Centre, Maidstone",Chequers Centre,South East England,51.271838,0.525039,gb
 loc-34c9f0dbd23a52f9,"Chertsey, Surrey",Chertsey,South East England,51.388199,-0.50774,gb
+loc-d4194b046deb4fac,"Chesham Bois, Amersham",Chesham Bois,South East England,51.671334,-0.587077,gb
 loc-c26fcce1532397f5,"Chesterton, Bicester",Chesterton,South East England,51.891769,-1.155574,gb
 loc-6d06b2e633742a6c,"Chichester, West Sussex",Chichester,South East England,50.836601,-0.780178,gb
 loc-eb0e645ad09e8fa2,"Chilworth Science Park, Chilworth",Chilworth Science Park,South East England,50.961044,-1.422576,gb
@@ -1454,6 +1461,7 @@ loc-d2882ebfcc398d30,"Haywards Heath, West Sussex",Haywards Heath,South East Eng
 loc-4827acc98868beed,"Hedge End, Southampton",Hedge End,South East England,50.919047,-1.291589,gb
 loc-76a040d50ca78baa,"Henley-On-Thames, Oxfordshire",Henley-On-Thames,South East England,51.537498,-0.904635,gb
 loc-ff80e3bcdbd80c89,"High Wycombe, Buckinghamshire",High Wycombe,South East England,51.628799,-0.749466,gb
+loc-f018845785ec175d,"Hilsea, Portsmouth",Hilsea,South East England,50.832563,-1.060919,gb
 loc-8a1dca5537f4d01b,"Holyport, Maidenhead",Holyport,South East England,51.523603,-0.728269,gb
 loc-7158130cf727f25a,"Hook, Hampshire",Hook,South East England,51.283901,-0.959574,gb
 loc-2a504dc52a48c04d,"Hook Norton, Banbury",Hook Norton,South East England,51.995701,-1.48267,gb
@@ -1465,7 +1473,7 @@ loc-1b7af353e63991bd,"Kennington, Ashford",Kennington,South East England,51.1498
 loc-95bb1140b1345e46,"Kent, South East England",Kent,South East England,51.247582,0.759211,gb
 loc-599ddf8b03b82f9c,"Kidlington, Oxfordshire",Kidlington,South East England,51.820702,-1.28679,gb
 loc-1e3244d0a8d1bea6,"Kingfield, Woking",Kingfield,South East England,51.320763,-0.554147,gb
-loc-c1f9ddb1b28a2f40,"Kings Hill, West Malling",Kings Hill,South East England,51.278416,0.395669,gb
+loc-c1f9ddb1b28a2f40,"Kings Hill, West Malling",Kings Hill,South East England,51.2738,0.38928,gb
 loc-4f523edd6fb6953e,"Kingsfold, Horsham",Kingsfold,South East England,51.096677,-0.313476,gb
 loc-08928ed1aabff404,"Kingsham, Chichester",Kingsham,South East England,50.831428,-0.785628,gb
 loc-e8d771a763102500,"Langstone, Havant",Langstone,South East England,50.863268,-0.983744,gb
@@ -1613,6 +1621,7 @@ loc-37ac10ad631d6eb5,"Parkstone, Poole",Parkstone,South West England,50.72522,-1
 loc-442bca5438b2fbb7,"Parrett Works, Martock",Parrett Works,South West England,50.964906,-2.79002,gb
 loc-6b0aa4e3b0eb956d,"Patchway, Bristol",Patchway,South West England,51.538854,-2.576186,gb
 loc-d39739b4c189b46e,"Patterdown, Chippenham",Patterdown,South West England,51.450596,-2.12737,gb
+loc-103041e22d97b37b,"Pickwick, Corsham",Pickwick,South West England,51.434331,-2.183956,gb
 loc-b0891e15466a977d,"Pillaton, Saltash",Pillaton,South West England,50.470617,-4.301132,gb
 loc-8868b3ce5062aa2f,"Plymouth, South West England",Plymouth,South West England,50.370399,-4.14265,gb
 loc-0c9b16d26e7a3ec0,"Poole, Dorset",Poole,South West England,50.719398,-1.98113,gb
@@ -1648,6 +1657,7 @@ loc-855034a0c4a75f32,"West Hill, Portishead",West Hill,South West England,51.478
 loc-86348c113f89796b,"West Town, Backwell",West Town,South West England,51.412918,-2.743655,gb
 loc-9df26572a13244a6,"Westbourne, Bournemouth",Westbourne,South West England,50.722281,-1.878571,gb
 loc-0560b01666d2ce07,"Weston, Bath",Weston,South West England,51.391669,-2.391204,gb
+loc-20b967bf306be752,"Westward Ho, Bideford",Westward Ho,South West England,51.037391,-4.234618,gb
 loc-09e1c67aa82affa5,"Wroughton, Swindon",Wroughton,South West England,51.523201,-1.79151,gb
 loc-a0cff922be0fc4d2,"Yeovil, Somerset",Yeovil,South West England,50.943802,-2.62975,gb
 loc-770f1385598adb80,"Baglan Industrial Park, Port Talbot",Baglan Industrial Park,Wales,51.613372,-3.816178,gb
@@ -1734,7 +1744,7 @@ loc-62dcfe3750d14087,"Hockley, Birmingham",Hockley,West Midlands,52.484226,-1.90
 loc-512669f21870f24e,"Hyde Lea, Stafford",Hyde Lea,West Midlands,52.806101,-2.115545,gb
 loc-5069f1608ba05214,"Kingfisher Shopping Centre, Redditch",Kingfisher Shopping Centre,West Midlands,52.30886,-1.940685,gb
 loc-7fb338256e1c1fad,"Kings Norton, Birmingham",Kings Norton,West Midlands,52.413133,-1.933445,gb
-loc-10fbc1318f91b6da,"Ladywood, Birmingham",Ladywood,West Midlands,52.480582,-1.903188,gb
+loc-10fbc1318f91b6da,"Ladywood, Birmingham",Ladywood,West Midlands,52.474397,-1.914671,gb
 loc-c0d9c58817a4b589,"Leamington Spa, Warwickshire",Leamington Spa,West Midlands,52.292,-1.53579,gb
 loc-45fddd006796cdcf,"Lichfield, Staffordshire",Lichfield,West Midlands,52.683601,-1.82236,gb
 loc-2c5780f3e8aa4afc,"Lillington, Leamington Spa",Lillington,West Midlands,52.289377,-1.534957,gb
@@ -1790,6 +1800,7 @@ loc-62b0b8475ad567d8,"Warwickshire, West Midlands",Warwickshire,West Midlands,52
 loc-8c484e71cd922ada,"Water Orton, Birmingham",Water Orton,West Midlands,52.504408,-1.730087,gb
 loc-e60f1a8a63653e83,"West Bromwich, West Midlands",West Bromwich,West Midlands,52.519299,-1.99987,gb
 loc-e4fd9bc4111f4188,"West Midlands, UK",West Midlands,West Midlands,52.509745,-2.355658,gb
+loc-5e20832e330df175,"Wigginton, Tamworth",Wigginton,West Midlands,52.650782,-1.682213,gb
 loc-9b59e38c334d29ee,"Wishaw, Sutton Coldfield",Wishaw,West Midlands,52.55475,-1.733617,gb
 loc-e639b751c366ec6f,"Wolverhampton, West Midlands",Wolverhampton,West Midlands,52.585701,-2.12925,gb
 loc-ce9160ba8a2b773c,"Woodloes Park, Warwick",Woodloes Park,West Midlands,52.292446,-1.605068,gb
