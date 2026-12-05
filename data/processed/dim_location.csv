@@ -228,6 +228,7 @@ loc-7fd54f9284a8c1a2,"Augsburg, Augsburg (Kreis)",Augsburg,Bayern,48.357096,10.8
 loc-f64c9f8987b8876c,"Bad Aibling, Rosenheim (Kreis)",Bad Aibling,Bayern,47.8635,12.01002,de
 loc-8162276a3cda8c6d,"Bad Tölz, Bad Tölz-Wolfratshausen (Kreis)",Bad Tölz,Bayern,47.7617,11.56457,de
 loc-875c1411fbea1663,"Bamberg, Bamberg (Kreis)",Bamberg,Bayern,49.898005,10.884888,de
+loc-2607dbdac8d13f6b,"Bamberg (Kreis), Bayern",Bamberg (Kreis),Bayern,49.905252,10.876207,de
 loc-cb560402300095f0,"Berg am Laim, München",Berg am Laim,Bayern,48.127,11.62959,de
 loc-f71cb018c727faae,"Bergkirchen, Dachau (Kreis)",Bergkirchen,Bayern,48.25415,11.36458,de
 loc-a2a0aec8bcc9e3a3,"Bogenhausen, München",Bogenhausen,Bayern,48.1475,11.62828,de
@@ -451,6 +452,7 @@ loc-7852f258527d5d19,"Hannover, Region Hannover (Kreis)",Hannover,Niedersachsen,
 loc-4a3c2492e6c27fb1,"Haren (Ems), Emsland (Kreis)",Haren (Ems),Niedersachsen,52.78992,7.24142,de
 loc-027d06fae9cf61a0,"Haselünne, Emsland (Kreis)",Haselünne,Niedersachsen,52.67418,7.48365,de
 loc-4fe645d81543d8de,"Hellern, Osnabrück",Hellern,Niedersachsen,52.25485,7.9902,de
+loc-0eb88d12ffbd1cb9,"Hemmingen, Region Hannover (Kreis)",Hemmingen,Niedersachsen,52.31405,9.72278,de
 loc-08f28c1ecc578341,"Innenstadt, Aurich",Innenstadt,Niedersachsen,53.46707,7.48029,de
 loc-f521ac3a8b135326,"Innenstadt, Braunschweig",Innenstadt,Niedersachsen,52.2652,10.52228,de
 loc-82f77d96c94844b0,"Isernhagen-Süd, Hannover",Isernhagen-Süd,Niedersachsen,52.47635,9.79751,de
@@ -509,6 +511,7 @@ loc-fd15408937256166,"Düsseldorf, Nordrhein-Westfalen",Düsseldorf,Nordrhein-We
 loc-40f51c071531cf07,"Eggerscheidt, Ratingen",Eggerscheidt,Nordrhein-Westfalen,51.31802,6.88514,de
 loc-dfa5ff7dd83ae5cf,"Ehrenfeld, Köln",Ehrenfeld,Nordrhein-Westfalen,50.94563,6.92059,de
 loc-43bc488fb2c3f45a,"Eil, Köln",Eil,Nordrhein-Westfalen,50.8947,7.07852,de
+loc-7dcd32c667a988bb,"Eller, Düsseldorf",Eller,Nordrhein-Westfalen,51.20061,6.84072,de
 loc-df1ca259f1cb3fa5,"Espelkamp, Minden-Lübbecke (Kreis)",Espelkamp,Nordrhein-Westfalen,52.37688,8.63297,de
 loc-ecc93e73f386f66c,"Essen, Nordrhein-Westfalen",Essen,Nordrhein-Westfalen,51.444823,7.014478,de
 loc-f273ea1a5e8e4192,"Flingern Nord, Düsseldorf",Flingern Nord,Nordrhein-Westfalen,51.23223,6.81035,de
@@ -569,6 +572,7 @@ loc-0c6cd450764455c1,"Senne, Bielefeld",Senne,Nordrhein-Westfalen,51.96255,8.552
 loc-78e6fe465c64b026,"Siegburg, Rhein-Sieg-Kreis",Siegburg,Nordrhein-Westfalen,50.77249,7.19069,de
 loc-babc28a31bbb83c0,"Siegen, Siegen-Wittgenstein (Kreis)",Siegen,Nordrhein-Westfalen,50.886993,8.045585,de
 loc-9ac6d6ede0f3ea09,"Stadt Ascheberg, Münster",Stadt Ascheberg,Nordrhein-Westfalen,51.89167,7.57826,de
+loc-3ac5835001b86d77,"Straelen, Kleve (Kreis)",Straelen,Nordrhein-Westfalen,51.44521,6.26844,de
 loc-09272806332844eb,"Strombach, Gummersbach",Strombach,Nordrhein-Westfalen,51.02403,7.52939,de
 loc-26461ef5e7b7948b,"Unterbach, Düsseldorf",Unterbach,Nordrhein-Westfalen,51.20188,6.89704,de
 loc-2976fdd74f238918,"Verl, Gütersloh (Kreis)",Verl,Nordrhein-Westfalen,51.88209,8.5107,de
@@ -587,6 +591,8 @@ loc-733cdc79cdfd73dd,"Angelhof I und II, Speyer (Kreis)",Angelhof I und II,Rhein
 loc-a237b6bcc89047f2,"Bad Neuenahr-Ahrweiler, Ahrweiler (Kreis)",Bad Neuenahr-Ahrweiler,Rheinland-Pfalz,50.57527,7.08507,de
 loc-543e7ad9367221c0,"Bingen am Rhein, Mainz-Bingen (Kreis)",Bingen am Rhein,Rheinland-Pfalz,49.94739,7.89634,de
 loc-a3b21e167dda3729,"Breitenau, Kaiserslautern (Kreis)",Breitenau,Rheinland-Pfalz,49.38667,7.7003,de
+loc-3c8318831cfc7ecf,"Bretzenheim, Mainz",Bretzenheim,Rheinland-Pfalz,49.97966,8.24103,de
+loc-401f6b5d5e8ce333,"Bubenheim, Koblenz",Bubenheim,Rheinland-Pfalz,50.37978,7.54766,de
 loc-f5c69bfc10d55820,"Filsch, Trier",Filsch,Rheinland-Pfalz,49.7365,6.70375,de
 loc-210fb50e5f240283,"Friesenheim/Nord, Ludwigshafen am Rhein",Friesenheim/Nord,Rheinland-Pfalz,49.50109,8.30861,de
 loc-44ee863d72217bd7,"Gonsenheim, Mainz",Gonsenheim,Rheinland-Pfalz,50.00262,8.19851,de
@@ -764,6 +770,7 @@ loc-0d2a846ea4a721a1,"Alcorcón, Madrid",Alcorcón,Comunidad de Madrid,40.348581
 loc-467d537a749b31a5,"Boadilla del Monte, Madrid",Boadilla del Monte,Comunidad de Madrid,40.406701,-3.872969,es
 loc-965d3ba00aa09605,"Cadalso de los Vidrios, Madrid",Cadalso de los Vidrios,Comunidad de Madrid,40.302749,-4.442144,es
 loc-1ab7ed8e14751c2f,"Coslada, Madrid",Coslada,Comunidad de Madrid,40.423802,-3.555288,es
+loc-228ffdb646f5bd93,"Fuenlabrada, Madrid",Fuenlabrada,Comunidad de Madrid,40.283014,-3.790998,es
 loc-87eb414e556dd557,"Getafe, Madrid",Getafe,Comunidad de Madrid,40.302367,-3.73002,es
 loc-d9b5a6d53d9a914b,"Las Rozas de Madrid, Madrid",Las Rozas de Madrid,Comunidad de Madrid,40.491952,-3.874573,es
 loc-622fb574087071f3,"Leganés, Madrid",Leganés,Comunidad de Madrid,40.32825,-3.767908,es
@@ -787,6 +794,7 @@ loc-f1ff78957efc4ac0,"Badajoz, Extremadura",Badajoz,Extremadura,38.8794,-6.9707,
 loc-8f0b2f73503d1065,Cáceres,Cáceres,Extremadura,39.473168,-6.371211,es
 loc-8b00ec4522496185,"Majadas, Cáceres",Majadas,Extremadura,39.990693,-5.714893,es
 loc-3a3ce75f7a22fb26,"Mirabel, Cáceres",Mirabel,Extremadura,39.859508,-6.236183,es
+loc-65fd6c7f04708139,"Toril, Cáceres",Toril,Extremadura,39.897441,-5.779695,es
 loc-d24f085ad78e8dda,"Zafra, Badajoz",Zafra,Extremadura,38.426179,-6.419306,es
 loc-977b0055becf37cb,A Coruña,A Coruña,Galicia,43.380758,-8.402597,es
 loc-ba39c233f8ebc7bd,"A Coruña, Galicia",A Coruña,Galicia,43.3623,-8.4115,es
@@ -806,6 +814,7 @@ loc-ca0ffe5bae34fac4,"Sant Antoni de Portmany, Islas Baleares",Sant Antoni de Po
 loc-8877847998261ba0,"Santa Eulària des Riu, Islas Baleares",Santa Eulària des Riu,Islas Baleares,,,es
 loc-b27690a69b899c10,"Arrecife, Las Palmas",Arrecife,Islas Canarias,28.961573,-13.551516,es
 loc-1c18b08e33c21a60,"Las Palmas de Gran Canaria, Las Palmas",Las Palmas de Gran Canaria,Islas Canarias,28.098367,-15.414431,es
+loc-f5f76876fdd712aa,"San Cristóbal de La Laguna, Santa Cruz de Tenerife",San Cristóbal de La Laguna,Islas Canarias,28.490422,-16.315581,es
 loc-4ab184369690f100,Santa Cruz de Tenerife,Santa Cruz de Tenerife,Islas Canarias,28.462854,-16.247206,es
 loc-8474a1b2061ba959,"Santa Cruz de Tenerife, Islas Canarias",Santa Cruz de Tenerife,Islas Canarias,28.4636,-16.2518,es
 loc-e1ea59ad262c8e76,Melilla,Melilla,Melilla,35.294786,-2.938784,es
@@ -1010,6 +1019,8 @@ loc-8c1d6cb02f0593eb,"Thorpe St. Andrew, Norwich",Thorpe St. Andrew,Eastern Engl
 loc-225e3fb1ebef153b,"Tring, Hertfordshire",Tring,Eastern England,51.794701,-0.658138,gb
 loc-774e7a3351b20c95,"Walkern, Hertfordshire",Walkern,Eastern England,51.928454,-0.150399,gb
 loc-61468da750b5df9d,"Watford, Hertfordshire",Watford,Eastern England,51.6549,-0.398203,gb
+loc-882206ac0815cf95,"Welham Green, Hatfield",Welham Green,Eastern England,51.764899,-0.226606,gb
+loc-023647378a96f79b,"Well End, Borehamwood",Well End,Eastern England,51.657186,-0.276109,gb
 loc-8e5cc38ce3b3ac5a,"Welwyn, Hertfordshire",Welwyn,Eastern England,51.801701,-0.20853,gb
 loc-8a26809e85ba404f,"Welwyn Garden City, Hertfordshire",Welwyn Garden City,Eastern England,51.841806,-0.219628,gb
 loc-12142661e5ab3d21,"West Pottergate, Norwich",West Pottergate,Eastern England,52.640771,1.259946,gb
@@ -1127,6 +1138,7 @@ loc-db2c745a11d396cf,"Shoreditch, East London",Shoreditch,London,51.527135,-0.08
 loc-4e722b80ee19ea4c,"Shortlands, Bromley",Shortlands,London,51.398121,0.018441,gb
 loc-8c03d4acb36fbdee,"Soho, West London",Soho,London,51.513716,-0.13202,gb
 loc-3c4f7cb4b660fd79,"Somers Town, North West London",Somers Town,London,51.525837,-0.129678,gb
+loc-18feb5efd0293eff,"South Bank, South East London",South Bank,London,51.503585,-0.100864,gb
 loc-aab839f154821541,"South Croydon, South East London",South Croydon,London,,,gb
 loc-8da949b5881bb1f2,"South East London, London",South East London,London,51.451818,-0.02806,gb
 loc-a527453c9f881634,"South Hampstead, North West London",South Hampstead,London,51.534872,-0.181014,gb
@@ -1237,7 +1249,7 @@ loc-c27e32d53bb77e57,"Garlands, Carlisle",Garlands,North West England,54.893126,
 loc-e0e301dc64c52bee,"Garston, Liverpool",Garston,North West England,53.345626,-2.872578,gb
 loc-b51eff3ebbf16e21,"Golborne Dale, Newton-Le-Willows",Golborne Dale,North West England,53.465402,-2.63128,gb
 loc-302e49fc2ff6c649,"Haighton, Preston",Haighton,North West England,53.788365,-2.646184,gb
-loc-402fc2d2e3bdabf4,"Handbridge, Chester",Handbridge,North West England,53.189485,-2.888531,gb
+loc-402fc2d2e3bdabf4,"Handbridge, Chester",Handbridge,North West England,53.194459,-2.89064,gb
 loc-2d326ae19637a8fd,"Handforth, Wilmslow",Handforth,North West England,53.329392,-2.226956,gb
 loc-4840bbd3f04f2605,"Harpurhey, Manchester",Harpurhey,North West England,53.502538,-2.202463,gb
 loc-761fb68828166fa8,"Hazel Grove, Stockport",Hazel Grove,North West England,53.381032,-2.122947,gb
@@ -1364,7 +1376,7 @@ loc-9c4f15220c3cde1a,"Haddington, East Lothian",Haddington,Scotland,55.955399,-2
 loc-b8a2d2dbe7187273,"Hamilton, South Lanarkshire",Hamilton,Scotland,55.7756,-4.04756,gb
 loc-0c1f92c6b6f569af,"Helensburgh, Argyll & Bute",Helensburgh,Scotland,56.010576,-4.75085,gb
 loc-d719c10ab7f336dd,"Hermiston, Currie",Hermiston,Scotland,55.909408,-3.3207,gb
-loc-6a973d97146585b9,"Hillhead, Glasgow City Centre",Hillhead,Scotland,55.861395,-4.259705,gb
+loc-6a973d97146585b9,"Hillhead, Glasgow City Centre",Hillhead,Scotland,55.865156,-4.258005,gb
 loc-de599fed3a258716,"Holytown, Motherwell",Holytown,Scotland,55.834245,-3.980153,gb
 loc-89690db933adb06c,"Irvine, North Ayrshire",Irvine,Scotland,55.615601,-4.66488,gb
 loc-e6e6c1e2b31079e6,"Larbert, Falkirk County",Larbert,Scotland,56.024899,-3.82828,gb
@@ -1454,6 +1466,7 @@ loc-ad3ba1666b773227,"Eddington, Hungerford",Eddington,South East England,51.412
 loc-ed8bbf09a1469290,"Emberton, Olney",Emberton,South East England,52.1523,-0.70313,gb
 loc-abc54aefc74204d6,"Englefield, Reading",Englefield,South East England,51.428224,-1.099804,gb
 loc-5ac335d521b9a6b3,"Eton, Windsor",Eton,South East England,51.475458,-0.626929,gb
+loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.331275,-0.268421,gb
 loc-bb332e2f4ec75c11,"Fareham, Hampshire",Fareham,South East England,50.851501,-1.17902,gb
 loc-b7246b0c9242853d,"Fareham Common, Fareham",Fareham Common,South East England,50.852137,-1.193255,gb
 loc-97097e4341f237d3,"Farnborough, Hampshire",Farnborough,South East England,51.279337,-0.792424,gb
@@ -1509,6 +1522,7 @@ loc-35034ae0dceb0427,"Milton Keynes, Buckinghamshire",Milton Keynes,South East E
 loc-0a1d6dffa72c5e96,"Moreton, Thame",Moreton,South East England,51.738279,-0.984072,gb
 loc-f4a21ab5a434c599,"Mytchett, Camberley",Mytchett,South East England,51.286562,-0.73797,gb
 loc-a73239d7523f6704,"Newbury, West Berkshire",Newbury,South East England,51.400398,-1.32186,gb
+loc-06a1750bee3d8007,"Newell Green, Warfield",Newell Green,South East England,51.415259,-0.757641,gb
 loc-7e2ab3fe5d66f94a,"Ocean Village, Southampton",Ocean Village,South East England,50.908035,-1.396914,gb
 loc-a62e717bc1010771,"Oldbrook, Milton Keynes",Oldbrook,South East England,52.040776,-0.758324,gb
 loc-5dcc77407dae9602,"Ottershaw, Chertsey",Ottershaw,South East England,51.382842,-0.515284,gb
@@ -1728,6 +1742,7 @@ loc-a1d786a3359b834d,"Brownsover, Rugby",Brownsover,West Midlands,52.380121,-1.2
 loc-58f705beadd99693,"Bubbenhall, Warwickshire",Bubbenhall,West Midlands,52.372865,-1.465853,gb
 loc-a1492d2f4e95454e,"Burton Green, Kenilworth",Burton Green,West Midlands,52.387267,-1.576878,gb
 loc-2d1e73db3e6a3110,"Burton-On-Trent, Staffordshire",Burton-On-Trent,West Midlands,52.8069,-1.64303,gb
+loc-f280f6c47a58d6c8,"Cannock, Staffordshire",Cannock,West Midlands,52.688099,-2.02902,gb
 loc-f8a0021bdc7f9469,"Castle Bromwich, Birmingham",Castle Bromwich,West Midlands,52.505501,-1.7832,gb
 loc-312c953273072d25,"Catherine-De-Barnes, Solihull",Catherine-De-Barnes,West Midlands,52.417126,-1.774366,gb
 loc-5a506482a5f19c44,"Central Park, Telford",Central Park,West Midlands,52.680874,-2.44409,gb
@@ -1739,7 +1754,7 @@ loc-a3960218bfb32bd8,"Copcut, Droitwich",Copcut,West Midlands,52.266934,-2.15362
 loc-5c141f03e178ef05,"Coseley, Bilston",Coseley,West Midlands,52.555683,-2.086344,gb
 loc-ac1f3e982d832467,"Coton, Nuneaton",Coton,West Midlands,52.521784,-1.467336,gb
 loc-83c398279e529615,"Coventry, West Midlands",Coventry,West Midlands,52.4058,-1.51266,gb
-loc-50b482f3d1176682,"Deritend, Birmingham",Deritend,West Midlands,52.479233,-1.902558,gb
+loc-50b482f3d1176682,"Deritend, Birmingham",Deritend,West Midlands,52.479689,-1.899877,gb
 loc-e6ed4cad7f104018,"Dickens Heath, Shirley",Dickens Heath,West Midlands,52.4006,-1.825874,gb
 loc-47927d999e66d8f6,"Dosthill, Tamworth",Dosthill,West Midlands,52.605231,-1.675064,gb
 loc-e72962af618aefd8,"Droitwich, Worcestershire",Droitwich,West Midlands,52.268101,-2.15369,gb
