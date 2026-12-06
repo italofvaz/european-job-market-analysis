@@ -197,6 +197,7 @@ loc-619fe88cc3734319,"Pforzheim, Baden-Württemberg",Pforzheim,Baden-Württember
 loc-742904f38c63d4b5,"Rastatt, Rastatt (Kreis)",Rastatt,Baden-Württemberg,48.85746,8.20168,de
 loc-c9f84b339f2f015b,"Reutlingen, Reutlingen (Kreis)",Reutlingen,Baden-Württemberg,48.506053,9.202888,de
 loc-5c40a4c04f0d5d81,"Rhein-Neckar-Kreis, Baden-Württemberg",Rhein-Neckar-Kreis,Baden-Württemberg,,,de
+loc-8e8e392ee5425e02,"Rheinau, Mannheim",Rheinau,Baden-Württemberg,49.43332,8.52741,de
 loc-5c54b56c014ac059,"Schmiden, Fellbach",Schmiden,Baden-Württemberg,48.82807,9.26652,de
 loc-82117e440706a269,"Schramberg, Rottweil (Kreis)",Schramberg,Baden-Württemberg,48.206785,8.36941,de
 loc-5ac7c4972fb7884f,"Schwäbisch Hall, Schwäbisch Hall (Kreis)",Schwäbisch Hall,Baden-Württemberg,49.11098,9.74079,de
@@ -526,6 +527,7 @@ loc-31da65e6fd1b636b,"Gremmendorf, Münster",Gremmendorf,Nordrhein-Westfalen,51.
 loc-886f6b16a72b0bd2,"Grevenbroich, Rhein-Kreis Neuss",Grevenbroich,Nordrhein-Westfalen,51.10089,6.61715,de
 loc-781c9850a105d15b,"Hamm-Westen, Hamm",Hamm-Westen,Nordrhein-Westfalen,51.57698,7.89459,de
 loc-0d4e113215b54be3,"Harsewinkel, Gütersloh (Kreis)",Harsewinkel,Nordrhein-Westfalen,51.96615,8.21436,de
+loc-693695fac85dc665,"Heerdt, Düsseldorf",Heerdt,Nordrhein-Westfalen,51.23222,6.72126,de
 loc-a66080b5c7bf5e5e,"Herford (Kreis), Nordrhein-Westfalen",Herford (Kreis),Nordrhein-Westfalen,52.173919,8.618683,de
 loc-1eed4e6fd264d76f,"Herne, Nordrhein-Westfalen",Herne,Nordrhein-Westfalen,51.536192,7.197737,de
 loc-af393bc8875bb6be,"Hilden, Düsseldorf",Hilden,Nordrhein-Westfalen,51.16672,6.93125,de
@@ -837,6 +839,7 @@ loc-2c9181675b436486,"Álava, País Vasco",Álava,País Vasco,42.91,-2.6984,es
 loc-0f8d6e121b024520,"Asturias, Principado de Asturias",Asturias,Principado de Asturias,43.363129,-5.951843,es
 loc-3ef458ff56fd5b24,"Avilés, Asturias",Avilés,Principado de Asturias,43.555444,-5.922247,es
 loc-a315d7c5662c7cd0,"Gijón, Asturias",Gijón,Principado de Asturias,43.547166,-5.662641,es
+loc-b80a6b862aea938b,"Morcín, Asturias",Morcín,Principado de Asturias,43.277768,-5.889791,es
 loc-46be3c33b518cf04,"Nava, Asturias",Nava,Principado de Asturias,43.358764,-5.508228,es
 loc-8338bb7892772353,"Cartagena, Murcia",Cartagena,Región de Murcia,37.600173,-0.982105,es
 loc-a02ac6959b50dfce,Murcia,Murcia,Región de Murcia,37.984364,-1.128541,es
@@ -1053,7 +1056,7 @@ loc-93c38e09bab89456,"Blackfriars, Central London",Blackfriars,London,51.511587,
 loc-fd0342afe8040d4a,"Bloomsbury, Central London",Bloomsbury,London,51.517999,-0.123715,gb
 loc-7d58338fd7fae5bc,"Borough, South East London",Borough,London,51.49984,-0.124663,gb
 loc-5e48c220f3ecba29,"Brixton, South West London",Brixton,London,51.462102,-0.117011,gb
-loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.520377,-0.083373,gb
+loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.518971,-0.087892,gb
 loc-27c74af7f2e9f1d4,"Bromley, South East London",Bromley,London,51.405701,0.01435,gb
 loc-8d5bf110e2445699,"Camden, North West London",Camden,London,51.536522,-0.131504,gb
 loc-5e9277f73975514e,"Camden Town, North West London",Camden Town,London,51.533298,-0.146907,gb
@@ -1382,6 +1385,7 @@ loc-89690db933adb06c,"Irvine, North Ayrshire",Irvine,Scotland,55.615601,-4.66488
 loc-e6e6c1e2b31079e6,"Larbert, Falkirk County",Larbert,Scotland,56.024899,-3.82828,gb
 loc-0e15768bde7cd310,"Leachkin, Inverness",Leachkin,Scotland,57.471199,-4.2751,gb
 loc-ec519601fe477d92,"Leith, Edinburgh",Leith,Scotland,55.976756,-3.173158,gb
+loc-126af1b1e348fff5,"Livingston, West Lothian",Livingston,Scotland,55.897598,-3.51743,gb
 loc-505c4f3f418d1d49,"Motherwell, North Lanarkshire",Motherwell,Scotland,55.789101,-3.99546,gb
 loc-06d042651fa10eca,"New Stevenston, Motherwell",New Stevenston,Scotland,55.791931,-3.987113,gb
 loc-8846105994968f19,"Newbattle, Dalkeith",Newbattle,Scotland,55.892262,-3.057573,gb
