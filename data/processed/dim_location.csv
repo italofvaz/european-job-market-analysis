@@ -126,7 +126,7 @@ loc-2e745de199e3e7b4,"Wangen-Brüttisellen, Uster",Wangen-Brüttisellen,Kanton Z
 loc-160f4c45ee0f9b75,"Winterthur, Kanton Zürich",Winterthur,Kanton Zürich,47.59869,8.77916,ch
 loc-c93426854cf1be59,Winterthur,Winterthur,Kanton Zürich,47.501258,8.72733,ch
 loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.557083,ch
-loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.372219,8.541973,ch
+loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.374173,8.523767,ch
 loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
@@ -524,6 +524,7 @@ loc-81c19d77afd16155,"Gnadental, Neuss",Gnadental,Nordrhein-Westfalen,51.1789,6.
 loc-e4ff5a2117ddf313,"Golzheim, Düsseldorf",Golzheim,Nordrhein-Westfalen,51.24346,6.77216,de
 loc-50520c694498f8b4,"Gremberghoven, Köln",Gremberghoven,Nordrhein-Westfalen,50.90343,7.06065,de
 loc-31da65e6fd1b636b,"Gremmendorf, Münster",Gremmendorf,Nordrhein-Westfalen,51.95368,7.67925,de
+loc-862ccf7a7c1f5bc1,"Greven, Steinfurt (Kreis)",Greven,Nordrhein-Westfalen,52.09207,7.61058,de
 loc-886f6b16a72b0bd2,"Grevenbroich, Rhein-Kreis Neuss",Grevenbroich,Nordrhein-Westfalen,51.10089,6.61715,de
 loc-781c9850a105d15b,"Hamm-Westen, Hamm",Hamm-Westen,Nordrhein-Westfalen,51.57698,7.89459,de
 loc-0d4e113215b54be3,"Harsewinkel, Gütersloh (Kreis)",Harsewinkel,Nordrhein-Westfalen,51.96615,8.21436,de
@@ -750,6 +751,7 @@ loc-e76e6b960c0618f4,"Sant Vicenç dels Horts, Barcelona",Sant Vicenç dels Hort
 loc-24001c4204f296ca,"Santa Oliva, Tarragona",Santa Oliva,Cataluña,41.253752,1.554477,es
 loc-2d651757f7a9a00d,"Tarragona, Cataluña",Tarragona,Cataluña,41.1189,1.2445,es
 loc-3e6f364995123c1b,Tarragona,Tarragona,Cataluña,41.119732,1.258592,es
+loc-cd6a042f429caecf,"Terrassa, Barcelona",Terrassa,Cataluña,41.561227,2.012879,es
 loc-3a5badbc6ffb95ca,"Tordera, Barcelona",Tordera,Cataluña,41.697204,2.717846,es
 loc-acb1f3916e0f4afe,"Vic, Barcelona",Vic,Cataluña,41.930437,2.254434,es
 loc-002a2391513557cc,"Viladecans, Barcelona",Viladecans,Cataluña,41.317325,2.018247,es
@@ -784,6 +786,7 @@ loc-79bb92b2a823a567,"Paracuellos de Jarama, Madrid",Paracuellos de Jarama,Comun
 loc-ad9d4a7175d4489c,"Pinto, Madrid",Pinto,Comunidad de Madrid,40.243182,-3.69825,es
 loc-07f35b8f20dc4205,"Pozuelo de Alarcón, Madrid",Pozuelo de Alarcón,Comunidad de Madrid,40.43594,-3.815816,es
 loc-df52cca512a8ac4f,"Rivas-Vaciamadrid, Madrid",Rivas-Vaciamadrid,Comunidad de Madrid,40.353605,-3.531088,es
+loc-491b001838e3ccf7,"San Agustín del Guadalix, Madrid",San Agustín del Guadalix,Comunidad de Madrid,40.680965,-3.615448,es
 loc-801f87294037ec3b,"San Fernando de Henares, Madrid",San Fernando de Henares,Comunidad de Madrid,40.425604,-3.531872,es
 loc-1dbba5079aa1fd4a,"San Sebastián de los Reyes, Madrid",San Sebastián de los Reyes,Comunidad de Madrid,40.547055,-3.626719,es
 loc-c1e4edffed042643,"Torrejón de Ardoz, Madrid",Torrejón de Ardoz,Comunidad de Madrid,40.459156,-3.47899,es
@@ -792,6 +795,7 @@ loc-c7bc91c9cae61ee7,"Tres Cantos, Madrid",Tres Cantos,Comunidad de Madrid,40.60
 loc-d7f65b2606cc5ae7,"Valdemoro, Madrid",Valdemoro,Comunidad de Madrid,40.188795,-3.671621,es
 loc-1e6d95675128a85f,"Velilla de San Antonio, Madrid",Velilla de San Antonio,Comunidad de Madrid,40.341704,-3.503575,es
 loc-fa120395335fb272,"Villa del Prado, Madrid",Villa del Prado,Comunidad de Madrid,40.277438,-4.304831,es
+loc-6153a38474f96c3f,"Villanueva de la Cañada, Madrid",Villanueva de la Cañada,Comunidad de Madrid,40.447753,-4.003408,es
 loc-f1ff78957efc4ac0,"Badajoz, Extremadura",Badajoz,Extremadura,38.8794,-6.9707,es
 loc-8f0b2f73503d1065,Cáceres,Cáceres,Extremadura,39.473168,-6.371211,es
 loc-8b00ec4522496185,"Majadas, Cáceres",Majadas,Extremadura,39.990693,-5.714893,es
@@ -894,6 +898,7 @@ loc-f9f5d9de6edd17af,"Loughborough, Leicestershire",Loughborough,East Midlands,5
 loc-da270688a8a35501,"Mansfield, Nottinghamshire",Mansfield,East Midlands,53.143902,-1.1991,gb
 loc-6010ae9f4f258488,"Mansfield Woodhouse, Mansfield",Mansfield Woodhouse,East Midlands,53.144079,-1.197067,gb
 loc-b7d9703210389521,"Marehay, Ripley",Marehay,East Midlands,53.032398,-1.40674,gb
+loc-94284ac2a634d53c,"Netherfield, Nottingham",Netherfield,East Midlands,52.956763,-1.0798,gb
 loc-89132046a853583d,"New Ollerton, Newark",New Ollerton,East Midlands,53.214001,-1.00655,gb
 loc-b0ddf17f967e4094,"New York, Lincoln",New York,East Midlands,53.080399,-0.138838,gb
 loc-c62ad5bb89a341b9,"Newark, Nottinghamshire",Newark,East Midlands,53.0765,-0.81,gb
@@ -1133,7 +1138,7 @@ loc-63d9755957fbac78,"Park Royal, North West London",Park Royal,London,51.529528
 loc-b29bb48510844d56,"Pentonville, North London",Pentonville,London,51.52517,-0.117222,gb
 loc-01b4528ab1a58331,"Petts Wood, Orpington",Petts Wood,London,51.384131,0.077425,gb
 loc-e8a93105899e3fe5,"Piccadilly, West London",Piccadilly,London,51.511351,-0.137679,gb
-loc-496a9afd651a67f0,"Pimlico, South West London",Pimlico,London,51.489086,-0.139816,gb
+loc-496a9afd651a67f0,"Pimlico, South West London",Pimlico,London,51.487458,-0.134008,gb
 loc-5304cd265b2212d5,"Poplar, East London",Poplar,London,51.504622,-0.016295,gb
 loc-b4dfea9f91dd0c8a,"Putney, South West London",Putney,London,51.462601,-0.216308,gb
 loc-621e4d82a7ca6d42,"Richmond, West London",Richmond,London,51.458503,-0.306722,gb
@@ -1150,6 +1155,7 @@ loc-a09a58c913df1b20,"South Wimbledon, South West London",South Wimbledon,London
 loc-db7fbd04978a779e,"Southgate, North London",Southgate,London,51.633528,-0.126711,gb
 loc-5ca07b75e0911779,"Southwark, South East London",Southwark,London,51.506065,-0.084722,gb
 loc-0cb97658329bc401,"Spitalfields, East London",Spitalfields,London,51.52019,-0.077975,gb
+loc-c61dc2c3425ef65b,"St James's, South West London",St James's,London,51.50722,-0.138583,gb
 loc-c2091f9bc3642ac4,"St John's Wood, North West London",St John's Wood,London,51.518663,-0.174871,gb
 loc-eaf19fc3739a85db,"St Lukes, Central London",St Lukes,London,51.52727,-0.089124,gb
 loc-ca8ba0418cc5f90e,"St Paul's, Central London",St Paul's,London,51.514278,-0.093838,gb
@@ -1216,7 +1222,7 @@ loc-73f15a8f8b4acb47,"Thornaby, Stockton-On-Tees",Thornaby,North East England,54
 loc-09b1e00cae945e70,"Tyne & Wear, North East England",Tyne & Wear,North East England,,,gb
 loc-dceae36589e205d9,"Alderley Edge, Cheshire",Alderley Edge,North West England,53.300499,-2.24593,gb
 loc-4c10ce42e6da948b,"Altrincham, Greater Manchester",Altrincham,North West England,53.383801,-2.3547,gb
-loc-0ef206a31177c561,"Ardwick, Manchester",Ardwick,North West England,53.47688,-2.229808,gb
+loc-0ef206a31177c561,"Ardwick, Manchester",Ardwick,North West England,53.470734,-2.214273,gb
 loc-0376964dec97fef7,"Ashley, Altrincham",Ashley,North West England,53.355533,-2.342932,gb
 loc-59126531ffd3491f,"Ashton-Under-Lyne, Greater Manchester",Ashton-Under-Lyne,North West England,53.490037,-2.102102,gb
 loc-47ab5779c972c743,"Bamber Bridge, Preston",Bamber Bridge,North West England,53.719393,-2.638852,gb
@@ -1346,7 +1352,7 @@ loc-62cc0c8bb0fb2727,"Magheralin, Craigavon",Magheralin,Northern Ireland,54.4674
 loc-6ceef63967771cc5,"Newcastle, County Down",Newcastle,Northern Ireland,54.208401,-5.89172,gb
 loc-c21e7cc97a28feeb,"Newtownabbey, County Antrim",Newtownabbey,Northern Ireland,54.727512,-5.997899,gb
 loc-028688f5a5d8b44f,"Newtownards, Ards",Newtownards,Northern Ireland,54.595001,-5.70311,gb
-loc-4d23abb03ccb76ad,"Ormeau, Belfast",Ormeau,Northern Ireland,54.596111,-5.923087,gb
+loc-4d23abb03ccb76ad,"Ormeau, Belfast",Ormeau,Northern Ireland,54.597231,-5.928105,gb
 loc-5261a14d773df4cb,"Randalstown, Antrim",Randalstown,Northern Ireland,54.748901,-6.3156,gb
 loc-cda98908c909fa14,"Saintfield, Ballynahinch",Saintfield,Northern Ireland,54.460899,-5.82512,gb
 loc-d47b1e2fad2636cf,"Stranmillis, Belfast",Stranmillis,Northern Ireland,54.570202,-5.93829,gb
@@ -1668,6 +1674,7 @@ loc-bd5d572599f5def1,"Somerset, South West England",Somerset,South West England,
 loc-dd04dfa84610e6a3,"South Marston, Swindon",South Marston,South West England,51.595452,-1.73327,gb
 loc-35b3031fd0404221,"South West England, UK",South West England,South West England,50.950482,-3.230444,gb
 loc-8ff57ce3336221c0,"St. Augustines, Bristol",St. Augustines,South West England,51.455182,-2.597022,gb
+loc-882ed2788736552c,"St. James, Bristol",St. James,South West England,51.455578,-2.59163,gb
 loc-fb872b5313e7ef7b,"Stanley, Chippenham",Stanley,South West England,51.448252,-2.060621,gb
 loc-222da67e43c86168,"Stapleton, Bristol",Stapleton,South West England,51.500211,-2.547491,gb
 loc-98077dcd1b6fa0f7,"Staverton Technology Park, Staverton",Staverton Technology Park,South West England,51.897497,-2.170934,gb
