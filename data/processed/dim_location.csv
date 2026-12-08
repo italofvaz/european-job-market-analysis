@@ -41,7 +41,7 @@ loc-3c6e94bc6681ce3d,"Choulex, Genf",Choulex,Kanton Genf,46.220717,6.224729,ch
 loc-ffcecd85186c02eb,"Chêne-Bougeries, Genf",Chêne-Bougeries,Kanton Genf,46.198283,6.166045,ch
 loc-1117e1e8db95a754,Genf,Genf,Kanton Genf,46.206338,6.146335,ch
 loc-12b70a2ddf0a4493,"Kanton Genf, Schweiz",Kanton Genf,Kanton Genf,46.206338,6.146335,ch
-loc-0df328c5c699c2ad,"Le Grand-Saconnex, Genf",Le Grand-Saconnex,Kanton Genf,46.23623,6.126315,ch
+loc-0df328c5c699c2ad,"Le Grand-Saconnex, Genf",Le Grand-Saconnex,Kanton Genf,46.223905,6.109305,ch
 loc-84ccd12c7418a5d6,"Meyrin, Genf",Meyrin,Kanton Genf,46.228996,6.071446,ch
 loc-299f8f6aed903c16,"Plan-les-Ouates, Genf",Plan-les-Ouates,Kanton Genf,46.16835,6.11779,ch
 loc-01eea718cf7e67cc,"Vernier, Genf",Vernier,Kanton Genf,46.217026,6.084291,ch
@@ -334,7 +334,7 @@ loc-ab8116bde6f2d4d0,"Prenzlauer Berg, Berlin",Prenzlauer Berg,Berlin,52.55114,1
 loc-1ac66021002c1f93,"Reinickendorf, Berlin",Reinickendorf,Berlin,52.57426,13.34778,de
 loc-1b467572ea105df1,"Schöneberg, Berlin",Schöneberg,Berlin,52.48688,13.35719,de
 loc-74d1585dd959d789,"Tiergarten, Berlin",Tiergarten,Berlin,52.50961,13.32966,de
-loc-76c3035af8cd1433,"Wedding, Berlin",Wedding,Berlin,52.53261,13.3777,de
+loc-76c3035af8cd1433,"Wedding, Berlin",Wedding,Berlin,52.54629,13.35917,de
 loc-768a73be4ca9fbe7,"Wilmersdorf, Berlin",Wilmersdorf,Berlin,52.49502,13.31478,de
 loc-cecf8fbb6bd01182,"Erkner, Oder-Spree (Kreis)",Erkner,Brandenburg,52.42005,13.75408,de
 loc-a524296cfa54b9cb,"Neuenhagen bei Berlin, Märkisch-Oderland (Kreis)",Neuenhagen bei Berlin,Brandenburg,52.525614,13.695518,de
@@ -741,6 +741,7 @@ loc-543271e7c9a06c5f,"Olèrdola, Barcelona",Olèrdola,Cataluña,41.319893,1.7210
 loc-cb30a18005c1f7bb,"Palau-solità i Plegamans, Barcelona",Palau-solità i Plegamans,Cataluña,41.587394,2.180682,es
 loc-e771136aa8629cef,"Parets del Vallès, Barcelona",Parets del Vallès,Cataluña,41.57329,2.234477,es
 loc-5cb09c1368701d03,"Polinyà, Barcelona",Polinyà,Cataluña,41.56381,2.176411,es
+loc-cde3f537b379059a,"Reus, Tarragona",Reus,Cataluña,41.155968,1.107799,es
 loc-8531ed2339d75b44,"Rubí, Barcelona",Rubí,Cataluña,41.512789,2.061716,es
 loc-bab4e3475641f706,"Sabadell, Barcelona",Sabadell,Cataluña,41.542101,2.113898,es
 loc-5ba919580a222956,"Sallent, Barcelona",Sallent,Cataluña,41.79935,1.910289,es
@@ -845,6 +846,7 @@ loc-3ef458ff56fd5b24,"Avilés, Asturias",Avilés,Principado de Asturias,43.55544
 loc-a315d7c5662c7cd0,"Gijón, Asturias",Gijón,Principado de Asturias,43.547166,-5.662641,es
 loc-b80a6b862aea938b,"Morcín, Asturias",Morcín,Principado de Asturias,43.277768,-5.889791,es
 loc-46be3c33b518cf04,"Nava, Asturias",Nava,Principado de Asturias,43.358764,-5.508228,es
+loc-414555f1ac80280d,"Parres, Asturias",Parres,Principado de Asturias,43.397494,-5.186715,es
 loc-8338bb7892772353,"Cartagena, Murcia",Cartagena,Región de Murcia,37.600173,-0.982105,es
 loc-a02ac6959b50dfce,Murcia,Murcia,Región de Murcia,37.984364,-1.128541,es
 loc-706645f610b52f09,"Puerto Lumbreras, Murcia",Puerto Lumbreras,Región de Murcia,37.562298,-1.808677,es
@@ -875,6 +877,7 @@ loc-b9cb43043fded168,"Desford, Leicester",Desford,East Midlands,52.625702,-1.294
 loc-c5d2bc05de5d4a3c,"Diseworth, Derby",Diseworth,East Midlands,52.826474,-1.330627,gb
 loc-6f46d3fe9f88155f,"Earl Shilton, Leicester",Earl Shilton,East Midlands,52.574442,-1.317324,gb
 loc-c15cd185ca92694f,"East Midlands, UK",East Midlands,East Midlands,52.934907,-0.846093,gb
+loc-5e82c1c9b61966be,"Epperstone, Nottingham",Epperstone,East Midlands,53.023899,-1.019212,gb
 loc-0e8496753025e83f,"Gonerby Hill Foot, Grantham",Gonerby Hill Foot,East Midlands,52.909688,-0.654097,gb
 loc-e77bc0f3430edbb7,"Grove Park, Enderby",Grove Park,East Midlands,52.590087,-1.196858,gb
 loc-554cd4dc8bb0d1bd,"Halam, Newark",Halam,East Midlands,53.082555,-0.989307,gb
@@ -1426,6 +1429,7 @@ loc-22c923789141bc46,"Bicester, Oxfordshire",Bicester,South East England,51.902,
 loc-200b952606607063,"Biggin Hill, Westerham",Biggin Hill,South East England,51.311199,0.035201,gb
 loc-ffd930f2f9eb856c,"Binfield, Bracknell",Binfield,South East England,51.415438,-0.786785,gb
 loc-3d6055888b6e10bd,"Bisham, Marlow",Bisham,South East England,51.572209,-0.761477,gb
+loc-1d31e0bb2f89d9d5,"Blackwater, Camberley",Blackwater,South East England,51.333003,-0.777737,gb
 loc-eb838eccd9085326,"Bobbing, Sittingbourne",Bobbing,South East England,51.352533,0.715736,gb
 loc-ada834c119d3e9aa,"Bodicote, Banbury",Bodicote,South East England,52.062235,-1.341226,gb
 loc-23a1d7e772639a38,"Botley, Oxford",Botley,South East England,51.753658,-1.295228,gb
@@ -1476,7 +1480,8 @@ loc-ad3ba1666b773227,"Eddington, Hungerford",Eddington,South East England,51.412
 loc-ed8bbf09a1469290,"Emberton, Olney",Emberton,South East England,52.1523,-0.70313,gb
 loc-abc54aefc74204d6,"Englefield, Reading",Englefield,South East England,51.428224,-1.099804,gb
 loc-5ac335d521b9a6b3,"Eton, Windsor",Eton,South East England,51.475458,-0.626929,gb
-loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.331275,-0.268421,gb
+loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.341191,-0.250554,gb
+loc-ce93767a9c78a83c,"Falmer, Brighton",Falmer,South East England,50.865299,-0.076314,gb
 loc-bb332e2f4ec75c11,"Fareham, Hampshire",Fareham,South East England,50.851501,-1.17902,gb
 loc-b7246b0c9242853d,"Fareham Common, Fareham",Fareham Common,South East England,50.852137,-1.193255,gb
 loc-97097e4341f237d3,"Farnborough, Hampshire",Farnborough,South East England,51.279337,-0.792424,gb
@@ -1590,6 +1595,7 @@ loc-d2a150a59c3582be,"Westfield, Hastings",Westfield,South East England,50.85603
 loc-eae9a93f0da811e2,"Weybridge, Surrey",Weybridge,South East England,51.372002,-0.4527,gb
 loc-69cecb9dfca8e1a3,"Whitchurch, Hampshire",Whitchurch,South East England,51.2299,-1.33896,gb
 loc-5808666e8744e907,"Whiteley, Fareham",Whiteley,South East England,50.876932,-1.23823,gb
+loc-3224425b7a6a35da,"Whitfield, Dover",Whitfield,South East England,51.172515,1.282169,gb
 loc-14cdf5af2538b1c5,"Willesborough, Ashford",Willesborough,South East England,51.147164,0.875883,gb
 loc-549e85b82183f6a5,"Winchester, Hampshire",Winchester,South East England,51.062901,-1.3165,gb
 loc-538edd1768d7fb37,"Windsor, Windsor & Maidenhead",Windsor,South East England,,,gb
@@ -1687,6 +1693,7 @@ loc-6b877420bf05de95,"Swindon, Wiltshire",Swindon,South West England,51.558399,-
 loc-74a1410d785817e8,"Syde, Cheltenham",Syde,South West England,51.7967,-2.07418,gb
 loc-63edacb54dae48ef,"Taunton, Somerset",Taunton,South West England,51.014702,-3.10345,gb
 loc-612f5fe814be445b,"Temple Meads, Bristol",Temple Meads,South West England,51.455181,-2.584731,gb
+loc-0599e0466ba1a40e,"Tilshead, Salisbury",Tilshead,South West England,51.229532,-1.945242,gb
 loc-3ba85ef58f8c2bf4,"Treleigh Wood, Redruth",Treleigh Wood,South West England,50.242083,-5.223721,gb
 loc-3f21581d15990953,"Venn, Dartmouth",Venn,South West England,50.347316,-3.590221,gb
 loc-17dbeb2859372988,"Warminster, Wiltshire",Warminster,South West England,51.204899,-2.18122,gb
@@ -1851,6 +1858,7 @@ loc-f6a916dfd13a2321,"Worcestershire, West Midlands",Worcestershire,West Midland
 loc-f1f53161c9b2d8f0,"Allerthorpe, York",Allerthorpe,Yorkshire And The Humber,53.923684,-0.810804,gb
 loc-39cd907304da7c2d,"Altofts, Normanton",Altofts,Yorkshire And The Humber,53.70022,-1.415766,gb
 loc-6e927c424305c95f,"Armley, Leeds",Armley,Yorkshire And The Humber,53.788848,-1.600465,gb
+loc-63141387fef27380,"Aspley, Huddersfield",Aspley,Yorkshire And The Humber,53.646539,-1.781902,gb
 loc-aeaa4c410fa72411,"Barnsley, South Yorkshire",Barnsley,Yorkshire And The Humber,53.552898,-1.48127,gb
 loc-8dc01c9612917c73,"Batley, West Yorkshire",Batley,Yorkshire And The Humber,53.716999,-1.63489,gb
 loc-f00a40ebbd3d67b4,"Beeston, Leeds",Beeston,Yorkshire And The Humber,53.777358,-1.557411,gb
