@@ -240,6 +240,7 @@ co-4a778a1ca845d0ac,Swisscom,True,ch
 co-b8d94b1a7965b89b,Swisslinx,True,ch
 co-617a9445bc83c719,Swisslinx AG,True,ch
 co-e9cb2a3251cecea1,TELUS Digital,True,ch
+co-39b103f3709b404d,Takeda,True,ch
 co-b85d39e04023c7bb,Talan,True,ch
 co-ce839921376fc310,Talents Connection SARL,True,ch
 co-cf42b82e7aeeb944,Team Partners,True,ch
@@ -285,6 +286,7 @@ co-c3a236d304962774,Xurce AG,True,ch
 co-1c294ca86a39fb53,Zurich Flughafen AG,True,ch
 co-d4eed1679244b27e,Zurich Instruments,True,ch
 co-98c8b371df6e8647,Zweifel Chips & Snacks AG,True,ch
+co-aaae9cd7420c3d9b,Zweifel Unternehmungen,True,ch
 co-a13b2855961013e0,Zühlke,True,ch
 co-deed271d9fd9908c,Zürcher Kantonalbank und ihre Tochtergesellschaften,True,ch
 co-bb1bcdd4688a0d71,Zürich Versicherungs-Gesellschaft AG / Zurich Insurance Company Ltd / Zurich Compagnie d'Assurances SA,True,ch
@@ -590,6 +592,7 @@ co-5a5164251cec29a1,Creditreform,True,de
 co-24cbd7554ebd50e5,Crewmeister,True,de
 co-1f7b56aff78e71db,Crédit Agricole,True,de
 co-fb7e956bed1801c9,Cs2 ITEC GmbH Co. KG,True,de
+co-7290699ab4a61543,Cubic,True,de
 co-960f05d894e69be0,Culligan Deutschland GmbH,True,de
 co-5951cc7f09dca1a5,DAP GmbH,True,de
 co-5e5556ed2f243b6a,DATEV,True,de
@@ -959,6 +962,8 @@ co-ff7f3ecc2b992da3,Kleinanzeigen.de,True,de
 co-25f38fcd15c602e3,KnowWay GmbH,True,de
 co-f69333c7cdb523bf,Kofaldt GmbH,True,de
 co-edf16f2c597f5f76,Kolibri Games,True,de
+co-c881f6772cca94a4,Konsumgüter/Gebrauchsgüter Karriere,True,de
+co-7b3d9760ace00b00,Konzernzentrale,True,de
 co-ea6a04cf2635649b,Kooku Recruiting GmbH,True,de
 co-39ac4748ef3410cc,Kärcher,True,de
 co-d36b1624e54b8bed,L-One Systems,True,de
@@ -990,6 +995,7 @@ co-06ac7fda885ed04c,Lenz & Gomez Personaldienstleistungen,True,de
 co-5df41ad59fec9d3b,Lenz & Gomez Personaldienstleistungen GmbH,True,de
 co-13efab179058418f,Leonardo Hotels Headoffice,True,de
 co-92e8ce1b52b98238,Leuchtmehr GmbH,True,de
+co-f6cac4426033a263,Levi Strauss,True,de
 co-5f9c70f05fdd389c,LexisNexis Risk Solutions,True,de
 co-b8e4fc62e7db171b,Lidl Stiftung & Co KG,True,de
 co-614c9a4e2a759c3e,Liebherr-Hausgeräte Ochsenhausen GmbH,True,de
@@ -1161,6 +1167,7 @@ co-f34e33ee347bd771,QA Tools GmbH,True,de
 co-61981db22a30b1af,QPLIX,True,de
 co-3bbd8aed5d52acd1,QPLIX GmbH,True,de
 co-c8ad576fd5fe2675,QUANTO Solutions,True,de
+co-05542ac5139755cc,QUNIS GmbH,True,de
 co-56735da25cbc7312,Qonto,True,de
 co-5f17d869b9417c58,Quantexa,True,de
 co-c4bd0a43faa737a2,Quantum-Systems GmbH,True,de
@@ -1321,6 +1328,7 @@ co-cd223a0687a570c7,Stadtwerke München GmbH,True,de
 co-f11c7169b106acc7,Stadtwerke Osnabrück AG,True,de
 co-3c8bab31c4554ef4,Stage Entertainment,True,de
 co-bfbf756e8dc65d61,Standard Life Versicherung,True,de
+co-66acb31ef76e0580,Stark,True,de
 co-4fa985ec96effee1,Start To Finish Consulting GmbH,True,de
 co-1117d3303bfb8cf9,State Street,True,de
 co-8c0fe89dfb65d22b,Statkraft,True,de
@@ -1382,6 +1390,7 @@ co-7ec3da0f86a552d1,ThePioneer,True,de
 co-29d330d61f26d737,Thüringer Netkom GmbH,True,de
 co-e8735ae28059469d,Tierarzt Plus GmbH,True,de
 co-0fbd55a580c2ee36,Tintschl AG,True,de
+co-b7f97204d847e370,Transport & Logistik Karriere,True,de
 co-2fa917976ab384e6,Travelcircus GmbH,True,de
 co-3ac8daf6786e27dc,Trelleborg Sealing Solutions Germany GmbH,True,de
 co-18baea1bf094638c,Trianel,True,de
@@ -1632,6 +1641,7 @@ co-84570f6246fd5633,segmenta communications,True,de
 co-7fa72a58140d0374,sms Consulting,True,de
 co-2345990950c65b84,social sweethearts GmbH,True,de
 co-0de70cf065e32438,spp direkt,True,de
+co-7fe4dfb03e592e53,spp direkt GmbH - IT & Engineering,True,de
 co-d8adb13909f2d09c,stylink Social Media,True,de
 co-beef0f3fa76208a5,tante-e,True,de
 co-310e896647dde099,tech11,True,de
@@ -1697,6 +1707,7 @@ co-5c38e7db8d0f9c9d,AWWG,True,es
 co-51ba758b16bfec14,AXA,True,es
 co-48f1e25557f18b9c,AXA España,True,es
 co-b56401c5452bd77a,AXON-Networks,True,es
+co-4cbcd6b79fdd2fac,Aark Tech Solutions GmbH,True,es
 co-739019c6fb9444c6,Abi Global Health,True,es
 co-365b2bb54bc84d18,Acca Careers,True,es
 co-2881470e28a97e04,Accenture,True,es
@@ -1736,6 +1747,7 @@ co-75c06edbfc29393a,"Airbus Helicopters España, Sa",True,es
 co-17929dc5620786b8,Airbus SE,True,es
 co-0962aef410e379ff,Airhelp,True,es
 co-d0df88194fc13e9d,Airservices,True,es
+co-3337f2d8ae79fde1,Akens\\Nordburg,True,es
 co-c3adf60bc006255d,Akka Technologies,True,es
 co-1902b5a515f247ab,Akkodis,True,es
 co-5eef53fef88162cb,Alantra Investment Managers,True,es
@@ -1934,9 +1946,9 @@ co-642a387d1f79dad0,CHAMP Cargosystems,True,es
 co-7b6c8826c5062064,CHEP,True,es
 co-764e44fd77b79137,CONVOTIS Iberia,True,es
 co-de6347b541f0e3c0,CORUS Consulting,True,es
+co-ee575585aa52d3b8,CaixaBank,True,es
 co-e8f960a3e7a890ba,CaixaBank Group,True,es
 co-6feb038d5055f973,CaixaBank S.A.,True,es
-co-ee575585aa52d3b8,Caixabank,True,es
 co-99f342778f813946,Caixabank Digital Hub,True,es
 co-95d457b399805a6a,"Caixabank, S.A",True,es
 co-113384acc7b23eab,Capgemini,True,es
@@ -2034,6 +2046,7 @@ co-2fabcc7071c01089,DXC Luxoft,True,es
 co-bc17c8bdfda8edaa,DXC Technology,True,es
 co-b88607323d60e90b,DXC Technology Company,True,es
 co-50a9909020f16a03,DXC Technology España,True,es
+co-6e5846f24b36a32c,Daikin Europe N.V.,True,es
 co-b3fca929e5a13835,Daikin Europe NV,True,es
 co-9bd91661aabb0e4b,Dana,True,es
 co-3b5b0fbda7a535c3,Dana Incorporated,True,es
@@ -2196,6 +2209,7 @@ co-7189a05e29f7e22f,Fundación Para La Investigación Biomédica Del Hospital Gr
 co-6e7dcf578df373da,Fundcraft,True,es
 co-ae08bcca3d221a07,Further Group,True,es
 co-7540f4d85c3c9d8a,"GBT Solutions, Lda",True,es
+co-72f846bbf36de5a9,"GEB Gesban Servicios Administrativos Globales, S.L.",True,es
 co-7e20fd151d23f100,GFT España,True,es
 co-3d2fe307096a2fed,GFT Technologies,True,es
 co-e6ef4318b54924c8,GFT Technologies España,True,es
@@ -2321,7 +2335,6 @@ co-630271398daeacda,Huxley,True,es
 co-34eff464f1e8d0da,Huzzle,True,es
 co-5e283ad2e98ac053,Huzzle ?,True,es
 co-12c9aabbddecf53d,IAG Cargo,True,es
-co-c96361cca2becddd,IAG Transform,True,es
 co-f7ab9e4310d5a8ea,ID Logistics España,True,es
 co-747482404ec86cbf,IE Group,True,es
 co-add353024b34f404,IE University,True,es
@@ -2342,6 +2355,7 @@ co-58feb06d91121ed2,IQVIA Solutions Poland Sp. z o.o.,True,es
 co-6ecd5efcd36bed42,IRIUM - Spain,True,es
 co-283afaaeed9c59cc,"ISCAREM Human Resources, S.L.",True,es
 co-32d756091ce2c77b,ISS Profesionalia,True,es
+co-c96361cca2becddd,Iag Transform,True,es
 co-ecdde82a134b0d02,Iberchem,True,es
 co-03ad39c9e48b2766,Iberdrola SA,True,es
 co-5e0c5495536975f3,Iberia,True,es
@@ -2395,7 +2409,6 @@ co-e4220b51f7510261,Iriumspain,True,es
 co-0a74a3ff87c8115e,"Iron Mountain Mexico, S. De R.L. De C.V.",True,es
 co-5d7de8f967ea54ee,It International Mobility,True,es
 co-0dcb7ed99b5c15d0,It Partner,True,es
-co-4e96fc97bd1ec7c9,Italenters,True,es
 co-5da97f540778f9f8,Izertis,True,es
 co-9502b40c10c7177d,J&J Family of Companies,True,es
 co-13990d7389714ae9,JA Solar,True,es
@@ -2609,7 +2622,8 @@ co-5d3d941f17329e40,Nestle SA,True,es
 co-3dd86ec9a7d5b537,Nestlé,True,es
 co-7108051f1ae07481,Nestlé Nespresso SA,True,es
 co-2743e25ff0c4270c,Neurons Lab,True,es
-co-500986508b7ae87d,Neurored Tms & Scm,True,es
+co-500986508b7ae87d,Neurored TMS & SCM,True,es
+co-d7b4a79e002d9876,Next Ventures,True,es
 co-5bab02b6135836d1,Nextlane,True,es
 co-c0e0db352796c097,Nexus Energia,True,es
 co-a7e954c7cfb4e554,"Nfq Advisory, Solutions, Outsourcing",True,es
@@ -2647,8 +2661,8 @@ co-a5e248d7212b7d97,Oficina de Treball del SOC,True,es
 co-5b64774905cd0a89,Ogury,True,es
 co-a94b48657df3486f,Oliver Wyman,True,es
 co-b9978a3c44dadb72,"Oliver Wyman, LLC",True,es
-co-4bec44dc833931d5,"Omega CRM Consulting, S.L.U.",True,es
 co-5a6bcc56f61de76c,"Omega CRM, A Merkle Company",True,es
+co-4bec44dc833931d5,"Omega Crm Consulting, S.L.U.",True,es
 co-91f672d01315290b,Omilia,True,es
 co-e5a930169b4eed15,Omterra,True,es
 co-06f62b4fd434c883,Omya,True,es
@@ -2793,7 +2807,6 @@ co-5b147b2ad8f2ba1c,SCRM Lidl International Hub,True,es
 co-99a625b71e77c8c4,SEAT,True,es
 co-9e19a27b3510dc2b,SEREM Consultoría Empresarial,True,es
 co-5f6685d3e23123eb,SEUR,True,es
-co-b8e2c2fbbd9487ad,SGS,True,es
 co-b99602047fca8314,SGS & Co,True,es
 co-344345b550d540b3,SIX Group Services Ltd.,True,es
 co-168edc0c9d3261f0,SIXT,True,es
@@ -2858,6 +2871,7 @@ co-b1f2ae5a7f210b0b,Serbatic,True,es
 co-9042a1942045815a,Serveo,True,es
 co-e774a6ae7931bafd,Serviguide BPO,True,es
 co-db702c86a4ced513,Set Europa,True,es
+co-b8e2c2fbbd9487ad,Sgs,True,es
 co-b3f58b8446c83616,Shakers,True,es
 co-dd4f3a346c2a8445,Shalion,True,es
 co-ed7681e22e240a9f,Shine,True,es
@@ -2899,6 +2913,7 @@ co-59a78a7c014b2f4b,SoftServe Inc.,True,es
 co-d0ae63d17dff8a8b,Softlanding,True,es
 co-0e90376b2a15d9c1,Softonic,True,es
 co-c670969b50aabaa6,Softtek,True,es
+co-6b0a39393bf83572,Solaria,True,es
 co-5477eba321ce3c9f,Solaria Energía Y Medio Ambiente,True,es
 co-7ca16d76937f1e8c,Solera,True,es
 co-5e59116bcc616074,Soltel Group,True,es
@@ -2979,6 +2994,7 @@ co-d67afb99d03628ac,"Teladoc Health, Inc.",True,es
 co-261321d322425630,Teleflex Incorporated,True,es
 co-82fb24a9c39abbcc,Telefónica,True,es
 co-bce0b07f972433d3,Teleperformance Spain,True,es
+co-108ae8c364755f60,Templeton & Partners - Innovative & Inclusive Hiring Solutions,True,es
 co-2ce29e4a839df417,Temps,True,es
 co-fef6594bd19d172e,Tenth Revolution Group,True,es
 co-8de90b1e68c54836,Testing Site - JPMC,True,es
@@ -3171,6 +3187,8 @@ co-c68cdbfd32aa5c15,emineo,True,es
 co-48149e7b96927bfa,emineo.ch,True,es
 co-ce46cce21e7fdce3,fhios smart knowledge,True,es
 co-488b3b830189bfe5,greenyellow.com,True,es
+co-ac08675d9b387710,iRobot,True,es
+co-4e96fc97bd1ec7c9,iTalenters,True,es
 co-d39c7c6bb7772d5c,iVascular,True,es
 co-6a9fbc1bfb842d4a,improving,True,es
 co-833b8a01477e4455,keapps,True,es
@@ -3469,6 +3487,7 @@ co-69e44b8ed65296ba,Bank of Montreal,True,gb
 co-e665e1576e1467d3,Barbour And Sons,True,gb
 co-2a1c388d48e4446c,Barclays,True,gb
 co-262637f0ac42993d,Barclays Bank,True,gb
+co-90f220d3438e6c00,Baringa,True,gb
 co-9c53236600c95969,Barnet Council,True,gb
 co-30d4657b1eb8228e,Barnsley College,True,gb
 co-15cd8a0870cc16ed,Barracuda Networks,True,gb
@@ -3496,6 +3515,7 @@ co-518c585530c793eb,Berneslai Homes,True,gb
 co-97e3c5b0088b96b6,Bernicia,True,gb
 co-bf07a3cc5ecb6f42,Beta,True,gb
 co-9727bca8b0bd90fa,Bettys & Taylors Group,True,gb
+co-6da09d8e113d374e,Beyondly Global,True,gb
 co-efe4099d954006fc,Bibby Financial Services,True,gb
 co-33f81684d01c3654,Bicester Village,True,gb
 co-99a045b14fcd3971,Biffa Waste Services,True,gb
@@ -3757,6 +3777,7 @@ co-5875bf3561a02de0,Comcast,True,gb
 co-2cbbeecfeb9a1dfa,Commercial Services,True,gb
 co-f9ce676cc97e95b3,Commercial Services Group,True,gb
 co-a0571df246e9986b,Commonwealth Bank of Australia,True,gb
+co-c52e8c82c813dc71,Commonwealth Secretariat,True,gb
 co-daf2bac29caa9c2c,Communicate Recruitment Solutions LTD,True,gb
 co-e42a046480efcca7,Communitas Clinics,True,gb
 co-167b5f48f507eaec,Community Eye Care CHEC,True,gb
@@ -4182,6 +4203,7 @@ co-9b94df1aaca1f65f,Galliford Try,True,gb
 co-f7dde14baed92a4e,Games Workshop Limited,True,gb
 co-f1b8751b5f904131,Gamma,True,gb
 co-81b33e904def670c,Gartner,True,gb
+co-318de85546db894b,Gateley,True,gb
 co-e4a426b4bb274868,Gattaca,True,gb
 co-0121d8297b6f962c,Gattaca PBS,True,gb
 co-d412b048ff8c08dc,Gazelle Global Consulting Limited,True,gb
@@ -4253,6 +4275,7 @@ co-99aa8ab9429d4c5e,HCA Healthcare,True,gb
 co-a16241b68e0ec490,HDI,True,gb
 co-4228cea649b4e937,HGF,True,gb
 co-8310bc8c6b84dfc8,HH Global,True,gb
+co-4c773e37f0c2d141,HISL Hastings Insurance Services,True,gb
 co-14eb7060c03e2a39,HM Treasury,True,gb
 co-6c73eca00273cbbd,HOOPLE LTD,True,gb
 co-42fdf7d85798354e,HP,True,gb
@@ -4827,6 +4850,7 @@ co-99b2789ff6801f7d,Morgan Philips Group,True,gb
 co-16652ca12ffb1c6c,Morgan Philips Specialist Recruitment,True,gb
 co-1f56b75011988008,Morgan Stanley,True,gb
 co-cbf08d567e1079dc,Morson Edge,True,gb
+co-011f4466ef97bb10,Morson Edge Professional Services,True,gb
 co-9064f647e719f8f9,"Mosaic Recruitment Ltd.,",True,gb
 co-6185d6bf1f0f69a0,Motability Operations,True,gb
 co-19bc60df81c10f0d,Motion Applied,True,gb
@@ -4936,6 +4960,7 @@ co-df0af491cbb8ee40,North West Ambulance Service NHS Trust,True,gb
 co-ad6315e9e9204167,North Yorkshire Council,True,gb
 co-5f451d455907b8b4,North yorkshire county council,True,gb
 co-eb602ec753b9f7a9,"NorthCoast Asset Management, LLC",True,gb
+co-bccb768840ffeb81,NorthStandard,True,gb
 co-a715ba5be4f7d4a3,Northamptonshire Healthcare Foundation Trust,True,gb
 co-64a2f92ce3c5e74b,Northern Trust,True,gb
 co-24f06000775bcae4,Northramp LLC,True,gb
@@ -5029,6 +5054,7 @@ co-4cfaa5a7f5ff0cdc,PIMCO,True,gb
 co-64af708c9f37aa41,PRGX,True,gb
 co-2468d478ddb3e9cb,PRGX Global,True,gb
 co-9e6ffa0990f75b19,"PRGX Global, Inc",True,gb
+co-c3db408734409e02,PRO GLOBAL,True,gb
 co-9ea8e955a3f9e9d3,PRO spectus,True,gb
 co-b85948ea9c44bc14,PWE Recruitment Group,True,gb
 co-ba7e3109a2200a54,PZ Cussons,True,gb
@@ -5253,6 +5279,7 @@ co-adeefa71acb7a0f0,Reperio Human Capital,True,gb
 co-410bc13740fbc628,Republic,True,gb
 co-b47d5246b6a6f951,Residential Management Group,True,gb
 co-65bdce491bdd3b39,Resourgenix Ltd,True,gb
+co-de521f26e1530e33,Restore,True,gb
 co-a5046f9bd9044e7f,Restore Plc,True,gb
 co-c49a621b24406356,Reyes Beverage Group,True,gb
 co-cb7e6742fe5af713,Reyes Holdings,True,gb
@@ -5414,6 +5441,7 @@ co-d8bbeaa0220e8c18,So Energy,True,gb
 co-db662b700cde35f4,SoCode Limited,True,gb
 co-07529e7669faf45d,Soane Britain,True,gb
 co-f357a02cb7898d61,Sodexo,True,gb
+co-8ec39ffc43396b3f,Sofico,True,gb
 co-cccfb36e5a9aea8e,Softcat,True,gb
 co-6ad85bba6c7af64f,Soho House,True,gb
 co-0db298e5e1a33a71,Soldo,True,gb
@@ -5920,6 +5948,7 @@ co-eaf430b28dbb4502,Wonka Industries,True,gb
 co-26f0bf67a5aba22d,Wood Group,True,gb
 co-a0d1ee6cc8f4be0f,Woodland Trust,True,gb
 co-aca6288c2149fdfe,Woodside Logistics Group,True,gb
+co-7e3f780278d35dde,Woolpert,True,gb
 co-8e4a7d2aa046c2bb,Work at Acme.com,True,gb
 co-8ad86ec2fd69be62,Workiva,True,gb
 co-11f0f4b7840f84ae,Workman LLP,True,gb
