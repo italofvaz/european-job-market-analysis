@@ -9,6 +9,7 @@ loc-b89d04d66a65ee25,"Fislisbach, Baden",Fislisbach,Kanton Aargau,47.454873,8.27
 loc-b4d1d9509e2a015f,"Kaiseraugst, Rheinfelden",Kaiseraugst,Kanton Aargau,47.539545,7.721751,ch
 loc-811ab36488e5e9e8,Lenzburg,Lenzburg,Kanton Aargau,47.387818,8.179826,ch
 loc-f6b3fe9819f44af1,Rheinfelden,Rheinfelden,Kanton Aargau,47.553291,7.795706,ch
+loc-486f6d4eeced436c,"Spreitenbach, Baden",Spreitenbach,Kanton Aargau,47.418155,8.366145,ch
 loc-b8015eeff2e3d42f,"Allschwil, Arlesheim",Allschwil,Kanton Basel-Landschaft,47.550908,7.536465,ch
 loc-a51226f56e9bec7b,Arlesheim,Arlesheim,Kanton Basel-Landschaft,47.49383,7.620251,ch
 loc-674e2a39daa0fd3b,"Lausen, Liestal",Lausen,Kanton Basel-Landschaft,47.47138,7.759397,ch
@@ -68,6 +69,7 @@ loc-d0f1fff1f0c9cce5,Schwyz,Schwyz,Kanton Schwyz,47.027571,8.657791,ch
 loc-4cf0d5b76b2fd1ce,"Grenchen, Lebern",Grenchen,Kanton Solothurn,47.192832,7.395118,ch
 loc-06dd891927e4cfe5,"Härkingen, Gau",Härkingen,Kanton Solothurn,47.309362,7.818373,ch
 loc-db911b8e30aacff6,"Oensingen, Gau",Oensingen,Kanton Solothurn,47.28938,7.713755,ch
+loc-71d4111cf8dcd297,Olten,Olten,Kanton Solothurn,47.350102,7.902589,ch
 loc-f54e39b19aad539b,Solothurn,Solothurn,Kanton Solothurn,47.209499,7.532975,ch
 loc-5df9465134275bd6,"Altstätten, Rheintal",Altstätten,Kanton St.Gallen,47.377894,9.539833,ch
 loc-9c602485c08c7db6,"Buchs, Werdenberg",Buchs,Kanton St.Gallen,47.162763,9.476409,ch
@@ -302,6 +304,7 @@ loc-eb7e39822861c867,"Milbertshofen-Am Hart, München",Milbertshofen-Am Hart,Bay
 loc-9b19101cae646a21,"Monheim, Donau-Ries (Kreis)",Monheim,Bayern,48.84099,10.85789,de
 loc-1c6fa2615231f0a9,"Moosach, München",Moosach,Bayern,48.18196,11.52134,de
 loc-6a4fa2e136571d3c,"München, München (Kreis)",München,Bayern,48.137418,11.555737,de
+loc-9a5fc6e6f81b7811,"München (Kreis), Bayern",München (Kreis),Bayern,,,de
 loc-7f011d422f92c3bf,"Nürnberg, Bayern",Nürnberg,Bayern,49.443967,11.083642,de
 loc-291ed37c69582559,"Obergiesing, München",Obergiesing,Bayern,48.10471,11.58933,de
 loc-d2a2dfdc1ef22191,"Oberhausen, Weilheim-Schongau (Kreis)",Oberhausen,Bayern,47.77625,11.12773,de
@@ -348,7 +351,7 @@ loc-ab8116bde6f2d4d0,"Prenzlauer Berg, Berlin",Prenzlauer Berg,Berlin,52.55114,1
 loc-1ac66021002c1f93,"Reinickendorf, Berlin",Reinickendorf,Berlin,52.57426,13.34778,de
 loc-1b467572ea105df1,"Schöneberg, Berlin",Schöneberg,Berlin,52.48688,13.35719,de
 loc-74d1585dd959d789,"Tiergarten, Berlin",Tiergarten,Berlin,52.50961,13.32966,de
-loc-76c3035af8cd1433,"Wedding, Berlin",Wedding,Berlin,52.53261,13.3777,de
+loc-76c3035af8cd1433,"Wedding, Berlin",Wedding,Berlin,52.54629,13.35917,de
 loc-768a73be4ca9fbe7,"Wilmersdorf, Berlin",Wilmersdorf,Berlin,52.49502,13.31478,de
 loc-567a661c3eff6963,"Bernau bei Berlin, Barnim (Kreis)",Bernau bei Berlin,Brandenburg,52.68087,13.58363,de
 loc-cecf8fbb6bd01182,"Erkner, Oder-Spree (Kreis)",Erkner,Brandenburg,52.42005,13.75408,de
@@ -483,6 +486,7 @@ loc-6f2bef0316f4530a,"Lemwerder, Wesermarsch (Kreis)",Lemwerder,Niedersachsen,53
 loc-bbd40ae5ae366a6e,"Linden-Süd, Hannover",Linden-Süd,Niedersachsen,52.36232,9.71647,de
 loc-89da91e3f83a4d24,"Lingen (Ems), Emsland (Kreis)",Lingen (Ems),Niedersachsen,52.523567,7.346135,de
 loc-88f3e4d8d0575893,"List, Hannover",List,Niedersachsen,52.39516,9.74445,de
+loc-3581580a7c251213,"Melle, Osnabrück (Kreis)",Melle,Niedersachsen,52.198822,8.385976,de
 loc-78ea90ff6aa7ab22,"Mitte, Hannover",Mitte,Niedersachsen,52.37685,9.7368,de
 loc-35cd28b954bdc50a,"Mühlenberg, Hannover",Mühlenberg,Niedersachsen,52.34589,9.68893,de
 loc-a1419e069ea8f1d1,"Oldenburg (Kreis), Niedersachsen",Oldenburg (Kreis),Niedersachsen,,,de
@@ -717,6 +721,7 @@ loc-b8804da663791fe2,"Wik, Kiel",Wik,Schleswig-Holstein,54.3555,10.13512,de
 loc-645893897267e486,"Daberstedt, Erfurt",Daberstedt,Thüringen,50.96475,11.04631,de
 loc-deca600c3f88d452,"Erfurt, Erfurt (Kreis)",Erfurt,Thüringen,50.977166,11.034353,de
 loc-43ac3d5cec1ea0eb,"Gera, Thüringen",Gera,Thüringen,50.880347,12.084168,de
+loc-d861c9a8d8bfd079,"Ilmenau, Ilm-Kreis",Ilmenau,Thüringen,50.68451,10.9176,de
 loc-1a10081bcf3c93b9,"Jena, Thüringen",Jena,Thüringen,50.923007,11.589469,de
 loc-7800a19c88c86725,Deutschland,,,51.09192,6.88881,de
 loc-10a722bf767af7f7,"Alhaurín de la Torre, Málaga",Alhaurín de la Torre,Andalucía,36.726772,-4.540769,es
@@ -747,6 +752,7 @@ loc-98a66a08d1e178a5,"Las Rozas de Valdearroyo, Cantabria",Las Rozas de Valdearr
 loc-2486008f68ab001d,"Santa Cruz de Bezana, Cantabria",Santa Cruz de Bezana,Cantabria,43.452793,-3.865101,es
 loc-afd117d7f7a63017,"Santander, Cantabria",Santander,Cantabria,43.465115,-3.808676,es
 loc-8e499f722bf2ce4a,"Valderredible, Cantabria",Valderredible,Cantabria,42.823611,-3.893611,es
+loc-10d2d96af1b11e62,"Burgos, Castilla y León",Burgos,Castilla y León,42.344,-3.6969,es
 loc-341d0481bd5f59ac,"El Barco de Ávila, Ávila",El Barco de Ávila,Castilla y León,40.355763,-5.527053,es
 loc-bca4e2f1ed1944a1,"León, Castilla y León",León,Castilla y León,42.5987,-5.5671,es
 loc-e70bf5675c42cfbf,"Oña, Burgos",Oña,Castilla y León,42.735957,-3.413264,es
@@ -1013,6 +1019,7 @@ loc-f82ecc7a534ca0ea,"Church Langley, Harlow",Church Langley,Eastern England,51.
 loc-bb9175725804f608,"Clapham, Bedford",Clapham,Eastern England,52.151189,-0.474985,gb
 loc-270f51f1aa4b9382,"Clothall Common, Baldock",Clothall Common,Eastern England,51.986128,-0.204118,gb
 loc-f88c7e6699914487,"Colchester, Essex",Colchester,Eastern England,51.889801,0.901235,gb
+loc-0c0ee5c26e83a397,"Cranfield, Bedford",Cranfield,Eastern England,52.068501,-0.608761,gb
 loc-26ef59e0aef17ba6,"Dagenham, Essex",Dagenham,Eastern England,51.521318,0.147277,gb
 loc-aa495b04b4f8d2b3,"Digswell, Welwyn",Digswell,Eastern England,51.797093,-0.187201,gb
 loc-816c18184d88725f,"Dunstable, Bedfordshire",Dunstable,Eastern England,51.8876,-0.523129,gb
@@ -1046,7 +1053,7 @@ loc-d06840dae6b7d7ed,"Leiston, Suffolk",Leiston,Eastern England,52.205898,1.5747
 loc-9077a772248c88db,"Letchworth Garden City, Hertfordshire",Letchworth Garden City,Eastern England,51.976299,-0.229986,gb
 loc-422cd85b74ec2de7,"Little Abington, Cambridge",Little Abington,Eastern England,52.147865,0.24058,gb
 loc-46fcbe470061b42d,"Little Chesterford, Saffron Walden",Little Chesterford,Eastern England,52.071476,0.225176,gb
-loc-b6b086f051a0e403,"London Luton Airport, Luton",London Luton Airport,Eastern England,51.877843,-0.376366,gb
+loc-b6b086f051a0e403,"London Luton Airport, Luton",London Luton Airport,Eastern England,51.878201,-0.375528,gb
 loc-427937ae5d970256,"Luton, Bedfordshire",Luton,Eastern England,51.8797,-0.417558,gb
 loc-05a7233b261e6da1,"Mountnessing, Brentwood",Mountnessing,Eastern England,51.644235,0.360188,gb
 loc-ebc136f6b7890704,"Nash Mills, Hemel Hempstead",Nash Mills,Eastern England,51.76249,-0.441007,gb
@@ -1119,7 +1126,7 @@ loc-93c38e09bab89456,"Blackfriars, Central London",Blackfriars,London,51.511587,
 loc-fd0342afe8040d4a,"Bloomsbury, Central London",Bloomsbury,London,51.517999,-0.123715,gb
 loc-7d58338fd7fae5bc,"Borough, South East London",Borough,London,51.49984,-0.124663,gb
 loc-5e48c220f3ecba29,"Brixton, South West London",Brixton,London,51.462102,-0.117011,gb
-loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.525472,-0.083649,gb
+loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.518971,-0.087892,gb
 loc-27c74af7f2e9f1d4,"Bromley, South East London",Bromley,London,51.405701,0.01435,gb
 loc-8d5bf110e2445699,"Camden, North West London",Camden,London,51.536522,-0.131504,gb
 loc-5e9277f73975514e,"Camden Town, North West London",Camden Town,London,51.533298,-0.146907,gb
@@ -1254,7 +1261,7 @@ loc-d6e7d6faec602069,"Doxford, Chathill",Doxford,North East England,55.510169,-1
 loc-780f95b1909b7619,"Durham, County Durham",Durham,North East England,54.778702,-1.55961,gb
 loc-d3d76f6716725f95,"Fenham, Newcastle Upon Tyne",Fenham,North East England,54.982764,-1.662894,gb
 loc-cdebd1394734fccb,"Gateshead, Tyne & Wear",Gateshead,North East England,54.936904,-1.587407,gb
-loc-c7f6d23c19945b88,"Gilesgate, Durham",Gilesgate,North East England,54.778362,-1.572652,gb
+loc-c7f6d23c19945b88,"Gilesgate, Durham",Gilesgate,North East England,54.782421,-1.564545,gb
 loc-b50eefbd14b01865,"Great Burdon, Darlington",Great Burdon,North East England,54.521763,-1.506508,gb
 loc-b75e08ceb00208f2,"Great Usworth, Washington",Great Usworth,North East England,54.91267,-1.528017,gb
 loc-3cc5eda3e2917009,"Hebburn, Tyne & Wear",Hebburn,North East England,54.96961,-1.51179,gb
@@ -1369,7 +1376,7 @@ loc-599f970d278eaea3,"Skelmersdale, Lancashire",Skelmersdale,North West England,
 loc-9974b5592b584479,"Smallbridge, Rochdale",Smallbridge,North West England,53.622818,-2.140915,gb
 loc-299b97d5598f40bf,"Southport, Merseyside",Southport,North West England,53.647301,-3.00733,gb
 loc-3e9c87b92fd07eba,"Sproston, Crewe",Sproston,North West England,53.185009,-2.425595,gb
-loc-7fc3b47ed01aaba8,"St. Annes, Lytham St. Annes",St. Annes,North West England,53.753967,-3.028334,gb
+loc-7fc3b47ed01aaba8,"St. Annes, Lytham St. Annes",St. Annes,North West England,53.750485,-3.002798,gb
 loc-12146b4a8c40ad1c,"St. Helens, Merseyside",St. Helens,North West England,53.453899,-2.73689,gb
 loc-67d843e9a278ed7a,"Staining, Lancashire",Staining,North West England,53.817571,-2.992904,gb
 loc-be9e9f9ce2be8d4c,"Stanley, Liverpool",Stanley,North West England,53.408258,-2.916292,gb
@@ -1389,7 +1396,9 @@ loc-d5fc3be92881848c,"Antrim, County Antrim",Antrim,Northern Ireland,54.713402,-
 loc-146b78cfb31e15ec,"Armagh, Northern Ireland",Armagh,Northern Ireland,54.3475,-6.65611,gb
 loc-c053cbd4ff81610a,"Ballee, Ballymena",Ballee,Northern Ireland,54.865839,-6.277435,gb
 loc-4602ff670263d44a,"Ballyclare, Newtownabbey",Ballyclare,Northern Ireland,54.7519,-6.0026,gb
+loc-6024cd75400002d3,"Ballygally, Larne",Ballygally,Northern Ireland,54.897701,-5.86435,gb
 loc-001c398102519143,"Ballymena, Northern Ireland",Ballymena,Northern Ireland,54.863098,-6.27834,gb
+loc-57d032275ae8cc4d,"Ballynure, Ballyclare",Ballynure,Northern Ireland,54.771731,-5.953154,gb
 loc-5205b0bc8789204e,"Bangor, North Down",Bangor,Northern Ireland,54.655499,-5.67482,gb
 loc-e8891fc8cd306f76,"Belfast, Northern Ireland",Belfast,Northern Ireland,,,gb
 loc-e4226b1d2d1c54bb,"Carrickfergus, Northern Ireland",Carrickfergus,Northern Ireland,54.7211,-5.79121,gb
@@ -1400,14 +1409,24 @@ loc-01c9d6fd76a12063,"County Antrim, Northern Ireland",County Antrim,Northern Ir
 loc-b365caa0f8b5239f,"Craigavon, Northern Ireland",Craigavon,Northern Ireland,54.448101,-6.38758,gb
 loc-0fcd9c76cf9ec0e5,"Crumlin, County Antrim",Crumlin,Northern Ireland,54.623901,-6.21176,gb
 loc-fb1b3fe93ee0536b,"Doagh, Ballyclare",Doagh,Northern Ireland,54.724552,-5.998816,gb
+loc-86972484e27eb8f1,"Donaghcloney, Craigavon",Donaghcloney,Northern Ireland,54.419998,-6.26032,gb
 loc-d206df2823e96eff,"Drumgor, Craigavon",Drumgor,Northern Ireland,54.4494,-6.389921,gb
 loc-7c5705c463332861,"Finaghy, Belfast",Finaghy,Northern Ireland,54.560001,-5.9783,gb
+loc-71902e9cada012ce,"Glynn, Larne",Glynn,Northern Ireland,54.846603,-5.822776,gb
 loc-7e9d286d58b368ff,"Greyabbey, Newtownards",Greyabbey,Northern Ireland,54.535301,-5.56003,gb
 loc-0f05e0f020428b07,"Helens Bay, Bangor",Helens Bay,Northern Ireland,54.666901,-5.7402,gb
+loc-11afe6f857414bd2,"Kilclief, Downpatrick",Kilclief,Northern Ireland,54.3256,-5.55354,gb
+loc-2251fbc6a17d96a4,"Killard, Downpatrick",Killard,Northern Ireland,54.333942,-5.702516,gb
+loc-ee12ff6b5506dc8d,"Kilroot, Carrickfergus",Kilroot,Northern Ireland,54.737301,-5.75557,gb
+loc-e5753a38c7308f46,"Lambeg, Lisburn",Lambeg,Northern Ireland,54.528435,-6.073205,gb
 loc-7b05e253bf9b5426,"Lisburn, Northern Ireland",Lisburn,Northern Ireland,54.510899,-6.04273,gb
 loc-a4089fc9b34a63c8,"Londonderry, Derry",Londonderry,Northern Ireland,54.994499,-7.32,gb
+loc-afbd3dc794502401,"Lurgan, Craigavon",Lurgan,Northern Ireland,54.455142,-6.331749,gb
 loc-fecf08295b1df258,"Magherafelt, Northern Ireland",Magherafelt,Northern Ireland,54.755402,-6.60603,gb
-loc-62cc0c8bb0fb2727,"Magheralin, Craigavon",Magheralin,Northern Ireland,54.4674,-6.26137,gb
+loc-62cc0c8bb0fb2727,"Magheralin, Craigavon",Magheralin,Northern Ireland,54.486663,-6.270254,gb
+loc-44b99a586fdac5f0,"Magheramorne, Larne",Magheramorne,Northern Ireland,54.8167,-5.76667,gb
+loc-a4a341e017959728,"Malone, Belfast",Malone,Northern Ireland,54.555762,-5.965037,gb
+loc-5bcb5ec45c5db2a0,"Muckamore, Antrim",Muckamore,Northern Ireland,54.706238,-6.183579,gb
 loc-6ceef63967771cc5,"Newcastle, County Down",Newcastle,Northern Ireland,54.208401,-5.89172,gb
 loc-c21e7cc97a28feeb,"Newtownabbey, County Antrim",Newtownabbey,Northern Ireland,54.727512,-5.997899,gb
 loc-028688f5a5d8b44f,"Newtownards, Ards",Newtownards,Northern Ireland,54.595001,-5.70311,gb
@@ -1418,6 +1437,7 @@ loc-d47b1e2fad2636cf,"Stranmillis, Belfast",Stranmillis,Northern Ireland,54.5867
 loc-454c27f50383003e,"Sydenham, Belfast",Sydenham,Northern Ireland,54.607992,-5.886176,gb
 loc-c34632c894bb2ea7,"The Collon, Londonderry",The Collon,Northern Ireland,55.004128,-7.321413,gb
 loc-beca7e1bbf179d70,"Tullyhogue, Cookstown",Tullyhogue,Northern Ireland,54.684758,-6.749514,gb
+loc-428ede14e08cdd0e,"Tullynagee, Comber",Tullynagee,Northern Ireland,54.570952,-5.707663,gb
 loc-c42e2a68dde0ee43,"Umgola, Armagh",Umgola,Northern Ireland,54.348303,-6.653864,gb
 loc-fc7b037011380385,"Aberdeen, Aberdeenshire",Aberdeen,Scotland,57.147499,-2.0954,gb
 loc-598552acb450d1b9,"Alloa, Clackmannanshire",Alloa,Scotland,56.116299,-3.79537,gb
@@ -1528,6 +1548,7 @@ loc-57a190fec74a668f,"Denham, Buckinghamshire",Denham,South East England,51.5672
 loc-36fa71fb6ad6cda2,"Denner Hill, Great Missenden",Denner Hill,South East England,51.695036,-0.75335,gb
 loc-f6144810be8925b5,"Didcot, Oxfordshire",Didcot,South East England,51.606201,-1.24021,gb
 loc-cc7969eff68a66fc,"Ditton, Aylesford",Ditton,South East England,51.299165,0.455956,gb
+loc-85ac9b97e459edbf,"Drayton, Portsmouth",Drayton,South East England,50.836475,-1.048422,gb
 loc-b1b61cf9da60193a,"Earlswood, Redhill",Earlswood,South East England,51.244304,-0.167843,gb
 loc-9973f7412e6183d1,"East Sussex, South East England",East Sussex,South East England,50.926542,0.239511,gb
 loc-9b144e31c8892389,"Eastbourne, East Sussex",Eastbourne,South East England,50.766899,0.284804,gb
@@ -1537,7 +1558,7 @@ loc-ad3ba1666b773227,"Eddington, Hungerford",Eddington,South East England,51.412
 loc-ed8bbf09a1469290,"Emberton, Olney",Emberton,South East England,52.1523,-0.70313,gb
 loc-abc54aefc74204d6,"Englefield, Reading",Englefield,South East England,51.428224,-1.099804,gb
 loc-5ac335d521b9a6b3,"Eton, Windsor",Eton,South East England,51.475458,-0.626929,gb
-loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.341191,-0.250554,gb
+loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.331275,-0.268421,gb
 loc-ce93767a9c78a83c,"Falmer, Brighton",Falmer,South East England,50.865299,-0.076314,gb
 loc-bb332e2f4ec75c11,"Fareham, Hampshire",Fareham,South East England,50.851501,-1.17902,gb
 loc-b7246b0c9242853d,"Fareham Common, Fareham",Fareham Common,South East England,50.852137,-1.193255,gb
@@ -1639,6 +1660,7 @@ loc-70dbce843889c719,"Surrey Research Park, Guildford",Surrey Research Park,Sout
 loc-23721c6f5a77000d,"Taplow, Maidenhead",Taplow,South East England,51.522148,-0.716019,gb
 loc-ccc6859124aba3b9,"Thame, Oxfordshire",Thame,South East England,51.7481,-0.976354,gb
 loc-2d9e72d2906475cc,"Thames View Industrial Park, Abingdon",Thames View Industrial Park,South East England,51.677893,-1.274336,gb
+loc-4bc44ea52a800305,"Thurnham, Maidstone",Thurnham,South East England,51.279542,0.609223,gb
 loc-f2eefa97bab59002,"Totton, Southampton",Totton,South East England,50.919201,-1.48903,gb
 loc-b2869c38a78b0651,"Wallingford, Oxfordshire",Wallingford,South East England,51.600101,-1.12481,gb
 loc-89b89970409b4d1c,"Walton-On-Thames, Surrey",Walton-On-Thames,South East England,51.382999,-0.417298,gb
