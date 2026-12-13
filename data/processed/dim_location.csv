@@ -351,7 +351,7 @@ loc-ab8116bde6f2d4d0,"Prenzlauer Berg, Berlin",Prenzlauer Berg,Berlin,52.55114,1
 loc-1ac66021002c1f93,"Reinickendorf, Berlin",Reinickendorf,Berlin,52.57426,13.34778,de
 loc-1b467572ea105df1,"Schöneberg, Berlin",Schöneberg,Berlin,52.48688,13.35719,de
 loc-74d1585dd959d789,"Tiergarten, Berlin",Tiergarten,Berlin,52.50961,13.32966,de
-loc-76c3035af8cd1433,"Wedding, Berlin",Wedding,Berlin,52.54629,13.35917,de
+loc-76c3035af8cd1433,"Wedding, Berlin",Wedding,Berlin,52.53261,13.3777,de
 loc-768a73be4ca9fbe7,"Wilmersdorf, Berlin",Wilmersdorf,Berlin,52.49502,13.31478,de
 loc-567a661c3eff6963,"Bernau bei Berlin, Barnim (Kreis)",Bernau bei Berlin,Brandenburg,52.68087,13.58363,de
 loc-cecf8fbb6bd01182,"Erkner, Oder-Spree (Kreis)",Erkner,Brandenburg,52.42005,13.75408,de
@@ -361,6 +361,7 @@ loc-11b9bcc7a488c7e0,"Teltow, Potsdam-Mittelmark (Kreis)",Teltow,Brandenburg,52.
 loc-334cd3d37fc1801b,"Altstadt, Bremen",Altstadt,Bremen,53.08037,8.80462,de
 loc-60d29f094e71314a,"Bremen, Deutschland",Bremen,Bremen,53.10403,8.786477,de
 loc-69d0991350ae271a,"Grohn, Bremen",Grohn,Bremen,53.16547,8.64259,de
+loc-a5cd55d69aff0b46,"Hastedt, Bremen",Hastedt,Bremen,53.0662,8.866,de
 loc-ca5e0c01be29df7c,"Hohentorshafen, Bremen",Hohentorshafen,Bremen,53.07875,8.78151,de
 loc-fff1a55be467a04e,"Lehe, Bremen",Lehe,Bremen,53.10339,8.85581,de
 loc-af0e85a04222cf68,"Alsterdorf, Hamburg",Alsterdorf,Hamburg,53.61011,10.01166,de
@@ -581,6 +582,7 @@ loc-af393bc8875bb6be,"Hilden, Düsseldorf",Hilden,Nordrhein-Westfalen,51.16672,6
 loc-594406687c97a903,"Holzwickede, Unna (Kreis)",Holzwickede,Nordrhein-Westfalen,51.50149,7.61814,de
 loc-ef7c2c20db20b020,"Hubbelrath, Düsseldorf",Hubbelrath,Nordrhein-Westfalen,51.25781,6.90792,de
 loc-0cc6df882c2d2c3c,"Höhenberg, Köln",Höhenberg,Nordrhein-Westfalen,50.94119,7.02695,de
+loc-69033727a68725ac,"Hörde, Dortmund",Hörde,Nordrhein-Westfalen,51.48944,7.50237,de
 loc-fa6c90e77f587e1f,"Hüingsen, Menden (Sauerland)",Hüingsen,Nordrhein-Westfalen,51.40618,7.82153,de
 loc-e63fa44035031b91,"Hürth, Rhein-Erft-Kreis",Hürth,Nordrhein-Westfalen,50.87096,6.86811,de
 loc-ce792662deaf57db,"Innenstadt, Bochum",Innenstadt,Nordrhein-Westfalen,51.48218,7.22121,de
@@ -1798,6 +1800,7 @@ loc-86348c113f89796b,"West Town, Backwell",West Town,South West England,51.41291
 loc-9df26572a13244a6,"Westbourne, Bournemouth",Westbourne,South West England,50.722281,-1.878571,gb
 loc-0560b01666d2ce07,"Weston, Bath",Weston,South West England,51.391669,-2.391204,gb
 loc-20b967bf306be752,"Westward Ho, Bideford",Westward Ho,South West England,51.037391,-4.234618,gb
+loc-98f3a6e9bc255bdf,"Whiteway, Cirencester",Whiteway,South West England,51.714355,-1.972741,gb
 loc-09e1c67aa82affa5,"Wroughton, Swindon",Wroughton,South West England,51.523201,-1.79151,gb
 loc-a0cff922be0fc4d2,"Yeovil, Somerset",Yeovil,South West England,50.943802,-2.62975,gb
 loc-770f1385598adb80,"Baglan Industrial Park, Port Talbot",Baglan Industrial Park,Wales,51.613372,-3.816178,gb
