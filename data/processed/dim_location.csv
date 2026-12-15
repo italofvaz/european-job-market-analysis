@@ -129,7 +129,7 @@ loc-2e745de199e3e7b4,"Wangen-Brüttisellen, Uster",Wangen-Brüttisellen,Kanton Z
 loc-160f4c45ee0f9b75,"Winterthur, Kanton Zürich",Winterthur,Kanton Zürich,47.59869,8.77916,ch
 loc-c93426854cf1be59,Winterthur,Winterthur,Kanton Zürich,47.501258,8.72733,ch
 loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.557083,ch
-loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.372219,8.541973,ch
+loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.374173,8.523767,ch
 loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
@@ -287,6 +287,7 @@ loc-6663805839269daa,"Innenstadt, Fürth",Innenstadt,Bayern,49.44985,11.08314,de
 loc-6898687a5719648e,"Innenstadt, Augsburg",Innenstadt,Bayern,48.36463,10.89168,de
 loc-4403b16c58f2d6aa,"Ismaning, München (Kreis)",Ismaning,Bayern,48.22731,11.67625,de
 loc-4ce8f69a5f9d8379,"Kammerstein, Roth (Kreis)",Kammerstein,Bayern,49.29291,10.97339,de
+loc-591e983421c73c0e,"Kempten (Allgäu), Bayern",Kempten (Allgäu),Bayern,47.73273,10.307105,de
 loc-f57aeeaf30ae7b0c,"Krailling, Starnberg (Kreis)",Krailling,Bayern,48.09786,11.4174,de
 loc-bd963d61b6065e5a,"Kramersfeld, Bamberg",Kramersfeld,Bayern,49.92337,10.91064,de
 loc-9af7d5e2d65460c0,"Kriegshaber, Augsburg",Kriegshaber,Bayern,48.37649,10.85874,de
@@ -751,6 +752,7 @@ loc-04780b4ba75bcd1e,"Sevilla, Andalucía",Sevilla,Andalucía,37.3891,-5.9845,es
 loc-4fa97616faa903fd,Sevilla,Sevilla,Andalucía,37.38979,-5.998954,es
 loc-a261970edb746e1a,"Tomares, Sevilla",Tomares,Andalucía,37.375855,-6.045006,es
 loc-f8032bc9afec0660,"Torremolinos, Málaga",Torremolinos,Andalucía,36.622554,-4.499477,es
+loc-50cd63cf27085725,"Velez-Málaga, Málaga",Velez-Málaga,Andalucía,36.779923,-4.100559,es
 loc-04a35ad0bf6f2e05,"Cariñena, Zaragoza",Cariñena,Aragón,41.33817,-1.223271,es
 loc-475f128e0f676946,"Zaragoza, Aragón",Zaragoza,Aragón,41.6488,-0.8891,es
 loc-d9f44c7bc36526ad,Zaragoza,Zaragoza,Aragón,41.652134,-0.880943,es
@@ -808,6 +810,7 @@ loc-543271e7c9a06c5f,"Olèrdola, Barcelona",Olèrdola,Cataluña,41.319893,1.7210
 loc-cb30a18005c1f7bb,"Palau-solità i Plegamans, Barcelona",Palau-solità i Plegamans,Cataluña,41.587394,2.180682,es
 loc-e771136aa8629cef,"Parets del Vallès, Barcelona",Parets del Vallès,Cataluña,41.57329,2.234477,es
 loc-5cb09c1368701d03,"Polinyà, Barcelona",Polinyà,Cataluña,41.56381,2.176411,es
+loc-b141ef24d3272e7f,"Querol, Tarragona",Querol,Cataluña,41.423718,1.397885,es
 loc-cde3f537b379059a,"Reus, Tarragona",Reus,Cataluña,41.155968,1.107799,es
 loc-8531ed2339d75b44,"Rubí, Barcelona",Rubí,Cataluña,41.512789,2.061716,es
 loc-bab4e3475641f706,"Sabadell, Barcelona",Sabadell,Cataluña,41.542101,2.113898,es
@@ -824,6 +827,7 @@ loc-3a5badbc6ffb95ca,"Tordera, Barcelona",Tordera,Cataluña,41.697204,2.717846,e
 loc-acb1f3916e0f4afe,"Vic, Barcelona",Vic,Cataluña,41.930437,2.254434,es
 loc-002a2391513557cc,"Viladecans, Barcelona",Viladecans,Cataluña,41.317325,2.018247,es
 loc-9f65499d77400c16,"Burlada/Burlata, Navarra",Burlada/Burlata,Comunidad Foral de Navarra,42.815597,-1.60822,es
+loc-a80cd8064b9bb42c,"Pamplona, Navarra",Pamplona,Comunidad Foral de Navarra,42.819004,-1.642749,es
 loc-4b7c57903346fddc,"Puente la Reina/Gares, Navarra",Puente la Reina/Gares,Comunidad Foral de Navarra,,,es
 loc-62664e1e872a03a9,"Tudela, Navarra",Tudela,Comunidad Foral de Navarra,42.063464,-1.605781,es
 loc-1e4d7fede27b07f3,"Albuixech, Valencia",Albuixech,Comunidad Valenciana,39.544825,-0.324844,es
@@ -1136,7 +1140,7 @@ loc-fd0342afe8040d4a,"Bloomsbury, Central London",Bloomsbury,London,51.517999,-0
 loc-7d58338fd7fae5bc,"Borough, South East London",Borough,London,51.49984,-0.124663,gb
 loc-4074db65fbcbbe63,"Brentford, West London",Brentford,London,51.486216,-0.315361,gb
 loc-5e48c220f3ecba29,"Brixton, South West London",Brixton,London,51.462102,-0.117011,gb
-loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.518971,-0.087892,gb
+loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.520377,-0.083373,gb
 loc-27c74af7f2e9f1d4,"Bromley, South East London",Bromley,London,51.405701,0.01435,gb
 loc-8d5bf110e2445699,"Camden, North West London",Camden,London,51.536522,-0.131504,gb
 loc-5e9277f73975514e,"Camden Town, North West London",Camden Town,London,51.533298,-0.146907,gb
@@ -1176,6 +1180,7 @@ loc-60c525fb2a8bc0a7,"Hackney, East London",Hackney,London,51.5439,-0.066098,gb
 loc-32a548ec4a789e0d,"Hammersmith, West London",Hammersmith,London,51.488786,-0.222648,gb
 loc-40354d6eb0d3df99,"Hampton, South West London",Hampton,London,51.422001,-0.3667,gb
 loc-95eddd026ab33340,"Harlington, Hayes",Harlington,London,51.480473,-0.440374,gb
+loc-55334d8f7e883d41,"Harrow, London",Harrow,London,51.5788,-0.33376,gb
 loc-28b1ba7ac20c5f72,"Hayes, London",Hayes,London,51.512699,-0.4211,gb
 loc-b11c9362aaa12493,"Heathrow, Hounslow",Heathrow,London,,,gb
 loc-9c0c0ffc74c68e04,"Higham Hill, East London",Higham Hill,London,51.581373,-0.012521,gb
@@ -1801,6 +1806,7 @@ loc-9df26572a13244a6,"Westbourne, Bournemouth",Westbourne,South West England,50.
 loc-0560b01666d2ce07,"Weston, Bath",Weston,South West England,51.391669,-2.391204,gb
 loc-20b967bf306be752,"Westward Ho, Bideford",Westward Ho,South West England,51.037391,-4.234618,gb
 loc-98f3a6e9bc255bdf,"Whiteway, Cirencester",Whiteway,South West England,51.714355,-1.972741,gb
+loc-e839863e706937b0,"Winfrith Newburgh, Dorchester",Winfrith Newburgh,South West England,50.6623,-2.27442,gb
 loc-09e1c67aa82affa5,"Wroughton, Swindon",Wroughton,South West England,51.523201,-1.79151,gb
 loc-a0cff922be0fc4d2,"Yeovil, Somerset",Yeovil,South West England,50.943802,-2.62975,gb
 loc-770f1385598adb80,"Baglan Industrial Park, Port Talbot",Baglan Industrial Park,Wales,51.613372,-3.816178,gb
