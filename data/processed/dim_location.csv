@@ -3,6 +3,7 @@ loc-6f12766877c9671d,"Teufen, Mittelland",Teufen,Appenzell Ausserrhoden,47.42402
 loc-a4a003a6315c951f,Aarau,Aarau,Kanton Aargau,47.390302,8.048404,ch
 loc-ea2c2d6bfd2c6574,"Ammerswil, Lenzburg",Ammerswil,Kanton Aargau,47.371495,8.208687,ch
 loc-2d5247e85c03e1c3,Baden,Baden,Kanton Aargau,47.474492,8.301395,ch
+loc-b5168fe7a252c55a,"Bellikon, Baden",Bellikon,Kanton Aargau,47.390581,8.345852,ch
 loc-5e8133dee940ddb3,Brugg,Brugg,Kanton Aargau,47.483805,8.207255,ch
 loc-068cbdcfb026f5c7,"Buchs, Aarau",Buchs,Kanton Aargau,47.388525,8.075502,ch
 loc-b89d04d66a65ee25,"Fislisbach, Baden",Fislisbach,Kanton Aargau,47.454873,8.278308,ch
@@ -378,6 +379,7 @@ loc-df41f5bcf7684002,"HafenCity, Hamburg",HafenCity,Hamburg,53.54167,9.99333,de
 loc-df5a3eaa1dd74b66,"Hamburg, Deutschland",Hamburg,Hamburg,53.557429,9.987297,de
 loc-1dbbf9c58d3075fc,"Hamburg-Altstadt, Hamburg",Hamburg-Altstadt,Hamburg,53.5504,9.99417,de
 loc-77b8bab6c84bc6ec,"Hammerbrook, Hamburg",Hammerbrook,Hamburg,53.54512,10.03038,de
+loc-7187122c9825d89a,"Harvestehude, Hamburg",Harvestehude,Hamburg,53.57767,9.98895,de
 loc-d54e217d52723bd7,"Neustadt, Hamburg",Neustadt,Hamburg,53.55197,9.98553,de
 loc-b9d43501527c7b9e,"Ottensen, Hamburg",Ottensen,Hamburg,53.55057,9.9125,de
 loc-892b7fb55138a8b1,"Allendorf, Gießen",Allendorf,Hessen,50.55194,8.62251,de
@@ -1307,6 +1309,7 @@ loc-0376964dec97fef7,"Ashley, Altrincham",Ashley,North West England,53.355533,-2
 loc-59126531ffd3491f,"Ashton-Under-Lyne, Greater Manchester",Ashton-Under-Lyne,North West England,53.490037,-2.102102,gb
 loc-47ab5779c972c743,"Bamber Bridge, Preston",Bamber Bridge,North West England,53.719393,-2.638852,gb
 loc-b4c95246b4cbd7d2,"Barrowford, Nelson",Barrowford,North West England,53.837448,-2.215583,gb
+loc-5a740f5455a2ebb2,"Basford, Crewe",Basford,North West England,53.08949,-2.433505,gb
 loc-9b327ccdf23e0958,"Birkenhead, Merseyside",Birkenhead,North West England,53.3871,-3.02213,gb
 loc-7d64a3c01ba2ee44,"Blackburn, Lancashire",Blackburn,North West England,53.750099,-2.48471,gb
 loc-63e1f7fa24ea1782,"Blackpool, Lancashire",Blackpool,North West England,53.814201,-3.05351,gb
@@ -1419,7 +1422,7 @@ loc-5205b0bc8789204e,"Bangor, North Down",Bangor,Northern Ireland,54.655499,-5.6
 loc-e8891fc8cd306f76,"Belfast, Northern Ireland",Belfast,Northern Ireland,,,gb
 loc-e4226b1d2d1c54bb,"Carrickfergus, Northern Ireland",Carrickfergus,Northern Ireland,54.7211,-5.79121,gb
 loc-9686513ea5774771,"Carryduff, Belfast",Carryduff,Northern Ireland,54.5186,-5.88813,gb
-loc-46f0777ec6b9d7cc,"Castlereagh, Belfast",Castlereagh,Northern Ireland,54.565131,-5.87144,gb
+loc-46f0777ec6b9d7cc,"Castlereagh, Belfast",Castlereagh,Northern Ireland,54.569737,-5.87395,gb
 loc-eed17be3c8a2e12f,"Coleraine, Northern Ireland",Coleraine,Northern Ireland,55.132,-6.66845,gb
 loc-01c9d6fd76a12063,"County Antrim, Northern Ireland",County Antrim,Northern Ireland,54.675131,-6.225599,gb
 loc-b365caa0f8b5239f,"Craigavon, Northern Ireland",Craigavon,Northern Ireland,54.448101,-6.38758,gb
@@ -1574,7 +1577,7 @@ loc-ad3ba1666b773227,"Eddington, Hungerford",Eddington,South East England,51.412
 loc-ed8bbf09a1469290,"Emberton, Olney",Emberton,South East England,52.1523,-0.70313,gb
 loc-abc54aefc74204d6,"Englefield, Reading",Englefield,South East England,51.428224,-1.099804,gb
 loc-5ac335d521b9a6b3,"Eton, Windsor",Eton,South East England,51.475458,-0.626929,gb
-loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.331275,-0.268421,gb
+loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.341191,-0.250554,gb
 loc-ce93767a9c78a83c,"Falmer, Brighton",Falmer,South East England,50.865299,-0.076314,gb
 loc-bb332e2f4ec75c11,"Fareham, Hampshire",Fareham,South East England,50.851501,-1.17902,gb
 loc-b7246b0c9242853d,"Fareham Common, Fareham",Fareham Common,South East England,50.852137,-1.193255,gb
@@ -1612,6 +1615,7 @@ loc-1e3244d0a8d1bea6,"Kingfield, Woking",Kingfield,South East England,51.320763,
 loc-c1f9ddb1b28a2f40,"Kings Hill, West Malling",Kings Hill,South East England,51.2738,0.38928,gb
 loc-4f523edd6fb6953e,"Kingsfold, Horsham",Kingsfold,South East England,51.096677,-0.313476,gb
 loc-08928ed1aabff404,"Kingsham, Chichester",Kingsham,South East England,50.831428,-0.785628,gb
+loc-a4a71fc25936abce,"Lane End, Dartford",Lane End,South East England,51.439606,0.237865,gb
 loc-e8d771a763102500,"Langstone, Havant",Langstone,South East England,50.863268,-0.983744,gb
 loc-7ddb8f4b3d1643f5,"Lathbury, Newport Pagnell",Lathbury,South East England,52.086488,-0.722334,gb
 loc-dcae4c4b6a322ee0,"Leatherhead, Surrey",Leatherhead,South East England,51.295799,-0.325929,gb
@@ -1829,6 +1833,7 @@ loc-8c2ff0400e5ab39a,"Heath, Cardiff",Heath,Wales,51.520607,-3.194809,gb
 loc-f314aaf3ead68857,"Hengoed, Caerphilly County",Hengoed,Wales,51.652302,-3.23376,gb
 loc-5a334ccd4b9f4380,"Hernstone, Bridgend",Hernstone,Wales,51.49809,-3.564093,gb
 loc-0679aee604050552,"Llandavenny, Magor",Llandavenny,Wales,51.586403,-2.840954,gb
+loc-1aee22dd56671220,"Llanpumsaint, Carmarthen",Llanpumsaint,Wales,51.963716,-4.300127,gb
 loc-e112d76be30f6bdb,"Maindy, Cardiff",Maindy,Wales,51.500239,-3.187779,gb
 loc-3f0c3004be298a04,"Merthyr Tydfil, Merthyr Tydfil County",Merthyr Tydfil,Wales,51.747501,-3.37805,gb
 loc-2a49baec9afb1c0a,"Milford Haven, Pembrokeshire",Milford Haven,Wales,51.711601,-5.02914,gb
