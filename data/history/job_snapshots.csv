@@ -195512,6 +195512,7 @@ ch-6004580626,2026-12-16,ch,Switzerland,Business Analyst,False,Not specified
 ch-6005103823,2026-12-16,ch,Switzerland,Business Analyst,False,Not specified
 ch-6005110944,2026-12-16,ch,Switzerland,Business Analyst,False,Not specified
 ch-6005532868,2026-12-16,ch,Switzerland,Business Analyst,False,Not specified
+ch-6005735170,2026-12-16,ch,Switzerland,Data Analyst,False,Not specified
 de-5330215394,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5479764604,2026-12-16,de,Germany,Data Analyst,True,Not specified
 de-5622127807,2026-12-16,de,Germany,Data Analyst,False,Not specified
@@ -195617,11 +195618,13 @@ de-5978759294,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5979211346,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5979631713,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5979865805,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-5979910027,2026-12-16,de,Germany,Data Analyst,True,Not specified
 de-5979921792,2026-12-16,de,Germany,BI Analyst,False,Not specified
 de-5979955694,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5979962190,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5980016616,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-5980057723,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-5980123611,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5980333688,2026-12-16,de,Germany,Data Analyst,True,Not specified
 de-5980608589,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5980713848,2026-12-16,de,Germany,Data Analyst,False,Not specified
@@ -195668,6 +195671,7 @@ de-5990810925,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5991097365,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5991097366,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5991536967,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-5992209969,2026-12-16,de,Germany,BI Analyst,False,Not specified
 de-5992657517,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5993046951,2026-12-16,de,Germany,BI Analyst,False,Not specified
 de-5993135917,2026-12-16,de,Germany,Data Analyst,False,Remote
@@ -195688,6 +195692,7 @@ de-5997126289,2026-12-16,de,Germany,Business Analyst,True,Not specified
 de-5997127459,2026-12-16,de,Germany,Data Analyst,True,Not specified
 de-5997127801,2026-12-16,de,Germany,Data Analyst,True,Not specified
 de-5997175928,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-5997178374,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5997261160,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-5998125226,2026-12-16,de,Germany,Data Analyst,True,Not specified
 de-5998126666,2026-12-16,de,Germany,Business Analyst,True,Not specified
@@ -195782,7 +195787,9 @@ de-6000423602,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000475735,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000475759,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000475770,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6000511557,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000511739,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6000511880,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000745685,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6000791913,2026-12-16,de,Germany,Business Analyst,True,Not specified
 de-6000792198,2026-12-16,de,Germany,Data Analyst,True,Not specified
@@ -195791,6 +195798,7 @@ de-6000792688,2026-12-16,de,Germany,Business Analyst,True,Not specified
 de-6000792705,2026-12-16,de,Germany,Business Analyst,True,Not specified
 de-6000871177,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6000873862,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6000878188,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000881014,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000881278,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6000881762,2026-12-16,de,Germany,Business Analyst,False,Not specified
@@ -195862,6 +195870,7 @@ de-6001566201,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6001566204,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6001566210,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6001569346,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6001575400,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6001611428,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6001611902,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002103265,2026-12-16,de,Germany,Business Analyst,False,Remote
@@ -195896,16 +195905,19 @@ de-6002306594,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6002306700,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002343109,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002344889,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6002345663,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002345741,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002345947,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002347441,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6002543248,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002560158,2026-12-16,de,Germany,BI Analyst,False,Not specified
 de-6002767245,2026-12-16,de,Germany,Business Analyst,False,Hybrid
+de-6002820743,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002821730,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002827831,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002837259,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6002883400,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6003008317,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6003346398,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6003348095,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6003348458,2026-12-16,de,Germany,Business Analyst,False,Not specified
@@ -195941,10 +195953,12 @@ de-6003974307,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6003974324,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6003974325,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6003974327,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6003974349,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6003974464,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6003974499,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6003974587,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6003974701,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6003976174,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6003976232,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6004058409,2026-12-16,de,Germany,BI Analyst,False,Not specified
 de-6004060225,2026-12-16,de,Germany,Business Analyst,False,Not specified
@@ -196005,6 +196019,9 @@ de-6004697293,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6004701207,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6004705680,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6004706765,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6004749678,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6004757426,2026-12-16,de,Germany,Business Analyst,True,Not specified
+de-6004758020,2026-12-16,de,Germany,Business Analyst,True,Not specified
 de-6004758068,2026-12-16,de,Germany,Business Analyst,True,Not specified
 de-6004758098,2026-12-16,de,Germany,Business Analyst,True,Not specified
 de-6004765912,2026-12-16,de,Germany,Business Analyst,False,Not specified
@@ -196016,6 +196033,7 @@ de-6004813864,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6004819658,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6004819778,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6004819795,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6004820766,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6004822868,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6004824037,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6004825824,2026-12-16,de,Germany,Business Analyst,False,Not specified
@@ -196045,8 +196063,12 @@ de-6005328915,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005329081,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005329199,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005330136,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6005330981,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005331566,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6005332499,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005332515,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005335605,2026-12-16,de,Germany,Business Analyst,False,Remote
+de-6005353873,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005361563,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6005362849,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6005363976,2026-12-16,de,Germany,Business Analyst,False,Not specified
@@ -196069,6 +196091,7 @@ de-6005376445,2026-12-16,de,Germany,BI Analyst,False,Not specified
 de-6005377924,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6005378508,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005378806,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005380322,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005381544,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005381664,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005381827,2026-12-16,de,Germany,Data Analyst,False,Not specified
@@ -196077,10 +196100,96 @@ de-6005408732,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005409509,2026-12-16,de,Germany,Data Analyst,False,Not specified
 de-6005409584,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005448119,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6005448312,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005448456,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005451663,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005610157,2026-12-16,de,Germany,Business Analyst,False,Hybrid
 de-6005646977,2026-12-16,de,Germany,Business Analyst,False,Not specified
 de-6005672430,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005705688,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005787289,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005889000,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005889006,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005891455,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005891891,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005897197,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005897204,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005898564,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005907883,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005914210,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005915282,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005917316,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005921754,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005924261,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005925082,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005925259,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005925384,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005977419,2026-12-16,de,Germany,Data Analyst,False,Hybrid
+de-6005977486,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6005977504,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006000874,2026-12-16,de,Germany,Business Analyst,True,Not specified
+de-6006001107,2026-12-16,de,Germany,Data Analyst,True,Not specified
+de-6006001219,2026-12-16,de,Germany,Data Analyst,True,Not specified
+de-6006001852,2026-12-16,de,Germany,Data Analyst,True,Not specified
+de-6006001937,2026-12-16,de,Germany,Business Analyst,True,Not specified
+de-6006034893,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006036117,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006037118,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006037444,2026-12-16,de,Germany,BI Analyst,False,Not specified
+de-6006040756,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006040975,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006041011,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006041438,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006046235,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006071182,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006071479,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006071495,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006072240,2026-12-16,de,Germany,Business Analyst,False,Remote
+de-6006073488,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006073571,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006074384,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006076457,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006076524,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006077695,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006079703,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006089800,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006089824,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006090984,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006092699,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006094297,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006095893,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006097275,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006098944,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006099467,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006100731,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006100883,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006101284,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006101703,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006102057,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006102134,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006102306,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006102753,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006104369,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006104590,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006105784,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006105912,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006107882,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006109771,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006130111,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006130331,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006135185,2026-12-16,de,Germany,Data Analyst,False,Hybrid
+de-6006171945,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006180687,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006248638,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006249174,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006266609,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006266618,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006266634,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006266802,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006381872,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006408330,2026-12-16,de,Germany,Data Analyst,False,Not specified
+de-6006447124,2026-12-16,de,Germany,Business Analyst,False,Not specified
+de-6006931086,2026-12-16,de,Germany,Business Analyst,False,Not specified
 es-4338872287,2026-12-16,es,Spain,Data Analyst,False,Not specified
 es-5486939001,2026-12-16,es,Spain,Data Analyst,False,Remote
 es-5691444053,2026-12-16,es,Spain,BI Analyst,False,Remote
@@ -196268,7 +196377,7 @@ es-5980638773,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5980885333,2026-12-16,es,Spain,Data Analyst,False,Not specified
 es-5981690938,2026-12-16,es,Spain,Data Analyst,True,Hybrid
 es-5981701927,2026-12-16,es,Spain,BI Analyst,True,Not specified
-es-5981704102,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5981704102,2026-12-16,es,Spain,BI Analyst,True,Not specified
 es-5982547950,2026-12-16,es,Spain,BI Analyst,True,Hybrid
 es-5982550146,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5982551130,2026-12-16,es,Spain,Data Analyst,True,Hybrid
@@ -196345,50 +196454,82 @@ es-5989475492,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989475809,2026-12-16,es,Spain,BI Analyst,True,Remote
 es-5989475960,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989476132,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5989476608,2026-12-16,es,Spain,Business Analyst,True,Remote
 es-5989476616,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989476629,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5989476792,2026-12-16,es,Spain,Business Analyst,True,Remote
 es-5989476794,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5989476964,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989477874,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5989478909,2026-12-16,es,Spain,Business Analyst,True,Hybrid
+es-5989478917,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5989479106,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5989479152,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5989479288,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5989480447,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989480477,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989481074,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989481283,2026-12-16,es,Spain,Data Analyst,True,Remote
+es-5989482776,2026-12-16,es,Spain,Business Analyst,True,Hybrid
 es-5989483010,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5989622698,2026-12-16,es,Spain,Data Analyst,False,Not specified
 es-5989768926,2026-12-16,es,Spain,Data Analyst,False,Hybrid
+es-5989768933,2026-12-16,es,Spain,Business Analyst,False,Not specified
 es-5989768959,2026-12-16,es,Spain,Data Analyst,False,Hybrid
+es-5989769118,2026-12-16,es,Spain,Business Analyst,False,Not specified
 es-5989769125,2026-12-16,es,Spain,BI Analyst,False,Not specified
 es-5990017374,2026-12-16,es,Spain,Data Analyst,False,Not specified
+es-5990255649,2026-12-16,es,Spain,Business Analyst,False,Not specified
 es-5990280623,2026-12-16,es,Spain,Data Analyst,False,Not specified
+es-5990724179,2026-12-16,es,Spain,Business Analyst,False,Not specified
 es-5990725358,2026-12-16,es,Spain,Data Analyst,False,Not specified
 es-5990927396,2026-12-16,es,Spain,BI Analyst,True,Not specified
+es-5990935664,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5990958677,2026-12-16,es,Spain,Business Analyst,False,Remote
+es-5990996141,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5990996196,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5990998108,2026-12-16,es,Spain,BI Analyst,True,Not specified
+es-5990998282,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991000700,2026-12-16,es,Spain,Data Analyst,True,Hybrid
 es-5991000760,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5991000889,2026-12-16,es,Spain,Data Analyst,True,Remote
+es-5991000905,2026-12-16,es,Spain,Business Analyst,True,Remote
+es-5991000988,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5991002241,2026-12-16,es,Spain,Business Analyst,True,Hybrid
 es-5991002375,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5991003344,2026-12-16,es,Spain,Data Analyst,True,Remote
+es-5991003502,2026-12-16,es,Spain,Business Analyst,True,Remote
 es-5991003676,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5991003735,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5991004114,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5991004198,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991005632,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5991005776,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5991008609,2026-12-16,es,Spain,Data Analyst,True,Hybrid
 es-5991009077,2026-12-16,es,Spain,BI Analyst,True,Hybrid
+es-5991009250,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991009329,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5991009914,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991010069,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5991010176,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5991012688,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5991012797,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5991013020,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5991013283,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991014583,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5991014616,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991014660,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5991015008,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5991015020,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5991018171,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5991018280,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991018294,2026-12-16,es,Spain,BI Analyst,True,Not specified
+es-5991018577,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5991018987,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5991020782,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5991021108,2026-12-16,es,Spain,Data Analyst,True,Not specified
+es-5991025191,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-5991025645,2026-12-16,es,Spain,Business Analyst,True,Remote
 es-5991027338,2026-12-16,es,Spain,Business Analyst,True,Remote
 es-5991027431,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5991027707,2026-12-16,es,Spain,Business Analyst,True,Not specified
@@ -196485,7 +196626,7 @@ es-5993328408,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5993328547,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-5993328642,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5993334551,2026-12-16,es,Spain,Business Analyst,False,Remote
-es-5994413204,2026-12-16,es,Spain,Business Analyst,False,Not specified
+es-5994413204,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-5994420832,2026-12-16,es,Spain,Business Analyst,False,Remote
 es-5994466140,2026-12-16,es,Spain,Data Analyst,True,Remote
 es-5994466216,2026-12-16,es,Spain,Data Analyst,True,Hybrid
@@ -196763,6 +196904,7 @@ es-6004984551,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-6004984564,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-6004986365,2026-12-16,es,Spain,Business Analyst,True,Not specified
 es-6004986386,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6004986593,2026-12-16,es,Spain,Business Analyst,True,Hybrid
 es-6004987466,2026-12-16,es,Spain,Business Analyst,True,Hybrid
 es-6004991153,2026-12-16,es,Spain,Data Analyst,True,Not specified
 es-6004998134,2026-12-16,es,Spain,Business Analyst,True,Not specified
@@ -196778,10 +196920,28 @@ es-6005389576,2026-12-16,es,Spain,Data Analyst,False,Not specified
 es-6005611009,2026-12-16,es,Spain,Data Analyst,False,Not specified
 es-6005649021,2026-12-16,es,Spain,Data Analyst,False,Hybrid
 es-6005649707,2026-12-16,es,Spain,Data Analyst,False,Not specified
+es-6005649977,2026-12-16,es,Spain,Business Analyst,False,Not specified
 es-6005650120,2026-12-16,es,Spain,Data Analyst,False,Not specified
 es-6005650221,2026-12-16,es,Spain,Business Analyst,False,Not specified
 es-6005650298,2026-12-16,es,Spain,Business Analyst,False,Not specified
 es-6005650501,2026-12-16,es,Spain,Data Analyst,False,Hybrid
+es-6005985086,2026-12-16,es,Spain,Business Analyst,False,Not specified
+es-6006170586,2026-12-16,es,Spain,Business Analyst,False,Not specified
+es-6006179471,2026-12-16,es,Spain,Business Analyst,False,Not specified
+es-6006288815,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006288854,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006289859,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006290249,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006293905,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006293908,2026-12-16,es,Spain,Business Analyst,True,Hybrid
+es-6006311583,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006319327,2026-12-16,es,Spain,Business Analyst,True,Hybrid
+es-6006321356,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006325033,2026-12-16,es,Spain,Business Analyst,True,Not specified
+es-6006868009,2026-12-16,es,Spain,Business Analyst,False,Not specified
+es-6006868030,2026-12-16,es,Spain,Business Analyst,False,Not specified
+es-6006868228,2026-12-16,es,Spain,Business Analyst,False,Not specified
+es-6006869035,2026-12-16,es,Spain,Business Analyst,False,Not specified
 gb-5210480123,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5663621960,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5761909402,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
@@ -196821,30 +196981,154 @@ gb-5979382916,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5980295329,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5980557010,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5980922263,2026-12-16,gb,United Kingdom,BI Analyst,True,On-site
+gb-5983569601,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5983569769,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5983602754,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5983602755,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5983700884,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5984156486,2026-12-16,gb,United Kingdom,Business Analyst,True,Remote
+gb-5984830974,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5984831016,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5984840689,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-5984983420,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5984983596,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5985094915,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5985105885,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5985327234,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5985333167,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5985663366,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5985984635,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5985986905,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5985994053,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5985996615,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5986008122,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5986011535,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5986012625,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5986331388,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5986402789,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5986403037,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5986403043,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5986577956,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5986607128,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5986653278,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5987058328,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5987605629,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5987607641,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5987618280,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5987623019,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5987628610,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5987991704,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-5988176324,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988176343,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988176382,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988176528,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988195912,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988370053,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988370490,2026-12-16,gb,United Kingdom,Data Analyst,True,On-site
+gb-5988479543,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988481357,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5988870317,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989276061,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5989375898,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375899,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375900,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375901,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375902,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375903,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375904,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375905,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989375906,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5989397722,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989411016,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989454442,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989663725,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5989663764,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5989679755,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989717303,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989753835,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5989822040,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989868153,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5989939440,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5989939455,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5990058501,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5990145839,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5990297004,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5990409764,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5990918724,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5990930786,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5990931060,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-5990938472,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5990939385,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5990951111,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5991245870,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5991246259,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5991246345,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5991246347,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5991246353,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5991625055,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5991924331,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5992188036,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5992189350,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5992201469,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5992201498,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5992210506,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-5992619582,2026-12-16,gb,United Kingdom,BI Analyst,True,Remote
+gb-5992912965,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5993467594,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5993467747,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5993467858,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5993494113,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-5993562412,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5993639438,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5993649299,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5993906338,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5994080844,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5994266618,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-5994407983,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994408403,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994412675,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994462707,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5994590336,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994652592,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5994652600,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994711712,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994711873,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994711876,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994764771,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994907323,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994907385,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5994924305,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5994929971,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5994934521,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5994940831,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5994953823,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5994979956,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5995011080,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995013074,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5995023020,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5995053970,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5995054012,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5995058603,2026-12-16,gb,United Kingdom,Business Analyst,True,On-site
+gb-5995058898,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5995059321,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995059325,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-5995201811,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5995225966,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5995282694,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5995712565,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995807076,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5995817817,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5995818151,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995818172,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5995829422,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5995833516,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5995834952,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995843793,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995845355,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5995846690,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5995846716,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995862743,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5995886550,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5996092664,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5996200632,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5996200682,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -196857,9 +197141,16 @@ gb-5996231632,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5996231635,2026-12-16,gb,United Kingdom,Business Analyst,True,On-site
 gb-5996231819,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5996234444,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5996337586,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5996337593,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5996337805,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5996339439,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5996417846,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5996446205,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
+gb-5996457893,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5996468529,2026-12-16,gb,United Kingdom,Business Analyst,True,Remote
+gb-5996474163,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5996474193,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5996514963,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5996652189,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5996752012,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -196867,32 +197158,47 @@ gb-5996771281,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5996803613,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
 gb-5996880300,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997268740,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997268937,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5997269093,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997270710,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5997275620,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5997278136,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997278545,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997279034,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997279271,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997279365,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5997279630,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5997279951,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997280614,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5997280914,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5997284268,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997285602,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997458535,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997458582,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997645703,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5997721908,2026-12-16,gb,United Kingdom,BI Analyst,True,On-site
 gb-5997721921,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5997876837,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997891268,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997891315,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997891384,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997891544,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5997891730,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997891732,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997891743,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997891835,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997892061,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892109,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892140,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997892244,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997892552,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892557,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892585,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997892610,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997892620,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997892655,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892694,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997892729,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892767,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892849,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997892924,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -196900,15 +197206,23 @@ gb-5997893026,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893118,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893135,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893136,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997893148,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997893168,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5997893196,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997893286,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893321,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997893360,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997893361,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997893364,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997893388,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997893488,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893643,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893651,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5997893761,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893781,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893844,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997893894,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997893896,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997893962,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997894003,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997894122,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -196916,6 +197230,7 @@ gb-5997894203,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997894276,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997894313,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997894373,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5997949365,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5997949368,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5997949393,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5997949465,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
@@ -196923,28 +197238,36 @@ gb-5997954907,2026-12-16,gb,United Kingdom,BI Analyst,True,On-site
 gb-5997991965,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5998041864,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5998041923,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5998043809,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-5998188178,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5998231235,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5998231326,2026-12-16,gb,United Kingdom,Business Analyst,True,Remote
 gb-5998233805,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5998235211,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5998255910,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5998263309,2026-12-16,gb,United Kingdom,Data Analyst,True,Remote
 gb-5998277969,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5998289730,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5998289746,2026-12-16,gb,United Kingdom,BI Analyst,True,Remote
 gb-5998309906,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5998309927,2026-12-16,gb,United Kingdom,BI Analyst,True,Remote
 gb-5998766708,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5998813308,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5998813916,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5998937958,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5998946550,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5998966145,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5999243611,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999327056,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999327978,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999331650,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5999331954,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5999332913,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5999333395,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5999336076,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999337225,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999341420,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5999341881,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999341889,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999341893,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999341894,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -196963,10 +197286,13 @@ gb-5999348541,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999348851,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999350021,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5999350088,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5999350146,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5999350524,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-5999368067,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999368318,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5999418263,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5999418350,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5999418400,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-5999418446,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999418456,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999418461,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -196985,60 +197311,95 @@ gb-5999754545,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-5999754566,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999754588,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-5999777528,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5999825063,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-5999841759,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-5999845788,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5999845912,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-5999846012,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-5999888958,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-5999891191,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6000024273,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6000049684,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6000080294,2026-12-16,gb,United Kingdom,Business Analyst,True,On-site
 gb-6000080617,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000080629,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000141974,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6000143104,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6000255122,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000364220,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000423793,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6000423817,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6000423835,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6000423949,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-6000423951,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6000423955,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6000470193,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000494626,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000586461,2026-12-16,gb,United Kingdom,Business Analyst,True,Remote
 gb-6000589036,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6000770158,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6000870291,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6000885576,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6000977563,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6000984766,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6000985800,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000987537,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6000989973,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6000990315,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6000991343,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000992614,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-6000994003,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6000996055,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6000997126,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6000997255,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6000997531,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6001000495,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6001004881,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6001263550,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6001263558,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6001263590,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6001357601,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6001357766,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6001357944,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6001357960,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6001475421,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6001478320,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6001526245,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6001526843,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6001526846,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6001538270,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6002059948,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6002060302,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-6002206598,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6002307169,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6002307376,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6002307538,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6002317182,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6002318742,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6002320162,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6002330893,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6002330996,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6002332722,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6002335194,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6002338208,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6002338781,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6002339201,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6002351388,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6002352195,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-6002360802,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6002667343,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6002754194,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6002802545,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6002802971,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6003076923,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6003090879,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6003152931,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6003164853,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6003174797,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6003586336,2026-12-16,gb,United Kingdom,BI Analyst,True,Hybrid
+gb-6003659408,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6003716667,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6003779299,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6003834105,2026-12-16,gb,United Kingdom,Business Analyst,True,On-site
 gb-6003835084,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6003838157,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -197048,6 +197409,7 @@ gb-6003899092,2026-12-16,gb,United Kingdom,Business Analyst,True,On-site
 gb-6003924698,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-6003924772,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-6003926190,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6003974758,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6003977484,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6003977485,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004077042,2026-12-16,gb,United Kingdom,Business Analyst,True,On-site
@@ -197056,19 +197418,28 @@ gb-6004093842,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004101659,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004105313,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004105332,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6004323119,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6004448540,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004448663,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6004466778,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6004565641,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6004600648,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004603522,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6004792561,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004852229,2026-12-16,gb,United Kingdom,Business Analyst,True,Remote
+gb-6004871484,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6004878047,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6004878095,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6004878235,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6004883470,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6004883786,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6005006066,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6005008793,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6005093783,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-6005141455,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6005141984,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6005142017,2026-12-16,gb,United Kingdom,Business Analyst,True,Remote
+gb-6005143574,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6005181491,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6005181683,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6005181876,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -197077,8 +197448,14 @@ gb-6005189999,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6005190048,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6005190053,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6005241665,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6005249831,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6005252935,2026-12-16,gb,United Kingdom,Data Analyst,True,On-site
 gb-6005252971,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6005253040,2026-12-16,gb,United Kingdom,Business Analyst,True,On-site
+gb-6005285042,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6005291881,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6005306294,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6005330339,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
 gb-6005330407,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6005330408,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
 gb-6005339641,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
@@ -197087,4 +197464,72 @@ gb-6005403700,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6005408513,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
 gb-6005408570,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
 gb-6005568321,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6005569322,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
 gb-6005569507,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6005663354,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6005683197,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6005696332,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6005697532,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6005705724,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6005777056,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6005777093,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6005777104,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6005781360,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6005802724,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6005844356,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6005844822,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006021586,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006082757,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006131175,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006131704,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006137646,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006140448,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006144572,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006147759,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006149452,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006152509,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006158401,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006160299,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006162032,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006162547,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006165345,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-6006171839,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006279428,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006321125,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006323383,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006327723,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006327728,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006329331,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6006329613,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006333944,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006333973,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006333982,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006334095,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006334279,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006334342,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006455891,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006456029,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006456032,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006456037,2026-12-16,gb,United Kingdom,BI Analyst,True,Not specified
+gb-6006456040,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006456096,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006456097,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006456107,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006485396,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006599258,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006599297,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006716021,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006716706,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006733965,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006876315,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006904270,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6006904296,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006921402,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006921712,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6006925830,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6006926000,2026-12-16,gb,United Kingdom,Business Analyst,True,Hybrid
+gb-6006926028,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified
+gb-6006926034,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006968613,2026-12-16,gb,United Kingdom,Data Analyst,True,Hybrid
+gb-6006970177,2026-12-16,gb,United Kingdom,Business Analyst,True,Not specified
+gb-6006980075,2026-12-16,gb,United Kingdom,Data Analyst,True,Not specified

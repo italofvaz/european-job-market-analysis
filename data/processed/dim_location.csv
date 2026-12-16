@@ -21,7 +21,7 @@ loc-f3a97d2a63609c14,"Beatenberg, Interlaken-Oberhasli",Beatenberg,Kanton Bern,4
 loc-81bd2e1b32565683,"Bern, Bern-Mittelland",Bern,Kanton Bern,46.946903,7.423645,ch
 loc-436a2e03039a28ed,"Biel, Kanton Bern",Biel,Kanton Bern,,,ch
 loc-c99bc9b1d70ccf9b,Biel,Biel,Kanton Bern,47.150068,7.276039,ch
-loc-af9c99421356981c,"Bremgarten bei Bern, Bern-Mittelland",Bremgarten bei Bern,Kanton Bern,46.971094,7.444549,ch
+loc-af9c99421356981c,"Bremgarten bei Bern, Bern-Mittelland",Bremgarten bei Bern,Kanton Bern,46.962256,7.45542,ch
 loc-998a0ea82d5459c7,"Burgdorf, Emmental",Burgdorf,Kanton Bern,47.057963,7.628682,ch
 loc-39485ea28c4af943,"Büren an der Aare, Seeland",Büren an der Aare,Kanton Bern,47.139864,7.372357,ch
 loc-2f073b4ad65a565d,"Interlaken, Interlaken-Oberhasli",Interlaken,Kanton Bern,46.685483,7.855901,ch
@@ -35,7 +35,7 @@ loc-c69b1d16eed4fdcc,"Ostermundigen, Bern-Mittelland",Ostermundigen,Kanton Bern,
 loc-e990b1f2f4578cc4,"Zollikofen, Bern-Mittelland",Zollikofen,Kanton Bern,46.991034,7.448315,ch
 loc-6f6a1a121a9c593e,"Bulle, Greyerz",Bulle,Kanton Freiburg,46.617991,7.057158,ch
 loc-9ac1f5681039293a,"Givisiez, Saane",Givisiez,Kanton Freiburg,46.811953,7.126335,ch
-loc-cf9f53f53d6687ad,"Villars-sur-Glâne, Saane",Villars-sur-Glâne,Kanton Freiburg,46.793891,7.126898,ch
+loc-cf9f53f53d6687ad,"Villars-sur-Glâne, Saane",Villars-sur-Glâne,Kanton Freiburg,46.791015,7.132517,ch
 loc-04d55f8d76bc1481,"Bardonnex, Genf",Bardonnex,Kanton Genf,46.161017,6.10626,ch
 loc-547901c272856755,"Bellevue, Genf",Bellevue,Kanton Genf,46.255638,6.155861,ch
 loc-508b00c0579238be,"Carouge, Genf",Carouge,Kanton Genf,46.19639,6.141138,ch
@@ -60,7 +60,7 @@ loc-de668ba65980e429,"Rothenburg, Hochdorf",Rothenburg,Kanton Luzern,47.093605,8
 loc-b07cd02c8ef55a1a,"Sursee, Kanton Luzern",Sursee,Kanton Luzern,47.24386,8.08336,ch
 loc-41e993236e836746,"Kanton Neuenburg, Schweiz",Kanton Neuenburg,Kanton Neuenburg,,,ch
 loc-e2ca39ff2492d154,"La Sagne, Neuenburg",La Sagne,Kanton Neuenburg,47.049328,6.788867,ch
-loc-536934b08c0d2b91,Neuenburg,Neuenburg,Kanton Neuenburg,46.993036,6.928675,ch
+loc-536934b08c0d2b91,Neuenburg,Neuenburg,Kanton Neuenburg,46.994041,6.926855,ch
 loc-24a2afa74233938b,"Oberdorf, Nidwalden",Oberdorf,Kanton Nidwalden,46.957901,8.38588,ch
 loc-3641eb4d52246b97,"Obwalden, Kanton Obwalden",Obwalden,Kanton Obwalden,47.047638,8.27431,ch
 loc-80cc19bf4372287c,Schaffhausen,Schaffhausen,Kanton Schaffhausen,47.703581,8.635858,ch
@@ -119,7 +119,7 @@ loc-53a93c34d08e5a49,"Kloten, Bülach",Kloten,Kanton Zürich,47.458542,8.581882,
 loc-4d0c8e771a80dcec,"Lindau, Pfäffikon",Lindau,Kanton Zürich,47.444334,8.699651,ch
 loc-494f8d9ae63f8c2b,"Oberembrach, Bülach",Oberembrach,Kanton Zürich,47.464614,8.615246,ch
 loc-40d30767a4051244,"Oberengstringen, Dietikon",Oberengstringen,Kanton Zürich,47.387905,8.482934,ch
-loc-800e7fd7ec8bcf93,"Opfikon, Bülach",Opfikon,Kanton Zürich,47.431695,8.577855,ch
+loc-800e7fd7ec8bcf93,"Opfikon, Bülach",Opfikon,Kanton Zürich,47.434212,8.565326,ch
 loc-2cfed217caa7c68c,Pfäffikon,Pfäffikon,Kanton Zürich,47.367143,8.782155,ch
 loc-418388cc2e524cf0,"Richterswil, Horgen",Richterswil,Kanton Zürich,47.205519,8.707077,ch
 loc-2d7e33b75063da67,"Rümlang, Dielsdorf",Rümlang,Kanton Zürich,47.436477,8.506507,ch
@@ -133,6 +133,7 @@ loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.5570
 loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.374173,8.523767,ch
 loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
+loc-81ffadeecebc4ab6,"Achern, Ortenaukreis",Achern,Baden-Württemberg,48.63176,8.07465,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
 loc-99209a6684dcf66e,"Bad Buchau, Biberach (Kreis)",Bad Buchau,Baden-Württemberg,48.02833,9.59342,de
 loc-c44f42d4aeaa9f3f,"Bad Cannstatt, Stuttgart",Bad Cannstatt,Baden-Württemberg,48.80499,9.21546,de
@@ -251,7 +252,7 @@ loc-c54362c311f6258e,"Brandlberg-Keilberg, Regensburg",Brandlberg-Keilberg,Bayer
 loc-e48cada6e904ce5e,"Brannenburg, Rosenheim (Kreis)",Brannenburg,Bayern,47.7393,12.09176,de
 loc-ee5f5d8d092209a1,"Bruck, Erlangen",Bruck,Bayern,49.57404,10.98517,de
 loc-6b2586243fd9edd2,"Burghausen, Altötting (Kreis)",Burghausen,Bayern,48.17244,12.83048,de
-loc-0977334b2dfb0163,"Bühl, Kempten (Allgäu)",Bühl,Bayern,47.71169,10.29968,de
+loc-0977334b2dfb0163,"Bühl, Kempten (Allgäu)",Bühl,Bayern,47.73843,10.30998,de
 loc-6827c592dd2fbb4f,"Cham, Cham (Kreis)",Cham,Bayern,49.2192,12.66759,de
 loc-479b00a810896f2d,"Coburg, Coburg (Kreis)",Coburg,Bayern,50.25777,10.96603,de
 loc-e97a5f2f14223ed5,"Coburg (Kreis), Bayern",Coburg (Kreis),Bayern,50.244652,10.979822,de
@@ -372,6 +373,7 @@ loc-05d2dcf71e75e3d3,"Altona-Altstadt, Hamburg",Altona-Altstadt,Hamburg,53.54883
 loc-16c6b259fb9a1f61,"Barmbek-Süd, Hamburg",Barmbek-Süd,Hamburg,53.57954,10.0401,de
 loc-9d245d89ce0713a1,"Billstedt, Hamburg",Billstedt,Hamburg,53.54539,10.11477,de
 loc-60e4156f671af406,"Billwerder, Hamburg",Billwerder,Hamburg,53.49015,10.15951,de
+loc-427d9e6027c039b2,"Bramfeld, Hamburg",Bramfeld,Hamburg,53.60866,10.07263,de
 loc-98a23f21d2ceae5a,"Eilbek, Hamburg",Eilbek,Hamburg,53.56732,10.04486,de
 loc-b193f48f24a80e74,"Finkenwerder, Hamburg",Finkenwerder,Hamburg,53.53406,9.86364,de
 loc-b3ba4475b0d24976,"Gut Moor, Hamburg",Gut Moor,Hamburg,53.44912,10.01562,de
@@ -515,6 +517,7 @@ loc-7962b5d685e2e8c7,"Altstadt, Düsseldorf",Altstadt,Nordrhein-Westfalen,51.228
 loc-c50d42923b4a8096,"Altstadt, Duisburg",Altstadt,Nordrhein-Westfalen,51.43626,6.76373,de
 loc-d0a07b34ccba2556,"Altstadt-Nord, Köln",Altstadt-Nord,Nordrhein-Westfalen,50.93917,6.95684,de
 loc-0bb9ca5f518211de,"Altstadt-Süd, Köln",Altstadt-Süd,Nordrhein-Westfalen,50.93355,6.9594,de
+loc-cf380a3ee3a29431,"Auerberg, Bonn",Auerberg,Nordrhein-Westfalen,50.75777,7.07105,de
 loc-3be00611e29dcce1,"Bad Godesberg, Bonn",Bad Godesberg,Nordrhein-Westfalen,50.68902,7.14599,de
 loc-14515453a169bd83,"Barbaraviertel, Neuss",Barbaraviertel,Nordrhein-Westfalen,51.21349,6.69279,de
 loc-3c3c6edace49b93d,"Barmen, Wuppertal",Barmen,Nordrhein-Westfalen,51.27066,7.19463,de
@@ -523,6 +526,7 @@ loc-7edee55ece00984e,"Bayenthal, Köln",Bayenthal,Nordrhein-Westfalen,50.91237,6
 loc-d251c96eb2adf401,"Beckrath, Mönchengladbach",Beckrath,Nordrhein-Westfalen,51.10845,6.3837,de
 loc-5f6c04c9332e2816,"Bedingrade, Essen",Bedingrade,Nordrhein-Westfalen,51.47071,6.92077,de
 loc-f9244a1f106ffb83,"Benninghofen, Dortmund",Benninghofen,Nordrhein-Westfalen,51.47498,7.51013,de
+loc-86a00059ded79a16,"Benrath, Düsseldorf",Benrath,Nordrhein-Westfalen,51.16323,6.87078,de
 loc-21594cbe3b7a0ac4,"Bergheim, Duisburg",Bergheim,Nordrhein-Westfalen,51.41007,6.68511,de
 loc-cef581651fb7f7ee,"Bergheim, Troisdorf",Bergheim,Nordrhein-Westfalen,50.77497,7.09231,de
 loc-370cfd7f8b95bdf0,"Bergisch Gladbach, Rheinisch-Bergischer Kreis",Bergisch Gladbach,Nordrhein-Westfalen,50.984493,7.143516,de
@@ -707,6 +711,7 @@ loc-d42fa08563b226d8,"Dessau-Roßlau, Sachsen-Anhalt",Dessau-Roßlau,Sachsen-Anh
 loc-6c9a90fb9570bc34,"Landsberg, Saalekreis",Landsberg,Sachsen-Anhalt,51.44628,12.10747,de
 loc-1826a3eeee12c59b,"Magdeburg, Sachsen-Anhalt",Magdeburg,Sachsen-Anhalt,52.125867,11.638721,de
 loc-59311c712c7ff618,"Oranienbaum-Wörlitz, Wittenberg (Kreis)",Oranienbaum-Wörlitz,Sachsen-Anhalt,51.8,12.4,de
+loc-01a7b628ceb81954,"Randau-Calenberge, Magdeburg",Randau-Calenberge,Sachsen-Anhalt,52.11678,11.76585,de
 loc-f05ab9e1a8c44c63,"Ahrensburg, Stormarn (Kreis)",Ahrensburg,Schleswig-Holstein,53.67571,10.2398,de
 loc-7a86c1abbd37419f,"Altstadt, Kiel",Altstadt,Schleswig-Holstein,54.32167,10.14187,de
 loc-d8c7fa6c0d7637aa,"Altstadt, Flensburg",Altstadt,Schleswig-Holstein,54.78895,9.42904,de
@@ -818,6 +823,7 @@ loc-8531ed2339d75b44,"Rubí, Barcelona",Rubí,Cataluña,41.512789,2.061716,es
 loc-bab4e3475641f706,"Sabadell, Barcelona",Sabadell,Cataluña,41.542101,2.113898,es
 loc-5ba919580a222956,"Sallent, Barcelona",Sallent,Cataluña,41.79935,1.910289,es
 loc-a134df0ac92d923d,"Sant Adrià de Besòs, Barcelona",Sant Adrià de Besòs,Cataluña,41.399672,2.20397,es
+loc-083d41cf602935c3,"Sant Cugat Sesgarrigues, Barcelona",Sant Cugat Sesgarrigues,Cataluña,41.366644,1.751305,es
 loc-89afb48b8fd0cb84,"Sant Cugat del Vallès, Barcelona",Sant Cugat del Vallès,Cataluña,41.469036,2.08583,es
 loc-001ce575820ce1fa,"Sant Just Desvern, Barcelona",Sant Just Desvern,Cataluña,41.386026,2.076097,es
 loc-e76e6b960c0618f4,"Sant Vicenç dels Horts, Barcelona",Sant Vicenç dels Horts,Cataluña,41.392725,2.010656,es
@@ -1491,6 +1497,7 @@ loc-e6e6c1e2b31079e6,"Larbert, Falkirk County",Larbert,Scotland,56.024899,-3.828
 loc-0e15768bde7cd310,"Leachkin, Inverness",Leachkin,Scotland,57.471199,-4.2751,gb
 loc-ec519601fe477d92,"Leith, Edinburgh",Leith,Scotland,55.976756,-3.173158,gb
 loc-126af1b1e348fff5,"Livingston, West Lothian",Livingston,Scotland,55.897598,-3.51743,gb
+loc-091cb3ebbbf496a2,"Moffat, Dumfries & Galloway",Moffat,Scotland,55.3335,-3.44493,gb
 loc-505c4f3f418d1d49,"Motherwell, North Lanarkshire",Motherwell,Scotland,55.789101,-3.99546,gb
 loc-06d042651fa10eca,"New Stevenston, Motherwell",New Stevenston,Scotland,55.791931,-3.987113,gb
 loc-8846105994968f19,"Newbattle, Dalkeith",Newbattle,Scotland,55.892262,-3.057573,gb
@@ -1526,12 +1533,14 @@ loc-200b952606607063,"Biggin Hill, Westerham",Biggin Hill,South East England,51.
 loc-ffd930f2f9eb856c,"Binfield, Bracknell",Binfield,South East England,51.415438,-0.786785,gb
 loc-3d6055888b6e10bd,"Bisham, Marlow",Bisham,South East England,51.572209,-0.761477,gb
 loc-1d31e0bb2f89d9d5,"Blackwater, Camberley",Blackwater,South East England,51.333003,-0.777737,gb
+loc-7fac08ad8732a814,"Bluewater, Greenhithe",Bluewater,South East England,51.447325,0.276396,gb
 loc-eb838eccd9085326,"Bobbing, Sittingbourne",Bobbing,South East England,51.352533,0.715736,gb
 loc-ada834c119d3e9aa,"Bodicote, Banbury",Bodicote,South East England,52.062235,-1.341226,gb
 loc-23a1d7e772639a38,"Botley, Oxford",Botley,South East England,51.753658,-1.295228,gb
 loc-b5b0aeec8dcbd03a,"Bourne End, Buckinghamshire",Bourne End,South East England,51.574902,-0.709768,gb
 loc-8f671b22c63dd32b,"Boxford, Newbury",Boxford,South East England,51.445578,-1.377547,gb
 loc-92206410fa339829,"Bracknell, Berkshire",Bracknell,South East England,51.417,-0.746479,gb
+loc-b1b1dc2b2b793ca3,"Bradwell Common, Milton Keynes",Bradwell Common,South East England,52.040176,-0.769713,gb
 loc-2feecde782e29819,"Brighton, East Sussex",Brighton,South East England,50.8195,-0.13642,gb
 loc-572ceaab159311f6,"Brize Norton, Carterton",Brize Norton,South East England,51.7663,-1.56648,gb
 loc-c0dcb0b06a1f15cf,"Broadfield, Crawley",Broadfield,South East England,51.115469,-0.189074,gb
@@ -1594,6 +1603,7 @@ loc-8b59129d5e7d95f4,"H M Naval Base, Portsmouth",H M Naval Base,South East Engl
 loc-f40a706510a3c5b6,"Hampshire, South East England",Hampshire,South East England,51.080127,-1.298703,gb
 loc-8cfb9446f70f8573,"Hampton Poyle, Kidlington",Hampton Poyle,South East England,51.829624,-1.281816,gb
 loc-fc44c5b3530a1372,"Hartwell, Aylesbury",Hartwell,South East England,51.797308,-0.819402,gb
+loc-2239b78b68b51e2c,"Harwell, Didcot",Harwell,South East England,51.597,-1.29299,gb
 loc-76f9cea1583f2a43,"Harwell Intnl Business Centre, Didcot",Harwell Intnl Business Centre,South East England,51.594281,-1.2898,gb
 loc-e3bd20ece57b5f48,"Hastings, East Sussex",Hastings,South East England,50.855301,0.572475,gb
 loc-d2882ebfcc398d30,"Haywards Heath, West Sussex",Haywards Heath,South East England,50.997299,-0.103108,gb
@@ -1708,6 +1718,7 @@ loc-f0826970d8b9d136,"Worthing, West Sussex",Worthing,South East England,50.8147
 loc-3b760f227ed38de9,"Wotton, Dorking",Wotton,South East England,51.216702,-0.388685,gb
 loc-fc327361e3cd85da,"Wraysbury, Staines",Wraysbury,South East England,51.432883,-0.524902,gb
 loc-64f8b166f1fb14da,"Wytham, Oxford",Wytham,South East England,51.78214,-1.325384,gb
+loc-88df3dc078316cdd,"Allington, Chippenham",Allington,South West England,51.485457,-2.142948,gb
 loc-aea6b503b9307404,"Arlingham, Gloucester",Arlingham,South West England,51.792799,-2.412156,gb
 loc-e45afffad5d87bd7,"Barcelona, Looe",Barcelona,South West England,50.354698,-4.50336,gb
 loc-863f81a819c745a7,"Barnwood, Gloucester",Barnwood,South West England,51.86739,-2.197179,gb
@@ -1721,6 +1732,7 @@ loc-6688104bbec52e58,"Brent Knoll, Highbridge",Brent Knoll,South West England,51
 loc-04cb718303efcfc2,"Bridgwater, Somerset",Bridgwater,South West England,51.127602,-3.00403,gb
 loc-bb261a848fa7a9ff,"Bristol, South West England",Bristol,South West England,51.455299,-2.5919,gb
 loc-efca3cbdca87288a,"Chantry, Frome",Chantry,South West England,51.232417,-2.406296,gb
+loc-dc310ca69b84077c,"Charlton Kings, Cheltenham",Charlton Kings,South West England,51.888508,-2.058335,gb
 loc-4c7adf93685d832b,"Cheddon Fitzpaine, Taunton",Cheddon Fitzpaine,South West England,51.034236,-3.095642,gb
 loc-07ea2ca415156c5d,"Chelston, Wellington",Chelston,South West England,50.984029,-3.200909,gb
 loc-291248a1f5a7471b,"Cheltenham, Gloucestershire",Cheltenham,South West England,51.897999,-2.07131,gb
@@ -1814,6 +1826,7 @@ loc-e839863e706937b0,"Winfrith Newburgh, Dorchester",Winfrith Newburgh,South Wes
 loc-09e1c67aa82affa5,"Wroughton, Swindon",Wroughton,South West England,51.523201,-1.79151,gb
 loc-a0cff922be0fc4d2,"Yeovil, Somerset",Yeovil,South West England,50.943802,-2.62975,gb
 loc-770f1385598adb80,"Baglan Industrial Park, Port Talbot",Baglan Industrial Park,Wales,51.613372,-3.816178,gb
+loc-92ab930d4ff0d365,"Baneswell, Newport",Baneswell,Wales,51.579803,-2.998153,gb
 loc-6aee498eabfc143a,"Bassaleg, Newport",Bassaleg,Wales,51.578343,-3.046148,gb
 loc-af80d048fb5dd10f,"Betws, Ammanford",Betws,Wales,51.791062,-3.984439,gb
 loc-ba54cafe9db557c7,"Blackweir, Cardiff",Blackweir,Wales,51.48297,-3.177566,gb
@@ -1882,6 +1895,7 @@ loc-a3960218bfb32bd8,"Copcut, Droitwich",Copcut,West Midlands,52.266934,-2.15362
 loc-5c141f03e178ef05,"Coseley, Bilston",Coseley,West Midlands,52.555683,-2.086344,gb
 loc-ac1f3e982d832467,"Coton, Nuneaton",Coton,West Midlands,52.521784,-1.467336,gb
 loc-83c398279e529615,"Coventry, West Midlands",Coventry,West Midlands,52.4058,-1.51266,gb
+loc-c8b275d4324f6858,"Coventry Walsgrave Triangle, Coventry",Coventry Walsgrave Triangle,West Midlands,52.434709,-1.429303,gb
 loc-50b482f3d1176682,"Deritend, Birmingham",Deritend,West Midlands,52.479689,-1.899877,gb
 loc-e6ed4cad7f104018,"Dickens Heath, Shirley",Dickens Heath,West Midlands,52.4006,-1.825874,gb
 loc-47927d999e66d8f6,"Dosthill, Tamworth",Dosthill,West Midlands,52.605231,-1.675064,gb
@@ -1894,6 +1908,7 @@ loc-557033748590830f,"French Walls, Smethwick",French Walls,West Midlands,52.477
 loc-1a7e8b735abfb3ac,"Guys Cliffe, Warwick",Guys Cliffe,West Midlands,52.295438,-1.570294,gb
 loc-3c6c00cb44978d4f,"Halford, Craven Arms",Halford,West Midlands,52.43933,-2.835155,gb
 loc-0f64a0732af31957,"Hall Green, Birmingham",Hall Green,West Midlands,52.435696,-1.831667,gb
+loc-52f29cc00ec09806,"Hampton Lovett, Droitwich",Hampton Lovett,West Midlands,52.280612,-2.177141,gb
 loc-7c5c7db37b14fc42,"Haughton Hill, Shifnal",Haughton Hill,West Midlands,52.677288,-2.400806,gb
 loc-a012fb20e4dfae4b,"Hereford, Herefordshire",Hereford,West Midlands,52.056,-2.71755,gb
 loc-2cbc307c528aef4a,"Herefordshire, West Midlands",Herefordshire,West Midlands,52.076144,-2.732594,gb
@@ -1975,6 +1990,7 @@ loc-f00a40ebbd3d67b4,"Beeston, Leeds",Beeston,Yorkshire And The Humber,53.777358
 loc-e13f4d740771498a,"Belle Isle, Leeds",Belle Isle,Yorkshire And The Humber,53.762671,-1.532647,gb
 loc-66c8f5facdcc2d2e,"Blackley, Elland",Blackley,Yorkshire And The Humber,53.692655,-1.82446,gb
 loc-df4628696d94695e,"Bradford, West Yorkshire",Bradford,Yorkshire And The Humber,53.7939,-1.75244,gb
+loc-31288d325130c2c6,"Brayton, Selby",Brayton,Yorkshire And The Humber,53.780807,-1.067108,gb
 loc-887570c79828d537,"Buttershaw, Bradford",Buttershaw,Yorkshire And The Humber,53.764717,-1.785962,gb
 loc-247c6d209a2711f6,"Carleton, Pontefract",Carleton,Yorkshire And The Humber,53.685767,-1.300525,gb
 loc-ba1ac42253e80be4,"Carleton, Skipton",Carleton,Yorkshire And The Humber,53.957718,-2.025887,gb
@@ -2023,6 +2039,7 @@ loc-3ac117203f3027fc,"Mount Pleasant, Batley",Mount Pleasant,Yorkshire And The H
 loc-c2802c02e398355f,"Normanton, West Yorkshire",Normanton,Yorkshire And The Humber,53.699799,-1.4155,gb
 loc-a8f7d33be3fef6f1,"Northallerton, North Yorkshire",Northallerton,Yorkshire And The Humber,54.341599,-1.43536,gb
 loc-1157a306b15340e6,"Norton, Sheffield",Norton,Yorkshire And The Humber,53.375878,-1.466785,gb
+loc-afaa207eef5cc377,"Overdale Park, Skipton",Overdale Park,Yorkshire And The Humber,53.968989,-2.012928,gb
 loc-d8247f0fc2cc3485,"Potternewton, Leeds",Potternewton,Yorkshire And The Humber,53.807298,-1.519079,gb
 loc-923e6161c71b6668,"Redcar, North Yorkshire",Redcar,Yorkshire And The Humber,54.603001,-1.07763,gb
 loc-e91398b14f955eff,"Renishaw, Sheffield",Renishaw,Yorkshire And The Humber,53.296611,-1.325733,gb
