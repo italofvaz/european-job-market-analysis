@@ -132,6 +132,7 @@ loc-c93426854cf1be59,Winterthur,Winterthur,Kanton Zürich,47.501258,8.72733,ch
 loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.557083,ch
 loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.372219,8.541973,ch
 loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
+loc-a1fa94b04bcef335,"Aalen, Ostalbkreis",Aalen,Baden-Württemberg,48.85489,10.10995,de
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
 loc-81ffadeecebc4ab6,"Achern, Ortenaukreis",Achern,Baden-Württemberg,48.63176,8.07465,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
@@ -217,6 +218,7 @@ loc-ff7b905045866715,"Steinbach, Baden-Baden",Steinbach,Baden-Württemberg,48.72
 loc-160363030caad2cf,"Steißlingen, Konstanz (Kreis)",Steißlingen,Baden-Württemberg,47.80014,8.9243,de
 loc-9f9e2760f7714373,"Stuttgart, Baden-Württemberg",Stuttgart,Baden-Württemberg,48.776198,9.187224,de
 loc-997cf0b5de4121cb,"Süd, Stuttgart",Süd,Baden-Württemberg,48.76387,9.16795,de
+loc-f0d6831e93eba030,"Todtnau, Lörrach (Kreis)",Todtnau,Baden-Württemberg,47.80128,8.03665,de
 loc-10d8d549286b1d68,"Tübingen, Tübingen (Kreis)",Tübingen,Baden-Württemberg,48.516993,9.038559,de
 loc-da065b0c16d5669e,"Ulm, Baden-Württemberg",Ulm,Baden-Württemberg,48.383137,9.856945,de
 loc-28d61fadf7a0c7d4,"Waldshut-Tiengen, Waldshut (Kreis)",Waldshut-Tiengen,Baden-Württemberg,47.6383,8.28431,de
@@ -338,6 +340,7 @@ loc-37dc9133746cf8f6,"Wiesentheid, Kitzingen (Kreis)",Wiesentheid,Bayern,49.7947
 loc-2adc8daffe38ffad,"Würzburg, Würzburg (Kreis)",Würzburg,Bayern,49.789787,9.934747,de
 loc-affbeea7ad552453,"Zell am Main, Würzburg (Kreis)",Zell am Main,Bayern,49.81413,9.87785,de
 loc-4b6a7a731dda35d9,"Zwillingshof, Freising (Kreis)",Zwillingshof,Bayern,48.27878,11.70515,de
+loc-a1a25eb220560125,"Alt-Hohenschönhausen, Berlin",Alt-Hohenschönhausen,Berlin,52.5508,13.49953,de
 loc-8675106f0ed009cc,"Alt-Treptow, Berlin",Alt-Treptow,Berlin,52.48624,13.47797,de
 loc-f056fb0dfd21017d,"Berlin, Deutschland",Berlin,Berlin,52.507706,13.420806,de
 loc-f81407bdb507b1fc,"Borsigwalde, Berlin",Borsigwalde,Berlin,52.58398,13.30956,de
@@ -1077,7 +1080,7 @@ loc-d06840dae6b7d7ed,"Leiston, Suffolk",Leiston,Eastern England,52.205898,1.5747
 loc-9077a772248c88db,"Letchworth Garden City, Hertfordshire",Letchworth Garden City,Eastern England,51.976299,-0.229986,gb
 loc-422cd85b74ec2de7,"Little Abington, Cambridge",Little Abington,Eastern England,52.147865,0.24058,gb
 loc-46fcbe470061b42d,"Little Chesterford, Saffron Walden",Little Chesterford,Eastern England,52.071476,0.225176,gb
-loc-b6b086f051a0e403,"London Luton Airport, Luton",London Luton Airport,Eastern England,51.878201,-0.375528,gb
+loc-b6b086f051a0e403,"London Luton Airport, Luton",London Luton Airport,Eastern England,51.877843,-0.376366,gb
 loc-427937ae5d970256,"Luton, Bedfordshire",Luton,Eastern England,51.8797,-0.417558,gb
 loc-05a7233b261e6da1,"Mountnessing, Brentwood",Mountnessing,Eastern England,51.644235,0.360188,gb
 loc-ebc136f6b7890704,"Nash Mills, Hemel Hempstead",Nash Mills,Eastern England,51.76249,-0.441007,gb
@@ -1234,6 +1237,7 @@ loc-496a9afd651a67f0,"Pimlico, South West London",Pimlico,London,51.487458,-0.13
 loc-5304cd265b2212d5,"Poplar, East London",Poplar,London,51.504622,-0.016295,gb
 loc-b4dfea9f91dd0c8a,"Putney, South West London",Putney,London,51.462601,-0.216308,gb
 loc-621e4d82a7ca6d42,"Richmond, West London",Richmond,London,51.458503,-0.306722,gb
+loc-0dc64af05a71b139,"Selhurst, South East London",Selhurst,London,51.373054,-0.076415,gb
 loc-db2c745a11d396cf,"Shoreditch, East London",Shoreditch,London,51.527135,-0.08146,gb
 loc-4e722b80ee19ea4c,"Shortlands, Bromley",Shortlands,London,51.407972,0.015065,gb
 loc-8c03d4acb36fbdee,"Soho, West London",Soho,London,51.513716,-0.13202,gb
@@ -1432,7 +1436,7 @@ loc-5205b0bc8789204e,"Bangor, North Down",Bangor,Northern Ireland,54.655499,-5.6
 loc-e8891fc8cd306f76,"Belfast, Northern Ireland",Belfast,Northern Ireland,,,gb
 loc-e4226b1d2d1c54bb,"Carrickfergus, Northern Ireland",Carrickfergus,Northern Ireland,54.7211,-5.79121,gb
 loc-9686513ea5774771,"Carryduff, Belfast",Carryduff,Northern Ireland,54.5186,-5.88813,gb
-loc-46f0777ec6b9d7cc,"Castlereagh, Belfast",Castlereagh,Northern Ireland,54.565131,-5.87144,gb
+loc-46f0777ec6b9d7cc,"Castlereagh, Belfast",Castlereagh,Northern Ireland,54.569737,-5.87395,gb
 loc-eed17be3c8a2e12f,"Coleraine, Northern Ireland",Coleraine,Northern Ireland,55.132,-6.66845,gb
 loc-01c9d6fd76a12063,"County Antrim, Northern Ireland",County Antrim,Northern Ireland,54.675131,-6.225599,gb
 loc-b365caa0f8b5239f,"Craigavon, Northern Ireland",Craigavon,Northern Ireland,54.448101,-6.38758,gb
@@ -1470,6 +1474,7 @@ loc-428ede14e08cdd0e,"Tullynagee, Comber",Tullynagee,Northern Ireland,54.570952,
 loc-c42e2a68dde0ee43,"Umgola, Armagh",Umgola,Northern Ireland,54.348303,-6.653864,gb
 loc-fc7b037011380385,"Aberdeen, Aberdeenshire",Aberdeen,Scotland,57.147499,-2.0954,gb
 loc-598552acb450d1b9,"Alloa, Clackmannanshire",Alloa,Scotland,56.116299,-3.79537,gb
+loc-573946d1d66d8ac2,"Bannockburn, Stirling",Bannockburn,Scotland,56.096741,-3.918112,gb
 loc-5d3ef6664d5f5d71,"Bellshill, North Lanarkshire",Bellshill,Scotland,55.818699,-4.02555,gb
 loc-dcad9ac55b489c8c,"Blantyre, South Lanarkshire",Blantyre,Scotland,55.7934,-4.09686,gb
 loc-cb3035f60fb7203d,"Cambuslang, South Lanarkshire",Cambuslang,Scotland,55.814899,-4.16645,gb
@@ -1505,6 +1510,7 @@ loc-091cb3ebbbf496a2,"Moffat, Dumfries & Galloway",Moffat,Scotland,55.3335,-3.44
 loc-505c4f3f418d1d49,"Motherwell, North Lanarkshire",Motherwell,Scotland,55.789101,-3.99546,gb
 loc-06d042651fa10eca,"New Stevenston, Motherwell",New Stevenston,Scotland,55.791931,-3.987113,gb
 loc-8846105994968f19,"Newbattle, Dalkeith",Newbattle,Scotland,55.892262,-3.057573,gb
+loc-efdd09960f44d52a,"Orbiston, Bellshill",Orbiston,Scotland,55.832898,-4.033003,gb
 loc-1ed17df173ff9f09,"Paisley, Renfrewshire",Paisley,Scotland,55.845402,-4.4236,gb
 loc-e81a052f9f4afa77,"Perth, Perth & Kinross",Perth,Scotland,56.419977,-3.420174,gb
 loc-76169abe0588eea8,"Ratho Station, Newbridge",Ratho Station,Scotland,55.929953,-3.393897,gb
@@ -1527,6 +1533,7 @@ loc-931da3a7d80e51ab,"Ashland, Milton Keynes",Ashland,South East England,52.0105
 loc-fbf5fcd5a7591e75,"Awbridge, Romsey",Awbridge,South East England,50.995223,-1.505101,gb
 loc-1f6957e76ed4ba75,"Aylesford, Kent",Aylesford,South East England,51.303501,0.48292,gb
 loc-c8e30500c86f93ac,"Badgemore, Henley-On-Thames",Badgemore,South East England,51.544614,-0.924816,gb
+loc-e1b48fdc7f873c68,"Barton, Newport",Barton,South East England,50.700611,-1.29082,gb
 loc-5d8a49b4e35dfa25,"Basingstoke, Hampshire",Basingstoke,South East England,51.262501,-1.08402,gb
 loc-05bde63a9c6aaed7,"Berkshire, South East England",Berkshire,South East England,51.452002,-0.937789,gb
 loc-bb4e73e99ff536e0,"Bexhill-On-Sea, East Sussex",Bexhill-On-Sea,South East England,50.849899,0.470544,gb
@@ -1911,6 +1918,7 @@ loc-a6fb5ec327967e67,"Elmdon, Birmingham",Elmdon,West Midlands,52.451861,-1.7640
 loc-0281296e39460097,"Essington, Wolverhampton",Essington,West Midlands,52.628932,-2.055227,gb
 loc-c63a1430cd8e7061,"Four Ashes, Shropshire",Four Ashes,West Midlands,52.672152,-2.119346,gb
 loc-557033748590830f,"French Walls, Smethwick",French Walls,West Midlands,52.477455,-1.949058,gb
+loc-07d5faf89c2544ea,"Glascote, Tamworth",Glascote,West Midlands,52.618773,-1.670051,gb
 loc-1a7e8b735abfb3ac,"Guys Cliffe, Warwick",Guys Cliffe,West Midlands,52.295438,-1.570294,gb
 loc-3c6c00cb44978d4f,"Halford, Craven Arms",Halford,West Midlands,52.43933,-2.835155,gb
 loc-0f64a0732af31957,"Hall Green, Birmingham",Hall Green,West Midlands,52.435696,-1.831667,gb
@@ -1983,6 +1991,7 @@ loc-e60f1a8a63653e83,"West Bromwich, West Midlands",West Bromwich,West Midlands,
 loc-e4fd9bc4111f4188,"West Midlands, UK",West Midlands,West Midlands,52.509745,-2.355658,gb
 loc-5e20832e330df175,"Wigginton, Tamworth",Wigginton,West Midlands,52.650782,-1.682213,gb
 loc-9b59e38c334d29ee,"Wishaw, Sutton Coldfield",Wishaw,West Midlands,52.55475,-1.733617,gb
+loc-b17ae2af2f514f02,"Witton, Birmingham",Witton,West Midlands,52.510411,-1.883836,gb
 loc-e639b751c366ec6f,"Wolverhampton, West Midlands",Wolverhampton,West Midlands,52.585701,-2.12925,gb
 loc-ce9160ba8a2b773c,"Woodloes Park, Warwick",Woodloes Park,West Midlands,52.292446,-1.605068,gb
 loc-336e83eed7f857bb,"Worcester, Worcestershire",Worcester,West Midlands,52.192001,-2.22353,gb

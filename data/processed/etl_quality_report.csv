@@ -7,7 +7,7 @@ Orphan country_key against dim_country,0,PASS
 Orphan role_key against dim_role,0,PASS
 Orphan company_key against dim_company,0,PASS
 Orphan location_key against dim_location,0,PASS
-Salary records excluded from annual comparison,2554,WARNING
-Jobs requiring role review,30,WARNING
-Jobs without city,6973,WARNING
+Salary records excluded from annual comparison,2581,WARNING
+Jobs requiring role review,32,WARNING
+Jobs without city,7067,WARNING
 Jobs without disclosed company,75,WARNING
