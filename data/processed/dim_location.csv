@@ -144,6 +144,7 @@ loc-6f8fda82550cf031,"Bad Schussenried, Biberach (Kreis)",Bad Schussenried,Baden
 loc-f45c99e8b958f901,"Baden-Baden, Baden-Württemberg",Baden-Baden,Baden-Württemberg,48.754667,8.235274,de
 loc-cac98c356bb150b2,"Balg, Baden-Baden",Balg,Baden-Württemberg,48.79007,8.22763,de
 loc-549686085eb06007,"Bergheim, Heidelberg",Bergheim,Baden-Württemberg,49.40574,8.68437,de
+loc-3feeb09cb2884d7f,"Betzenhausen, Freiburg im Breisgau",Betzenhausen,Baden-Württemberg,48.01513,7.82367,de
 loc-b8c6d8954dd0e8c0,"Biberach, Heilbronn",Biberach,Baden-Württemberg,49.19277,9.14146,de
 loc-ec2adf757e9af120,"Biberach an der Riß, Biberach (Kreis)",Biberach an der Riß,Baden-Württemberg,48.0962,9.78975,de
 loc-9c306206987c3945,"Bietigheim-Bissingen, Ludwigsburg (Kreis)",Bietigheim-Bissingen,Baden-Württemberg,48.94456,9.10944,de
@@ -300,6 +301,7 @@ loc-41534070750802e1,"Kronberg, Mühldorf am Inn (Kreis)",Kronberg,Bayern,48.256
 loc-fcd49a5152ac87d1,"Königsbrunn, Augsburg (Kreis)",Königsbrunn,Bayern,48.26576,10.89217,de
 loc-30097effb6b7ef75,"Laim, München",Laim,Bayern,48.13532,11.50283,de
 loc-512c51bce6af930f,"Landshut, Landshut (Kreis)",Landshut,Bayern,48.530128,12.163864,de
+loc-1f0343a5b236fd5b,"Lindenberg im Allgäu, Lindau (Kreis)",Lindenberg im Allgäu,Bayern,47.60228,9.88495,de
 loc-f9c87a8116782104,"Ludwigsvorstadt-Isarvorstadt, München",Ludwigsvorstadt-Isarvorstadt,Bayern,48.13344,11.58399,de
 loc-2137aabba3b9e28c,"Maisach, Fürstenfeldbruck (Kreis)",Maisach,Bayern,48.2197,11.25728,de
 loc-9f1b47f1ee334530,"Manching, Pfaffenhofen an der Ilm (Kreis)",Manching,Bayern,48.717,11.4933,de
@@ -669,6 +671,7 @@ loc-3c8318831cfc7ecf,"Bretzenheim, Mainz",Bretzenheim,Rheinland-Pfalz,49.97966,8
 loc-401f6b5d5e8ce333,"Bubenheim, Koblenz",Bubenheim,Rheinland-Pfalz,50.37978,7.54766,de
 loc-f5c69bfc10d55820,"Filsch, Trier",Filsch,Rheinland-Pfalz,49.7365,6.70375,de
 loc-210fb50e5f240283,"Friesenheim/Nord, Ludwigshafen am Rhein",Friesenheim/Nord,Rheinland-Pfalz,49.50109,8.30861,de
+loc-7c54eaa5e6e9bbb8,"Gerolstein, Vulkaneifel (Kreis)",Gerolstein,Rheinland-Pfalz,50.22224,6.65984,de
 loc-44ee863d72217bd7,"Gonsenheim, Mainz",Gonsenheim,Rheinland-Pfalz,50.00262,8.19851,de
 loc-948f53862ed00804,"Haardt, Neustadt an der Weinstraße",Haardt,Rheinland-Pfalz,49.36603,8.13833,de
 loc-632d80a7360e886d,"Heiligkreuz, Trier",Heiligkreuz,Rheinland-Pfalz,49.74176,6.6454,de
@@ -680,6 +683,7 @@ loc-7dc57ccbb1dc8d4f,"Laubenheim, Mainz",Laubenheim,Rheinland-Pfalz,49.95893,8.3
 loc-5b1605fd7bce72b9,"Lochmühle, Bad Kreuznach (Kreis)",Lochmühle,Rheinland-Pfalz,49.84593,7.86016,de
 loc-f43d2fc1238234ee,"Mainz, Rheinland-Pfalz",Mainz,Rheinland-Pfalz,49.979007,8.236366,de
 loc-2ed4a06677b44ad4,"Mayen, Mayen-Koblenz (Kreis)",Mayen,Rheinland-Pfalz,50.3271,7.22469,de
+loc-255c0d41ff22da20,"Mülheim-Kärlich, Mayen-Koblenz (Kreis)",Mülheim-Kärlich,Rheinland-Pfalz,50.38682,7.49194,de
 loc-5615591f4bafa0f8,"Neuwied, Neuwied (Kreis)",Neuwied,Rheinland-Pfalz,50.4438,7.475025,de
 loc-82bffdb1acfff157,"Sembach, Kaiserslautern (Kreis)",Sembach,Rheinland-Pfalz,49.51474,7.85428,de
 loc-da27c285a7dffe92,"Speyer, Speyer (Kreis)",Speyer,Rheinland-Pfalz,49.31728,8.43101,de
@@ -903,6 +907,7 @@ loc-db6c9614164989ba,"Vigo, Pontevedra",Vigo,Galicia,42.231487,-8.734847,es
 loc-bae441052445922a,"Ibiza, Islas Baleares",Ibiza,Islas Baleares,38.909356,1.43393,es
 loc-b3fa866fdf906c11,Islas Baleares,Islas Baleares,Islas Baleares,39.710358,2.995148,es
 loc-c770e87aeca62fb9,"Llucmajor, Islas Baleares",Llucmajor,Islas Baleares,,,es
+loc-eb6e03bad29a198f,"Montuïri, Islas Baleares",Montuïri,Islas Baleares,39.52027,2.9498,es
 loc-c79e321ef4852791,"Palma de Mallorca, Islas Baleares",Palma de Mallorca,Islas Baleares,39.576289,2.655926,es
 loc-ca0ffe5bae34fac4,"Sant Antoni de Portmany, Islas Baleares",Sant Antoni de Portmany,Islas Baleares,,,es
 loc-8877847998261ba0,"Santa Eulària des Riu, Islas Baleares",Santa Eulària des Riu,Islas Baleares,,,es
@@ -1113,6 +1118,7 @@ loc-3f618cbc73d7f0b4,"Springfield, Chelmsford",Springfield,Eastern England,51.74
 loc-75a05fe64f63a904,"Sprowston, Norwich",Sprowston,Eastern England,52.634826,1.304724,gb
 loc-78d8489291f61e5c,"St. Albans, Hertfordshire",St. Albans,Eastern England,51.751499,-0.333892,gb
 loc-60435716898c9b35,"St. Ives, Huntingdon",St. Ives,Eastern England,52.297501,-0.059713,gb
+loc-3ad12215eca3ceb4,"Stansted, Essex",Stansted,Eastern England,51.905201,0.19691,gb
 loc-aef7a386d746591e,"Stevenage, Hertfordshire",Stevenage,Eastern England,51.899799,-0.202583,gb
 loc-4b6e096dc2911fa3,"Suffolk, Eastern England",Suffolk,Eastern England,52.213646,1.073949,gb
 loc-8c1d6cb02f0593eb,"Thorpe St. Andrew, Norwich",Thorpe St. Andrew,Eastern England,52.643686,1.335249,gb
@@ -1153,10 +1159,12 @@ loc-92d9f7774241a35f,"Bishopsgate, Central London",Bishopsgate,London,51.521065,
 loc-93c38e09bab89456,"Blackfriars, Central London",Blackfriars,London,51.511587,-0.102995,gb
 loc-fd0342afe8040d4a,"Bloomsbury, Central London",Bloomsbury,London,51.517999,-0.123715,gb
 loc-7d58338fd7fae5bc,"Borough, South East London",Borough,London,51.49984,-0.124663,gb
+loc-fdfd45b20dfa9f6f,"Bow, East London",Bow,London,51.528768,-0.022194,gb
 loc-4074db65fbcbbe63,"Brentford, West London",Brentford,London,51.486216,-0.315361,gb
 loc-5e48c220f3ecba29,"Brixton, South West London",Brixton,London,51.462102,-0.117011,gb
 loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.520377,-0.083373,gb
 loc-27c74af7f2e9f1d4,"Bromley, South East London",Bromley,London,51.405701,0.01435,gb
+loc-ad47ad59602ba557,"Cambridge Heath, East London",Cambridge Heath,London,51.529582,-0.062612,gb
 loc-8d5bf110e2445699,"Camden, North West London",Camden,London,51.536522,-0.131504,gb
 loc-5e9277f73975514e,"Camden Town, North West London",Camden Town,London,51.533298,-0.146907,gb
 loc-537ff2f8a38eefff,"Canary Wharf, East London",Canary Wharf,London,51.508092,-0.022997,gb
@@ -1487,7 +1495,7 @@ loc-92b33478f1d95bcd,"Davidsons Mains, Edinburgh",Davidsons Mains,Scotland,55.97
 loc-1c58ba34e78cc614,"Dundee, Scotland",Dundee,Scotland,,,gb
 loc-f093c3c6579cf195,"Dunfermline, Fife",Dunfermline,Scotland,56.0714,-3.46169,gb
 loc-a01cc1c8e1579599,"Edinburgh, Scotland",Edinburgh,Scotland,55.943116,-3.327942,gb
-loc-5eaa569023aea12a,"Edinburgh City Centre, Edinburgh",Edinburgh City Centre,Scotland,55.952426,-3.20639,gb
+loc-5eaa569023aea12a,"Edinburgh City Centre, Edinburgh",Edinburgh City Centre,Scotland,55.951254,-3.209589,gb
 loc-046afe60213bd1af,"Edinburgh Technopole, Milton Bridge",Edinburgh Technopole,Scotland,55.858501,-3.20232,gb
 loc-b7511e191265412e,"Ferniegair, Hamilton",Ferniegair,Scotland,55.770749,-4.054825,gb
 loc-789c38c2c29c1a81,"Fife, Scotland",Fife,Scotland,56.219006,-3.129077,gb
@@ -1858,6 +1866,7 @@ loc-fc8c18ad6c746770,"Grangetown, Cardiff",Grangetown,Wales,51.479397,-3.177892,
 loc-8c2ff0400e5ab39a,"Heath, Cardiff",Heath,Wales,51.520607,-3.194809,gb
 loc-f314aaf3ead68857,"Hengoed, Caerphilly County",Hengoed,Wales,51.652302,-3.23376,gb
 loc-5a334ccd4b9f4380,"Hernstone, Bridgend",Hernstone,Wales,51.49809,-3.564093,gb
+loc-29f80b56a5c8d653,"Llanberis, Caernarfon",Llanberis,Wales,53.119099,-4.13031,gb
 loc-0679aee604050552,"Llandavenny, Magor",Llandavenny,Wales,51.586403,-2.840954,gb
 loc-1aee22dd56671220,"Llanpumsaint, Carmarthen",Llanpumsaint,Wales,51.963716,-4.300127,gb
 loc-e112d76be30f6bdb,"Maindy, Cardiff",Maindy,Wales,51.500239,-3.187779,gb
@@ -1879,6 +1888,7 @@ loc-75a8e2ba46fa74fa,"Wrexham, Wales",Wrexham,Wales,53.046902,-2.99167,gb
 loc-9bbcb3347157e55d,"Wrexham Technology Park, Wrexham",Wrexham Technology Park,Wales,53.044619,-2.991394,gb
 loc-fec97f7ef52ab37a,"Alum Rock, Birmingham",Alum Rock,West Midlands,52.480123,-1.857927,gb
 loc-5e41b6f08ec7e4d6,"Ansty, Rugby",Ansty,West Midlands,52.43329,-1.411362,gb
+loc-507294590dc35fc2,"Atherstone, Warwickshire",Atherstone,West Midlands,52.577301,-1.54641,gb
 loc-b01ba0313d531aa7,"Attleborough, Nuneaton",Attleborough,West Midlands,52.517097,-1.447085,gb
 loc-e4c9978a21bddc80,"Baginton, Coventry",Baginton,West Midlands,52.401819,-1.512846,gb
 loc-1d4a10351864fe88,"Balsall Heath, Birmingham",Balsall Heath,West Midlands,52.460083,-1.902086,gb
