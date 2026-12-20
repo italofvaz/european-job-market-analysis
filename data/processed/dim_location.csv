@@ -130,7 +130,7 @@ loc-2e745de199e3e7b4,"Wangen-Brüttisellen, Uster",Wangen-Brüttisellen,Kanton Z
 loc-160f4c45ee0f9b75,"Winterthur, Kanton Zürich",Winterthur,Kanton Zürich,47.59869,8.77916,ch
 loc-c93426854cf1be59,Winterthur,Winterthur,Kanton Zürich,47.501258,8.72733,ch
 loc-e8d9a634fda7b555,"Zollikon, Meilen",Zollikon,Kanton Zürich,47.358044,8.557083,ch
-loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.372219,8.541973,ch
+loc-38daf17ca9eeb33d,Zürich,Zürich,Kanton Zürich,47.374173,8.523767,ch
 loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
 loc-a1fa94b04bcef335,"Aalen, Ostalbkreis",Aalen,Baden-Württemberg,48.85489,10.10995,de
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
@@ -836,6 +836,7 @@ loc-5ba919580a222956,"Sallent, Barcelona",Sallent,Cataluña,41.79935,1.910289,es
 loc-a134df0ac92d923d,"Sant Adrià de Besòs, Barcelona",Sant Adrià de Besòs,Cataluña,41.399672,2.20397,es
 loc-083d41cf602935c3,"Sant Cugat Sesgarrigues, Barcelona",Sant Cugat Sesgarrigues,Cataluña,41.366644,1.751305,es
 loc-89afb48b8fd0cb84,"Sant Cugat del Vallès, Barcelona",Sant Cugat del Vallès,Cataluña,41.469036,2.08583,es
+loc-a35d7f5d45122969,"Sant Joan Despí, Barcelona",Sant Joan Despí,Cataluña,41.367352,2.056681,es
 loc-001ce575820ce1fa,"Sant Just Desvern, Barcelona",Sant Just Desvern,Cataluña,41.386026,2.076097,es
 loc-e76e6b960c0618f4,"Sant Vicenç dels Horts, Barcelona",Sant Vicenç dels Horts,Cataluña,41.392725,2.010656,es
 loc-24001c4204f296ca,"Santa Oliva, Tarragona",Santa Oliva,Cataluña,41.253752,1.554477,es
@@ -1352,6 +1353,7 @@ loc-82c902704fbc8fd4,"Civic Centre, Wythenshawe",Civic Centre,North West England
 loc-b754f548e059dda9,"Clitheroe, Lancashire",Clitheroe,North West England,53.872799,-2.39072,gb
 loc-f3322e9dc0a702e5,"Collyhurst, Manchester",Collyhurst,North West England,53.48475,-2.232111,gb
 loc-57fb5c732d7d9c52,"Crewe, Cheshire",Crewe,North West England,53.0951,-2.44177,gb
+loc-7c2de755551c980b,"Cronton, Widnes",Cronton,North West England,53.361468,-2.731607,gb
 loc-207ea6deca746f19,"Darwen, Lancashire",Darwen,North West England,53.698002,-2.461,gb
 loc-d819658b1e671988,"Didsbury, Manchester",Didsbury,North West England,53.421168,-2.244027,gb
 loc-ff2d6f8a5531bb07,"Eccles, Manchester",Eccles,North West England,53.480686,-2.328435,gb
@@ -1876,6 +1878,7 @@ loc-9bb3362950d969fc,"Mumbles, Swansea",Mumbles,Wales,51.575046,-4.000327,gb
 loc-c6d5663c43274165,"Mynyddislwyn, Newport",Mynyddislwyn,Wales,51.588879,-2.997746,gb
 loc-e91a59347949fd27,"Nantgarw, Cardiff",Nantgarw,Wales,51.565941,-3.277861,gb
 loc-16027215eee46a0e,"Newport, Wales",Newport,Wales,51.5877,-2.99834,gb
+loc-4d34c6b48812d006,"Pentre'r Bryn, Llandysul",Pentre'r Bryn,Wales,52.171902,-4.34663,gb
 loc-5fdd223250a755cd,"Penylan, Cardiff",Penylan,Wales,51.499856,-3.158532,gb
 loc-3f1716209a4a77ff,"Rhuddlan, Rhyl",Rhuddlan,Wales,53.310541,-3.476556,gb
 loc-eb685a2f10fae455,"Rhyl, Denbighshire",Rhyl,Wales,53.319599,-3.48868,gb
