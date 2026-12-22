@@ -123,6 +123,7 @@ loc-800e7fd7ec8bcf93,"Opfikon, Bülach",Opfikon,Kanton Zürich,47.431695,8.57785
 loc-2cfed217caa7c68c,Pfäffikon,Pfäffikon,Kanton Zürich,47.367143,8.782155,ch
 loc-418388cc2e524cf0,"Richterswil, Horgen",Richterswil,Kanton Zürich,47.205519,8.707077,ch
 loc-2d7e33b75063da67,"Rümlang, Dielsdorf",Rümlang,Kanton Zürich,47.436477,8.506507,ch
+loc-2b0b45190b0d1a95,"Rüti, Hinwil",Rüti,Kanton Zürich,47.26632,8.873353,ch
 loc-8b13c90f40742f5e,"Schlieren, Dietikon",Schlieren,Kanton Zürich,47.39622,8.448091,ch
 loc-02acbb95a04e5308,"Uitikon, Dietikon",Uitikon,Kanton Zürich,47.374657,8.490273,ch
 loc-d46afe8ed980f914,"Wallisellen, Bülach",Wallisellen,Kanton Zürich,47.413463,8.592392,ch
@@ -155,6 +156,7 @@ loc-9922acbe2fef5ee6,"Boxberg, Heidelberg",Boxberg,Baden-Württemberg,49.37401,8
 loc-fc8613ff6fbe1d29,"Bretten, Karlsruhe (Kreis)",Bretten,Baden-Württemberg,49.03629,8.70979,de
 loc-df8ac125bd31bb77,"Brötzingen, Pforzheim",Brötzingen,Baden-Württemberg,48.88901,8.66796,de
 loc-c7f7e41c36097c4d,"Buckenberg, Pforzheim",Buckenberg,Baden-Württemberg,48.88439,8.73884,de
+loc-2868f6658bb67f45,"Bärenhof, Göppingen (Kreis)",Bärenhof,Baden-Württemberg,48.75949,9.82845,de
 loc-33658160c98c2e1c,"Böblingen, Böblingen (Kreis)",Böblingen,Baden-Württemberg,48.68872,8.98349,de
 loc-247d5fef2756583e,"Bühl, Tübingen",Bühl,Baden-Württemberg,48.48337,8.99718,de
 loc-6044fcc8bfe5e152,"Bühlerzimmern, Schwäbisch Hall (Kreis)",Bühlerzimmern,Baden-Württemberg,49.15164,9.79551,de
@@ -257,6 +259,7 @@ loc-a2a0aec8bcc9e3a3,"Bogenhausen, München",Bogenhausen,Bayern,48.1475,11.62828
 loc-c54362c311f6258e,"Brandlberg-Keilberg, Regensburg",Brandlberg-Keilberg,Bayern,49.04105,12.13714,de
 loc-e48cada6e904ce5e,"Brannenburg, Rosenheim (Kreis)",Brannenburg,Bayern,47.7393,12.09176,de
 loc-ee5f5d8d092209a1,"Bruck, Erlangen",Bruck,Bayern,49.57404,10.98517,de
+loc-70b4c2cd0d42c7ae,"Buchenbühl, Nürnberg",Buchenbühl,Bayern,49.50401,11.11021,de
 loc-6b2586243fd9edd2,"Burghausen, Altötting (Kreis)",Burghausen,Bayern,48.17244,12.83048,de
 loc-0977334b2dfb0163,"Bühl, Kempten (Allgäu)",Bühl,Bayern,47.73843,10.30998,de
 loc-6827c592dd2fbb4f,"Cham, Cham (Kreis)",Cham,Bayern,49.2192,12.66759,de
@@ -381,8 +384,10 @@ loc-af0e85a04222cf68,"Alsterdorf, Hamburg",Alsterdorf,Hamburg,53.61011,10.01166,
 loc-0abfbc657e1f8ba6,"Altenwerder, Hamburg",Altenwerder,Hamburg,53.51215,9.91213,de
 loc-05d2dcf71e75e3d3,"Altona-Altstadt, Hamburg",Altona-Altstadt,Hamburg,53.54883,9.9477,de
 loc-16c6b259fb9a1f61,"Barmbek-Süd, Hamburg",Barmbek-Süd,Hamburg,53.57954,10.0401,de
+loc-40d561b336051034,"Bergstedt, Hamburg",Bergstedt,Hamburg,53.67114,10.12699,de
 loc-9d245d89ce0713a1,"Billstedt, Hamburg",Billstedt,Hamburg,53.54539,10.11477,de
 loc-60e4156f671af406,"Billwerder, Hamburg",Billwerder,Hamburg,53.49015,10.15951,de
+loc-3ac75930af6b2db3,"Borgfelde, Hamburg",Borgfelde,Hamburg,53.55454,10.03315,de
 loc-427d9e6027c039b2,"Bramfeld, Hamburg",Bramfeld,Hamburg,53.60866,10.07263,de
 loc-98a23f21d2ceae5a,"Eilbek, Hamburg",Eilbek,Hamburg,53.56732,10.04486,de
 loc-b193f48f24a80e74,"Finkenwerder, Hamburg",Finkenwerder,Hamburg,53.53406,9.86364,de
@@ -457,6 +462,7 @@ loc-fda090e7a11c63ad,"Sindlingen, Frankfurt am Main",Sindlingen,Hessen,50.08395,
 loc-020b5ffda9b8fc93,"Sonnenberg, Wiesbaden",Sonnenberg,Hessen,50.08407,8.23838,de
 loc-7bdfb7bf69fed03a,"Steinau an der Straße, Main-Kinzig-Kreis",Steinau an der Straße,Hessen,50.31392,9.46457,de
 loc-95d9ace1ff83f9c1,"Steinbach (Taunus), Hochtaunuskreis",Steinbach (Taunus),Hessen,50.16715,8.57128,de
+loc-df8f22cafcab60a9,"Steinheim, Hanau",Steinheim,Hessen,50.13541,8.91513,de
 loc-2b7a7e524114911b,"Taunusstein, Rheingau-Taunus-Kreis",Taunusstein,Hessen,50.14222,8.14689,de
 loc-6c8cd3fd056a4c77,"Vellmar, Kassel (Kreis)",Vellmar,Hessen,51.35815,9.4796,de
 loc-ebeb4a04c90f5688,"Viernheim, Bergstraße (Kreis)",Viernheim,Hessen,49.53625,8.58072,de
@@ -471,6 +477,7 @@ loc-1bb79c1c6ac92322,"Diedrichshagen, Rostock",Diedrichshagen,Mecklenburg-Vorpom
 loc-2b053b632eb58526,"Gehlsdorf, Rostock",Gehlsdorf,Mecklenburg-Vorpommern,54.10425,12.11474,de
 loc-3f1f0a13b898d787,"Großer Dreesch, Schwerin",Großer Dreesch,Mecklenburg-Vorpommern,53.60355,11.43148,de
 loc-2305ab30037728ba,"Knieper, Stralsund",Knieper,Mecklenburg-Vorpommern,54.33079,13.07001,de
+loc-492851e804ba42b5,"Rosenthal, Nordwestmecklenburg (Kreis)",Rosenthal,Mecklenburg-Vorpommern,53.86011,11.47415,de
 loc-64836b32b8b55610,"Rostock, Mecklenburg-Vorpommern",Rostock,Mecklenburg-Vorpommern,54.132423,12.131588,de
 loc-f76a15d2354df86e,"Schwerin, Mecklenburg-Vorpommern",Schwerin,Mecklenburg-Vorpommern,53.616568,11.422042,de
 loc-ace5ee6f8f5ee5f1,"Stralsund, Vorpommern-Rügen (Kreis)",Stralsund,Mecklenburg-Vorpommern,54.298178,13.079765,de
@@ -592,6 +599,7 @@ loc-f273ea1a5e8e4192,"Flingern Nord, Düsseldorf",Flingern Nord,Nordrhein-Westfa
 loc-30de69b876b790ed,"Friedrichstadt, Düsseldorf",Friedrichstadt,Nordrhein-Westfalen,51.21393,6.78075,de
 loc-4f0233c78da40ec4,"Frillendorf, Essen",Frillendorf,Nordrhein-Westfalen,51.46284,7.04683,de
 loc-15c22a17fc030264,"Geist, Münster",Geist,Nordrhein-Westfalen,51.9397,7.60952,de
+loc-d1b398628221b545,"Gelsenkirchen, Nordrhein-Westfalen",Gelsenkirchen,Nordrhein-Westfalen,51.538849,7.078622,de
 loc-7416de8b57714f23,"Gemeinde Odenthal, Bergisch Gladbach",Gemeinde Odenthal,Nordrhein-Westfalen,51.03364,7.11784,de
 loc-a9726b63819b8bd6,"Geneicken, Mönchengladbach",Geneicken,Nordrhein-Westfalen,51.18151,6.46079,de
 loc-cefd0c656900589f,"Gladbeck, Recklinghausen (Kreis)",Gladbeck,Nordrhein-Westfalen,51.57867,7.05262,de
@@ -612,6 +620,7 @@ loc-a66080b5c7bf5e5e,"Herford (Kreis), Nordrhein-Westfalen",Herford (Kreis),Nord
 loc-1eed4e6fd264d76f,"Herne, Nordrhein-Westfalen",Herne,Nordrhein-Westfalen,51.536192,7.197737,de
 loc-af393bc8875bb6be,"Hilden, Düsseldorf",Hilden,Nordrhein-Westfalen,51.16672,6.93125,de
 loc-b6ca65cb79aa3176,"Hochschulviertel, Hagen",Hochschulviertel,Nordrhein-Westfalen,51.38077,7.49518,de
+loc-60cf5052dd3facbb,"Holthausen, Hattingen",Holthausen,Nordrhein-Westfalen,51.39329,7.22415,de
 loc-594406687c97a903,"Holzwickede, Unna (Kreis)",Holzwickede,Nordrhein-Westfalen,51.50149,7.61814,de
 loc-ef7c2c20db20b020,"Hubbelrath, Düsseldorf",Hubbelrath,Nordrhein-Westfalen,51.25781,6.90792,de
 loc-0cc6df882c2d2c3c,"Höhenberg, Köln",Höhenberg,Nordrhein-Westfalen,50.94119,7.02695,de
@@ -655,6 +664,7 @@ loc-d028622ac2c9042d,"Paderborn, Paderborn (Kreis)",Paderborn,Nordrhein-Westfale
 loc-e84afc0a7888a82a,"Pempelfort, Düsseldorf",Pempelfort,Nordrhein-Westfalen,51.23696,6.78731,de
 loc-6ffbb96ebda6d237,"Pützchen, Bonn",Pützchen,Nordrhein-Westfalen,50.75024,7.15283,de
 loc-7f51438545a8a54c,"Ratingen, Mettmann (Kreis)",Ratingen,Nordrhein-Westfalen,51.311737,6.868113,de
+loc-dfaf1cd9644cb4f4,"Recklinghausen, Recklinghausen (Kreis)",Recklinghausen,Nordrhein-Westfalen,51.597395,7.21614,de
 loc-a024fe1b2a80d392,"Rheda-Wiedenbrück, Gütersloh (Kreis)",Rheda-Wiedenbrück,Nordrhein-Westfalen,51.83627,8.31048,de
 loc-a3074014bb7afd4a,"Rhein-Sieg-Kreis, Nordrhein-Westfalen",Rhein-Sieg-Kreis,Nordrhein-Westfalen,,,de
 loc-5e7ccffd077f9dd2,"Rheine, Steinfurt (Kreis)",Rheine,Nordrhein-Westfalen,52.287917,7.433043,de
@@ -703,6 +713,7 @@ loc-a16301274b639f8f,"Koblenz, Rheinland-Pfalz",Koblenz,Rheinland-Pfalz,50.35495
 loc-4c783a46b7627df3,"Landau in der Pfalz, Landau in der Pfalz (Kreis)",Landau in der Pfalz,Rheinland-Pfalz,49.19351,8.11288,de
 loc-7dc57ccbb1dc8d4f,"Laubenheim, Mainz",Laubenheim,Rheinland-Pfalz,49.95893,8.31141,de
 loc-5b1605fd7bce72b9,"Lochmühle, Bad Kreuznach (Kreis)",Lochmühle,Rheinland-Pfalz,49.84593,7.86016,de
+loc-f98fc2a216fc093f,"Ludwigshafen am Rhein, Rheinland-Pfalz",Ludwigshafen am Rhein,Rheinland-Pfalz,49.486443,8.393718,de
 loc-f43d2fc1238234ee,"Mainz, Rheinland-Pfalz",Mainz,Rheinland-Pfalz,49.979007,8.236366,de
 loc-2ed4a06677b44ad4,"Mayen, Mayen-Koblenz (Kreis)",Mayen,Rheinland-Pfalz,50.3271,7.22469,de
 loc-b779203d93762c7b,"Mitte, Ludwigshafen am Rhein",Mitte,Rheinland-Pfalz,49.47766,8.43196,de
@@ -998,6 +1009,7 @@ loc-c5d2bc05de5d4a3c,"Diseworth, Derby",Diseworth,East Midlands,52.826474,-1.330
 loc-6f46d3fe9f88155f,"Earl Shilton, Leicester",Earl Shilton,East Midlands,52.574442,-1.317324,gb
 loc-c15cd185ca92694f,"East Midlands, UK",East Midlands,East Midlands,52.934907,-0.846093,gb
 loc-5e82c1c9b61966be,"Epperstone, Nottingham",Epperstone,East Midlands,53.023899,-1.019212,gb
+loc-41d612b14d33c561,"Glossop, Derbyshire",Glossop,East Midlands,53.443298,-1.94885,gb
 loc-0e8496753025e83f,"Gonerby Hill Foot, Grantham",Gonerby Hill Foot,East Midlands,52.909688,-0.654097,gb
 loc-e77bc0f3430edbb7,"Grove Park, Enderby",Grove Park,East Midlands,52.590087,-1.196858,gb
 loc-554cd4dc8bb0d1bd,"Halam, Newark",Halam,East Midlands,53.082555,-0.989307,gb
@@ -1160,7 +1172,7 @@ loc-8a26809e85ba404f,"Welwyn Garden City, Hertfordshire",Welwyn Garden City,East
 loc-12142661e5ab3d21,"West Pottergate, Norwich",West Pottergate,Eastern England,52.640771,1.259946,gb
 loc-a3b528e90704a34c,"Westerfield, Ipswich",Westerfield,Eastern England,52.057724,1.152397,gb
 loc-d30a92861266fa30,"Wharley End, Cranfield",Wharley End,Eastern England,52.068886,-0.632032,gb
-loc-78fe7cfcc373db35,"Wherstead, Ipswich",Wherstead,Eastern England,52.052848,1.1467,gb
+loc-78fe7cfcc373db35,"Wherstead, Ipswich",Wherstead,Eastern England,52.054204,1.14341,gb
 loc-a289a3ba81d63ec7,"White Roding, Dunmow",White Roding,Eastern England,51.803347,0.266943,gb
 loc-ad475157accf7093,"Whitton Leyer, Bramford",Whitton Leyer,Eastern England,52.0815,1.116031,gb
 loc-4c37a1ccb2858dd6,"Wickford, Essex",Wickford,Eastern England,51.6106,0.523168,gb
@@ -1169,28 +1181,28 @@ loc-95485e521e8445bd,"Willows Green, Chelmsford",Willows Green,Eastern England,5
 loc-6a51723ee391363d,"Witham, Essex",Witham,Eastern England,51.798401,0.638568,gb
 loc-8af4c2013f126ba6,"Woodside, Luton",Woodside,Eastern England,51.874788,-0.426385,gb
 loc-851a6d0cae237532,"Woodside Estate, Dunstable",Woodside Estate,Eastern England,51.900539,-0.507528,gb
-loc-2205514f2b182d48,"Woodston, Peterborough",Woodston,Eastern England,52.570938,-0.241985,gb
+loc-2205514f2b182d48,"Woodston, Peterborough",Woodston,Eastern England,52.57384,-0.260124,gb
 loc-78e5af1d458b123e,"Ronaldsway Airport, Ballasalla",Ronaldsway Airport,Isle Of Man,54.086498,-4.63376,gb
 loc-ddad5f3bb6c8caea,"Aldgate, Central London",Aldgate,London,51.51241,-0.075146,gb
 loc-afe55dafdaa87a9e,"Aldwych, Central London",Aldwych,London,51.514089,-0.118731,gb
-loc-579da4c2acc2a165,"Angel, North London",Angel,London,51.518591,-0.100139,gb
+loc-579da4c2acc2a165,"Angel, North London",Angel,London,51.517346,-0.096039,gb
 loc-2f54b422c437d84f,"Archway, North London",Archway,London,51.573531,-0.140839,gb
 loc-f577a323ae876739,"Bankside, South East London",Bankside,London,51.506744,-0.094911,gb
 loc-bf7409043cc58cf6,"Barbican, Central London",Barbican,London,51.516721,-0.09277,gb
 loc-c4dc9ea003284fba,"Barn Hill, North West London",Barn Hill,London,51.557909,-0.283515,gb
-loc-02e399885fc88f3c,"Beddington, Croydon",Beddington,London,51.371444,-0.101222,gb
+loc-02e399885fc88f3c,"Beddington, Croydon",Beddington,London,51.375209,-0.094945,gb
 loc-5421b4c5037ec16f,"Bedfont, Feltham",Bedfont,London,51.448426,-0.412381,gb
 loc-bf068b15940f8421,"Belmont, Sutton",Belmont,London,51.361627,-0.194738,gb
 loc-a1bd6cd799989c26,"Bermondsey, South East London",Bermondsey,London,51.498534,-0.074593,gb
 loc-7cf05adc1e12ceab,"Bethnal Green, East London",Bethnal Green,London,51.532133,-0.054028,gb
 loc-92d9f7774241a35f,"Bishopsgate, Central London",Bishopsgate,London,51.521065,-0.080864,gb
-loc-93c38e09bab89456,"Blackfriars, Central London",Blackfriars,London,51.511587,-0.102995,gb
+loc-93c38e09bab89456,"Blackfriars, Central London",Blackfriars,London,51.51564,-0.102827,gb
 loc-fd0342afe8040d4a,"Bloomsbury, Central London",Bloomsbury,London,51.517999,-0.123715,gb
 loc-7d58338fd7fae5bc,"Borough, South East London",Borough,London,51.49984,-0.124663,gb
 loc-fdfd45b20dfa9f6f,"Bow, East London",Bow,London,51.528768,-0.022194,gb
 loc-4074db65fbcbbe63,"Brentford, West London",Brentford,London,51.486216,-0.315361,gb
 loc-5e48c220f3ecba29,"Brixton, South West London",Brixton,London,51.462102,-0.117011,gb
-loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.520377,-0.083373,gb
+loc-538c3c5d0012085f,"Broadgate, Central London",Broadgate,London,51.525472,-0.083649,gb
 loc-27c74af7f2e9f1d4,"Bromley, South East London",Bromley,London,51.405701,0.01435,gb
 loc-ad47ad59602ba557,"Cambridge Heath, East London",Cambridge Heath,London,51.529582,-0.062612,gb
 loc-8d5bf110e2445699,"Camden, North West London",Camden,London,51.536522,-0.131504,gb
@@ -1415,7 +1427,7 @@ loc-fa8aabb031590145,"Liverpool, Merseyside",Liverpool,North West England,53.410
 loc-26cafd19b95e9855,"Lostock Hall, Preston",Lostock Hall,North West England,53.720617,-2.671376,gb
 loc-6b82e0e641010f44,"Low Hill, Liverpool",Low Hill,North West England,53.409334,-2.989748,gb
 loc-b3753f42e8ca6c52,"Lower Darwen, Darwen",Lower Darwen,North West England,53.723085,-2.461109,gb
-loc-d6a6a048ce0ca63d,"Lyme Green, Macclesfield",Lyme Green,North West England,53.2397,-2.115963,gb
+loc-d6a6a048ce0ca63d,"Lyme Green, Macclesfield",Lyme Green,North West England,53.260113,-2.125537,gb
 loc-586dc57b959c8382,"Lytham, Lytham St. Annes",Lytham,North West England,53.747601,-3.01629,gb
 loc-ecd70210e652ec63,"Macclesfield, Cheshire",Macclesfield,North West England,53.260799,-2.12819,gb
 loc-87c33f562a158d68,"Malkins Bank, Sandbach",Malkins Bank,North West England,53.14171,-2.355908,gb
@@ -1578,7 +1590,7 @@ loc-f28129d15832a845,"Bexley, Kent",Bexley,South East England,51.441399,0.14861,
 loc-3b60e4b7bbd71a0c,"Bexleyheath, Kent",Bexleyheath,South East England,51.462799,0.139205,gb
 loc-22c923789141bc46,"Bicester, Oxfordshire",Bicester,South East England,51.902,-1.15422,gb
 loc-200b952606607063,"Biggin Hill, Westerham",Biggin Hill,South East England,51.311199,0.035201,gb
-loc-ffd930f2f9eb856c,"Binfield, Bracknell",Binfield,South East England,51.415438,-0.786785,gb
+loc-ffd930f2f9eb856c,"Binfield, Bracknell",Binfield,South East England,51.412251,-0.775497,gb
 loc-3d6055888b6e10bd,"Bisham, Marlow",Bisham,South East England,51.572209,-0.761477,gb
 loc-1d31e0bb2f89d9d5,"Blackwater, Camberley",Blackwater,South East England,51.333003,-0.777737,gb
 loc-7fac08ad8732a814,"Bluewater, Greenhithe",Bluewater,South East England,51.447325,0.276396,gb
@@ -1835,7 +1847,7 @@ loc-b0891e15466a977d,"Pillaton, Saltash",Pillaton,South West England,50.470617,-
 loc-8868b3ce5062aa2f,"Plymouth, South West England",Plymouth,South West England,50.370399,-4.14265,gb
 loc-0c9b16d26e7a3ec0,"Poole, Dorset",Poole,South West England,50.719398,-1.98113,gb
 loc-1dc05ad666467b3e,"Radstock, Bath & N E Somerset",Radstock,South West England,51.259836,-2.485144,gb
-loc-c23e466d9cf16790,"Redcliffe, Bristol",Redcliffe,South West England,51.450859,-2.587612,gb
+loc-c23e466d9cf16790,"Redcliffe, Bristol",Redcliffe,South West England,51.452692,-2.589736,gb
 loc-8be0be6a86044108,"Redruth, Cornwall",Redruth,South West England,50.2346,-5.22322,gb
 loc-d525249b7919ea0c,"Ringswell Park, Exeter",Ringswell Park,South West England,50.716482,-3.482252,gb
 loc-1405b85e5b95eca1,"Shaw, Swindon",Shaw,South West England,51.572273,-1.83676,gb
