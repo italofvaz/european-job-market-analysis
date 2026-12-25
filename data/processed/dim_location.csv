@@ -118,6 +118,7 @@ loc-a2bf9208245c90f0,"Illnau-Effretikon, Pfäffikon",Illnau-Effretikon,Kanton Z�
 loc-16e73c32596dfed5,"Kanton Zürich, Schweiz",Kanton Zürich,Kanton Zürich,,,ch
 loc-53a93c34d08e5a49,"Kloten, Bülach",Kloten,Kanton Zürich,47.458542,8.581882,ch
 loc-4d0c8e771a80dcec,"Lindau, Pfäffikon",Lindau,Kanton Zürich,47.444334,8.699651,ch
+loc-dea86f1ebc5af888,"Männedorf, Meilen",Männedorf,Kanton Zürich,47.252793,8.697135,ch
 loc-494f8d9ae63f8c2b,"Oberembrach, Bülach",Oberembrach,Kanton Zürich,47.464614,8.615246,ch
 loc-40d30767a4051244,"Oberengstringen, Dietikon",Oberengstringen,Kanton Zürich,47.387905,8.482934,ch
 loc-800e7fd7ec8bcf93,"Opfikon, Bülach",Opfikon,Kanton Zürich,47.431695,8.577855,ch
@@ -184,6 +185,7 @@ loc-1a0917538f79c4e6,"Fürstenberg, Konstanz",Fürstenberg,Baden-Württemberg,47
 loc-0d7c15f80a977063,"Gaildorf, Schwäbisch Hall (Kreis)",Gaildorf,Baden-Württemberg,49.00042,9.76904,de
 loc-87d0e7acd126c366,"Gemeinde Gundelfingen, Freiburg im Breisgau",Gemeinde Gundelfingen,Baden-Württemberg,47.9947,7.84938,de
 loc-9fc46e95484e3cf9,"Gemmingen, Heilbronn (Kreis)",Gemmingen,Baden-Württemberg,49.1565,8.98303,de
+loc-763bd39af19f5415,"Georgenberg, Reutlingen",Georgenberg,Baden-Württemberg,48.47889,9.20691,de
 loc-1776ba257c88fafa,"Grünbühl, Ludwigsburg",Grünbühl,Baden-Württemberg,48.88076,9.2179,de
 loc-db91d51dbb2433fd,"Hagsfeld, Karlsruhe",Hagsfeld,Baden-Württemberg,49.03084,8.45882,de
 loc-05710552c4a6f81b,"Haslach, Freiburg im Breisgau",Haslach,Baden-Württemberg,47.99505,7.80045,de
@@ -1027,6 +1029,7 @@ loc-5e82c1c9b61966be,"Epperstone, Nottingham",Epperstone,East Midlands,53.023899
 loc-8d62d0e39ac7c88d,"Gainsborough, Lincolnshire",Gainsborough,East Midlands,53.402199,-0.776114,gb
 loc-41d612b14d33c561,"Glossop, Derbyshire",Glossop,East Midlands,53.443298,-1.94885,gb
 loc-0e8496753025e83f,"Gonerby Hill Foot, Grantham",Gonerby Hill Foot,East Midlands,52.909688,-0.654097,gb
+loc-2b4f3b73bb0cd87a,"Greetwell, Lincoln",Greetwell,East Midlands,53.245169,-0.497804,gb
 loc-e77bc0f3430edbb7,"Grove Park, Enderby",Grove Park,East Midlands,52.590087,-1.196858,gb
 loc-554cd4dc8bb0d1bd,"Halam, Newark",Halam,East Midlands,53.082555,-0.989307,gb
 loc-96a2e93fb09f81a4,"Hardingstone, Northampton",Hardingstone,East Midlands,52.218906,-0.874979,gb
@@ -1146,6 +1149,7 @@ loc-422cd85b74ec2de7,"Little Abington, Cambridge",Little Abington,Eastern Englan
 loc-46fcbe470061b42d,"Little Chesterford, Saffron Walden",Little Chesterford,Eastern England,52.071476,0.225176,gb
 loc-b6b086f051a0e403,"London Luton Airport, Luton",London Luton Airport,Eastern England,51.878201,-0.375528,gb
 loc-427937ae5d970256,"Luton, Bedfordshire",Luton,Eastern England,51.8797,-0.417558,gb
+loc-b22bb85b56993936,"Magdalen Laver, Ongar",Magdalen Laver,Eastern England,51.764519,0.18659,gb
 loc-05a7233b261e6da1,"Mountnessing, Brentwood",Mountnessing,Eastern England,51.644235,0.360188,gb
 loc-ebc136f6b7890704,"Nash Mills, Hemel Hempstead",Nash Mills,Eastern England,51.76249,-0.441007,gb
 loc-ec53acd9e4a85bbe,"Nazeing, Waltham Abbey",Nazeing,Eastern England,51.749527,0.069028,gb
@@ -1181,7 +1185,9 @@ loc-3ad12215eca3ceb4,"Stansted, Essex",Stansted,Eastern England,51.905201,0.1969
 loc-aef7a386d746591e,"Stevenage, Hertfordshire",Stevenage,Eastern England,51.899799,-0.202583,gb
 loc-4b6e096dc2911fa3,"Suffolk, Eastern England",Suffolk,Eastern England,52.213646,1.073949,gb
 loc-8c1d6cb02f0593eb,"Thorpe St. Andrew, Norwich",Thorpe St. Andrew,Eastern England,52.643686,1.335249,gb
+loc-0220d8434d2e9b64,"Tilbury, Essex",Tilbury,Eastern England,51.462299,0.355076,gb
 loc-225e3fb1ebef153b,"Tring, Hertfordshire",Tring,Eastern England,51.794701,-0.658138,gb
+loc-a7ca0bb79c41a1af,"Trowse, Norwich",Trowse,Eastern England,52.628353,1.301398,gb
 loc-774e7a3351b20c95,"Walkern, Hertfordshire",Walkern,Eastern England,51.928454,-0.150399,gb
 loc-61468da750b5df9d,"Watford, Hertfordshire",Watford,Eastern England,51.6549,-0.398203,gb
 loc-882206ac0815cf95,"Welham Green, Hatfield",Welham Green,Eastern England,51.764899,-0.226606,gb
@@ -1454,6 +1460,7 @@ loc-586dc57b959c8382,"Lytham, Lytham St. Annes",Lytham,North West England,53.747
 loc-ecd70210e652ec63,"Macclesfield, Cheshire",Macclesfield,North West England,53.260799,-2.12819,gb
 loc-87c33f562a158d68,"Malkins Bank, Sandbach",Malkins Bank,North West England,53.14171,-2.355908,gb
 loc-660685c50d9f06e9,"Manchester, Greater Manchester",Manchester,North West England,53.480701,-2.23438,gb
+loc-6d04716413b33e32,"Manchester Airport, Manchester",Manchester Airport,North West England,53.357104,-2.281839,gb
 loc-aa8bff15c56d23f1,"Manchester Science Park, Manchester",Manchester Science Park,North West England,53.481681,-2.242943,gb
 loc-0c39960166e5a1c0,"Manor Park, Runcorn",Manor Park,North West England,53.350113,-2.654737,gb
 loc-2ceb6f150ea2a356,"Milton, Brampton",Milton,North West England,54.937599,-2.69521,gb
@@ -1847,11 +1854,13 @@ loc-6d7f354e32856151,"Gillingham, Dorset",Gillingham,South West England,51.03879
 loc-ac5e5950dcd41b88,"Gloucester, Gloucestershire",Gloucester,South West England,51.866699,-2.24867,gb
 loc-19bf744d6634d8b2,"Gloucestershire, South West England",Gloucestershire,South West England,51.809675,-2.190877,gb
 loc-df3525bfcc954e6e,"Hampreston, Wimborne",Hampreston,South West England,50.806338,-1.924902,gb
+loc-ad735e21b782ae48,"Haresfield, Stonehouse",Haresfield,South West England,51.792099,-2.27208,gb
 loc-7ac1eae93a74cdd6,"Haydon, Taunton",Haydon,South West England,51.014096,-3.068096,gb
 loc-9103a4c322e35b48,"Herringston, Dorchester",Herringston,South West England,50.716352,-2.440043,gb
 loc-8013efa0a030ff95,"Hilton, Blandford Forum",Hilton,South West England,50.828075,-2.297435,gb
 loc-7b5a21370f113ff1,"Holmbush, St. Austell",Holmbush,South West England,50.34224,-4.761084,gb
 loc-b1a47ce357184b8d,"Houndstone, Yeovil",Houndstone,South West England,50.935397,-2.663715,gb
+loc-c16e1a9e7635bb2d,"Hucclecote, Gloucester",Hucclecote,South West England,51.847074,-2.178146,gb
 loc-9224b13885903e05,"Isle Brewers, Taunton",Isle Brewers,South West England,50.98574,-2.911253,gb
 loc-a28e54631632db33,"Kenn, Clevedon",Kenn,South West England,51.435107,-2.849924,gb
 loc-feba56abe9b7c5a4,"Keynsham, Bristol",Keynsham,South West England,51.416302,-2.49883,gb
@@ -1959,6 +1968,7 @@ loc-75a8e2ba46fa74fa,"Wrexham, Wales",Wrexham,Wales,53.046902,-2.99167,gb
 loc-9bbcb3347157e55d,"Wrexham Technology Park, Wrexham",Wrexham Technology Park,Wales,53.044619,-2.991394,gb
 loc-fec97f7ef52ab37a,"Alum Rock, Birmingham",Alum Rock,West Midlands,52.480123,-1.857927,gb
 loc-5e41b6f08ec7e4d6,"Ansty, Rugby",Ansty,West Midlands,52.43329,-1.411362,gb
+loc-1f8fe7bc077f789a,"Aston, Birmingham",Aston,West Midlands,52.495903,-1.885583,gb
 loc-507294590dc35fc2,"Atherstone, Warwickshire",Atherstone,West Midlands,52.577301,-1.54641,gb
 loc-b01ba0313d531aa7,"Attleborough, Nuneaton",Attleborough,West Midlands,52.517097,-1.447085,gb
 loc-e4c9978a21bddc80,"Baginton, Coventry",Baginton,West Midlands,52.401819,-1.512846,gb
