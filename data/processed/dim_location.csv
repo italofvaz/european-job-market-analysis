@@ -54,6 +54,7 @@ loc-c8ca7c21ece557e9,"Le Noirmont, Franches-Montagnes",Le Noirmont,Kanton Jura,4
 loc-a1fed004b505e331,"Dagmersellen, Willisau",Dagmersellen,Kanton Luzern,47.216902,7.984184,ch
 loc-8ab3342dc355b85b,"Emmen, Hochdorf",Emmen,Kanton Luzern,47.071441,8.285615,ch
 loc-ac519e00dc605e55,"Horw, Luzern-Land",Horw,Kanton Luzern,47.019828,8.339826,ch
+loc-d7f8c60297cd4a72,"Kanton Luzern, Schweiz",Kanton Luzern,Kanton Luzern,,,ch
 loc-c90667f75bb1e610,"Kriens, Luzern-Land",Kriens,Kanton Luzern,47.052575,8.300189,ch
 loc-f295babd7d9341dc,"Luzern, Luzern-Stadt",Luzern,Kanton Luzern,47.063709,8.2788,ch
 loc-de668ba65980e429,"Rothenburg, Hochdorf",Rothenburg,Kanton Luzern,47.093605,8.271569,ch
@@ -171,6 +172,7 @@ loc-046e03851206f450,"Eglosheim, Ludwigsburg",Eglosheim,Baden-Württemberg,48.90
 loc-37a895a928246c12,"Ehingen (Donau), Alb-Donau-Kreis",Ehingen (Donau),Baden-Württemberg,48.28207,9.72719,de
 loc-a5dbff733d872cb8,"Eislingen/Fils, Göppingen (Kreis)",Eislingen/Fils,Baden-Württemberg,48.70003,9.70655,de
 loc-d0d9f99d25e55dd5,"Eitleshof, Göppingen (Kreis)",Eitleshof,Baden-Württemberg,48.71908,9.69873,de
+loc-5ada27be01105538,"Eningen unter Achalm, Reutlingen (Kreis)",Eningen unter Achalm,Baden-Württemberg,48.48687,9.25949,de
 loc-ce8864027a787249,"Eppelheim, Rhein-Neckar-Kreis",Eppelheim,Baden-Württemberg,49.40147,8.62971,de
 loc-f2e3bf128aac463e,"Ermingen, Ulm",Ermingen,Baden-Württemberg,48.38124,9.89876,de
 loc-c14a819915f643fd,"Esslingen am Neckar, Esslingen (Kreis)",Esslingen am Neckar,Baden-Württemberg,48.745846,9.315933,de
@@ -629,6 +631,7 @@ loc-ad546e32c90219dd,"Hamm, Marl",Hamm,Nordrhein-Westfalen,51.72169,7.17206,de
 loc-e9ad286b5a8eb9d8,"Hamm-Mitte, Hamm",Hamm-Mitte,Nordrhein-Westfalen,51.68797,7.81203,de
 loc-781c9850a105d15b,"Hamm-Westen, Hamm",Hamm-Westen,Nordrhein-Westfalen,51.57698,7.89459,de
 loc-0d4e113215b54be3,"Harsewinkel, Gütersloh (Kreis)",Harsewinkel,Nordrhein-Westfalen,51.96615,8.21436,de
+loc-e6e8aa1b0348d70f,"Haspe, Hagen",Haspe,Nordrhein-Westfalen,51.34813,7.42498,de
 loc-693695fac85dc665,"Heerdt, Düsseldorf",Heerdt,Nordrhein-Westfalen,51.23222,6.72126,de
 loc-4ba88446c9800843,"Heiligenkirchen, Detmold",Heiligenkirchen,Nordrhein-Westfalen,51.90883,8.87193,de
 loc-a66080b5c7bf5e5e,"Herford (Kreis), Nordrhein-Westfalen",Herford (Kreis),Nordrhein-Westfalen,52.173919,8.618683,de
@@ -804,6 +807,7 @@ loc-deca600c3f88d452,"Erfurt, Erfurt (Kreis)",Erfurt,Thüringen,50.977166,11.034
 loc-43ac3d5cec1ea0eb,"Gera, Thüringen",Gera,Thüringen,50.880347,12.084168,de
 loc-d861c9a8d8bfd079,"Ilmenau, Ilm-Kreis",Ilmenau,Thüringen,50.68451,10.9176,de
 loc-1a10081bcf3c93b9,"Jena, Thüringen",Jena,Thüringen,50.923007,11.589469,de
+loc-24b1ec132d592a99,"Mühlhausen/Thüringen, Unstrut-Hainich-Kreis",Mühlhausen/Thüringen,Thüringen,51.20724,10.45404,de
 loc-7800a19c88c86725,Deutschland,,,51.09192,6.88881,de
 loc-10a722bf767af7f7,"Alhaurín de la Torre, Málaga",Alhaurín de la Torre,Andalucía,36.726772,-4.540769,es
 loc-a397178079adeffe,Almería,Almería,Andalucía,36.839701,-2.463663,es
@@ -1946,6 +1950,7 @@ loc-f314aaf3ead68857,"Hengoed, Caerphilly County",Hengoed,Wales,51.652302,-3.233
 loc-5a334ccd4b9f4380,"Hernstone, Bridgend",Hernstone,Wales,51.49809,-3.564093,gb
 loc-29f80b56a5c8d653,"Llanberis, Caernarfon",Llanberis,Wales,53.119099,-4.13031,gb
 loc-0679aee604050552,"Llandavenny, Magor",Llandavenny,Wales,51.586403,-2.840954,gb
+loc-be49d323a6163eea,"Llandudno Junction, Conwy County",Llandudno Junction,Wales,53.286098,-3.81072,gb
 loc-1aee22dd56671220,"Llanpumsaint, Carmarthen",Llanpumsaint,Wales,51.963716,-4.300127,gb
 loc-e112d76be30f6bdb,"Maindy, Cardiff",Maindy,Wales,51.500239,-3.187779,gb
 loc-3f0c3004be298a04,"Merthyr Tydfil, Merthyr Tydfil County",Merthyr Tydfil,Wales,51.747501,-3.37805,gb
