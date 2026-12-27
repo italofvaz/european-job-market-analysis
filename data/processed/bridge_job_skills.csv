@@ -1774,10 +1774,14 @@ de-6021615071,sql,False,True
 de-6021615071,python,False,True
 de-6021615071,azure,False,True
 de-6021615071,databricks,False,True
+de-6021615120,python,False,True
+de-6021615120,statistics,False,True
 de-6021615313,sql,False,True
 de-6021615343,sql,False,True
 de-6021615343,databricks,False,True
 de-6021682372,r,False,True
+de-6022547147,snowflake,False,True
+de-6022629078,machine-learning,False,True
 es-3913351514,excel,False,True
 es-4338872287,python,True,True
 es-4338872287,communication,False,True
@@ -10709,3 +10713,5 @@ gb-6021380517,tableau,False,True
 gb-6021380517,stakeholder-management,False,True
 gb-6021701393,sql,True,False
 gb-6021702759,stakeholder-management,False,True
+gb-6021940372,power-bi,True,True
+gb-6021949551,stakeholder-management,False,True
