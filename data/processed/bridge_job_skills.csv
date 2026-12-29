@@ -1789,6 +1789,9 @@ de-6022629078,machine-learning,False,True
 de-6023257341,snowflake,False,True
 de-6023285185,python,False,True
 de-6023285185,statistics,False,True
+de-6023786187,machine-learning,False,True
+de-6023786207,sql,False,True
+de-6023786278,sql,False,True
 es-3913351514,excel,False,True
 es-4338872287,python,True,True
 es-4338872287,communication,False,True
@@ -4677,6 +4680,7 @@ es-6020847969,r,False,True
 es-6021738478,sql,False,True
 es-6021738478,snowflake,False,True
 es-6023080542,stakeholder-management,False,True
+es-6024346706,power-bi,True,True
 gb-5210480123,etl,True,True
 gb-5748978694,power-bi,True,False
 gb-5748978694,machine-learning,False,True
@@ -10740,3 +10744,15 @@ gb-6023675075,statistics,False,True
 gb-6023675078,stakeholder-management,False,True
 gb-6023675078,problem-solving,False,True
 gb-6023675202,statistics,False,True
+gb-6024044876,stakeholder-management,False,True
+gb-6024103231,stakeholder-management,False,True
+gb-6024433629,stakeholder-management,False,True
+gb-6024479335,communication,False,True
+gb-6024512834,stakeholder-management,False,True
+gb-6024533220,stakeholder-management,False,True
+gb-6024533220,communication,False,True
+gb-6024559237,stakeholder-management,False,True
+gb-6024566041,stakeholder-management,False,True
+gb-6024566212,stakeholder-management,False,True
+gb-6024567618,power-bi,False,True
+gb-6024567618,excel,False,True

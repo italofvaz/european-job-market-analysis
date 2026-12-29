@@ -13,6 +13,7 @@ loc-f6b3fe9819f44af1,Rheinfelden,Rheinfelden,Kanton Aargau,47.553291,7.795706,ch
 loc-486f6d4eeced436c,"Spreitenbach, Baden",Spreitenbach,Kanton Aargau,47.418155,8.366145,ch
 loc-b8015eeff2e3d42f,"Allschwil, Arlesheim",Allschwil,Kanton Basel-Landschaft,47.550908,7.536465,ch
 loc-a51226f56e9bec7b,Arlesheim,Arlesheim,Kanton Basel-Landschaft,47.49383,7.620251,ch
+loc-19a1ce19ad261cba,"Bubendorf, Liestal",Bubendorf,Kanton Basel-Landschaft,47.450862,7.736371,ch
 loc-674e2a39daa0fd3b,"Lausen, Liestal",Lausen,Kanton Basel-Landschaft,47.47138,7.759397,ch
 loc-737665ee69c846eb,Liestal,Liestal,Kanton Basel-Landschaft,47.482792,7.735813,ch
 loc-210ecb79a49cbeb2,Sissach,Sissach,Kanton Basel-Landschaft,47.464232,7.811628,ch
@@ -122,7 +123,7 @@ loc-4d0c8e771a80dcec,"Lindau, Pfäffikon",Lindau,Kanton Zürich,47.444334,8.6996
 loc-dea86f1ebc5af888,"Männedorf, Meilen",Männedorf,Kanton Zürich,47.252793,8.697135,ch
 loc-494f8d9ae63f8c2b,"Oberembrach, Bülach",Oberembrach,Kanton Zürich,47.464614,8.615246,ch
 loc-40d30767a4051244,"Oberengstringen, Dietikon",Oberengstringen,Kanton Zürich,47.387905,8.482934,ch
-loc-800e7fd7ec8bcf93,"Opfikon, Bülach",Opfikon,Kanton Zürich,47.431695,8.577855,ch
+loc-800e7fd7ec8bcf93,"Opfikon, Bülach",Opfikon,Kanton Zürich,47.434212,8.565326,ch
 loc-2cfed217caa7c68c,Pfäffikon,Pfäffikon,Kanton Zürich,47.367143,8.782155,ch
 loc-418388cc2e524cf0,"Richterswil, Horgen",Richterswil,Kanton Zürich,47.205519,8.707077,ch
 loc-2d7e33b75063da67,"Rümlang, Dielsdorf",Rümlang,Kanton Zürich,47.436477,8.506507,ch
@@ -1311,7 +1312,7 @@ loc-b29bb48510844d56,"Pentonville, North London",Pentonville,London,51.52517,-0.
 loc-01b4528ab1a58331,"Petts Wood, Orpington",Petts Wood,London,51.384131,0.077425,gb
 loc-e8a93105899e3fe5,"Piccadilly, West London",Piccadilly,London,51.511351,-0.137679,gb
 loc-496a9afd651a67f0,"Pimlico, South West London",Pimlico,London,51.487458,-0.134008,gb
-loc-5304cd265b2212d5,"Poplar, East London",Poplar,London,51.504622,-0.016295,gb
+loc-5304cd265b2212d5,"Poplar, East London",Poplar,London,51.502552,-0.019367,gb
 loc-b4dfea9f91dd0c8a,"Putney, South West London",Putney,London,51.462601,-0.216308,gb
 loc-621e4d82a7ca6d42,"Richmond, West London",Richmond,London,51.458503,-0.306722,gb
 loc-0dc64af05a71b139,"Selhurst, South East London",Selhurst,London,51.373054,-0.076415,gb
@@ -1420,6 +1421,7 @@ loc-6e0efd48eed25ff5,"Cheadle, Greater Manchester",Cheadle,North West England,53
 loc-d9a2a7b2a03d1284,"Cheshire, North West England",Cheshire,North West England,53.206334,-2.612653,gb
 loc-b4b9b47ad4e7bc08,"Chester, Cheshire",Chester,North West England,53.191502,-2.89501,gb
 loc-2401ce2633da01d3,"Chorley, Lancashire",Chorley,North West England,53.652699,-2.63241,gb
+loc-11969d72efcafc07,"Chorlton Cum Hardy, Manchester",Chorlton Cum Hardy,North West England,53.425215,-2.260062,gb
 loc-82c902704fbc8fd4,"Civic Centre, Wythenshawe",Civic Centre,North West England,53.382159,-2.260386,gb
 loc-b754f548e059dda9,"Clitheroe, Lancashire",Clitheroe,North West England,53.872799,-2.39072,gb
 loc-f3322e9dc0a702e5,"Collyhurst, Manchester",Collyhurst,North West England,53.48475,-2.232111,gb
