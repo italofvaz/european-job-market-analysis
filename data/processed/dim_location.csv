@@ -17,7 +17,7 @@ loc-19a1ce19ad261cba,"Bubendorf, Liestal",Bubendorf,Kanton Basel-Landschaft,47.4
 loc-674e2a39daa0fd3b,"Lausen, Liestal",Lausen,Kanton Basel-Landschaft,47.47138,7.759397,ch
 loc-737665ee69c846eb,Liestal,Liestal,Kanton Basel-Landschaft,47.482792,7.735813,ch
 loc-210ecb79a49cbeb2,Sissach,Sissach,Kanton Basel-Landschaft,47.464232,7.811628,ch
-loc-6cf190936624fda5,"Basel, Basel-Stadt",Basel,Kanton Basel-Stadt,47.554815,7.586943,ch
+loc-6cf190936624fda5,"Basel, Basel-Stadt",Basel,Kanton Basel-Stadt,47.555755,7.588766,ch
 loc-f3a97d2a63609c14,"Beatenberg, Interlaken-Oberhasli",Beatenberg,Kanton Bern,46.687062,7.796072,ch
 loc-81bd2e1b32565683,"Bern, Bern-Mittelland",Bern,Kanton Bern,46.946903,7.423645,ch
 loc-436a2e03039a28ed,"Biel, Kanton Bern",Biel,Kanton Bern,,,ch
@@ -487,6 +487,7 @@ loc-9a9ee715fc969e41,"Wieseck, Gießen",Wieseck,Hessen,50.58401,8.67825,de
 loc-ee27ccff4e4a7a32,"Brinckmansdorf, Rostock",Brinckmansdorf,Mecklenburg-Vorpommern,54.08264,12.18261,de
 loc-39296de94bdcca46,"Dassow, Nordwestmecklenburg (Kreis)",Dassow,Mecklenburg-Vorpommern,53.90778,10.97507,de
 loc-1bb79c1c6ac92322,"Diedrichshagen, Rostock",Diedrichshagen,Mecklenburg-Vorpommern,54.16839,12.04086,de
+loc-c262e425af0be52d,"Feldstadt, Schwerin",Feldstadt,Mecklenburg-Vorpommern,53.62899,11.40534,de
 loc-2b053b632eb58526,"Gehlsdorf, Rostock",Gehlsdorf,Mecklenburg-Vorpommern,54.10425,12.11474,de
 loc-3f1f0a13b898d787,"Großer Dreesch, Schwerin",Großer Dreesch,Mecklenburg-Vorpommern,53.60355,11.43148,de
 loc-2305ab30037728ba,"Knieper, Stralsund",Knieper,Mecklenburg-Vorpommern,54.33079,13.07001,de
@@ -803,6 +804,7 @@ loc-44d3b91f29c9a34d,"Schreventeich, Kiel",Schreventeich,Schleswig-Holstein,54.3
 loc-e5474e9c16133847,"Suchsdorf, Kiel",Suchsdorf,Schleswig-Holstein,54.35841,10.08207,de
 loc-5bf439bd284bf640,"Wedel, Pinneberg (Kreis)",Wedel,Schleswig-Holstein,53.58372,9.6987,de
 loc-b8804da663791fe2,"Wik, Kiel",Wik,Schleswig-Holstein,54.3555,10.13512,de
+loc-cfe008f806ef8f80,"Brühlervorstadt, Erfurt",Brühlervorstadt,Thüringen,50.97143,11.01125,de
 loc-645893897267e486,"Daberstedt, Erfurt",Daberstedt,Thüringen,50.96475,11.04631,de
 loc-deca600c3f88d452,"Erfurt, Erfurt (Kreis)",Erfurt,Thüringen,50.977166,11.034353,de
 loc-43ac3d5cec1ea0eb,"Gera, Thüringen",Gera,Thüringen,50.880347,12.084168,de
@@ -1003,7 +1005,7 @@ loc-414555f1ac80280d,"Parres, Asturias",Parres,Principado de Asturias,43.397494,
 loc-8338bb7892772353,"Cartagena, Murcia",Cartagena,Región de Murcia,37.600173,-0.982105,es
 loc-a02ac6959b50dfce,Murcia,Murcia,Región de Murcia,37.984364,-1.128541,es
 loc-706645f610b52f09,"Puerto Lumbreras, Murcia",Puerto Lumbreras,Región de Murcia,37.562298,-1.808677,es
-loc-0874ae19e7fc1a1d,"Santomera, Murcia",Santomera,Región de Murcia,38.062259,-1.045205,es
+loc-0874ae19e7fc1a1d,"Santomera, Murcia",Santomera,Región de Murcia,38.060168,-1.059957,es
 loc-f6dae9fb58d08758,España,,,,,es
 loc-57529b484d619c80,"Guernsey, Channel Isles",Guernsey,Channel Isles,49.4752,-2.525147,gb
 loc-3eed7575a34ffb04,"Alfreton, Derbyshire",Alfreton,East Midlands,53.0975,-1.38404,gb
@@ -1421,7 +1423,7 @@ loc-6e0efd48eed25ff5,"Cheadle, Greater Manchester",Cheadle,North West England,53
 loc-d9a2a7b2a03d1284,"Cheshire, North West England",Cheshire,North West England,53.206334,-2.612653,gb
 loc-b4b9b47ad4e7bc08,"Chester, Cheshire",Chester,North West England,53.191502,-2.89501,gb
 loc-2401ce2633da01d3,"Chorley, Lancashire",Chorley,North West England,53.652699,-2.63241,gb
-loc-11969d72efcafc07,"Chorlton Cum Hardy, Manchester",Chorlton Cum Hardy,North West England,53.425215,-2.260062,gb
+loc-11969d72efcafc07,"Chorlton Cum Hardy, Manchester",Chorlton Cum Hardy,North West England,53.425428,-2.25737,gb
 loc-82c902704fbc8fd4,"Civic Centre, Wythenshawe",Civic Centre,North West England,53.382159,-2.260386,gb
 loc-b754f548e059dda9,"Clitheroe, Lancashire",Clitheroe,North West England,53.872799,-2.39072,gb
 loc-f3322e9dc0a702e5,"Collyhurst, Manchester",Collyhurst,North West England,53.48475,-2.232111,gb
@@ -1688,7 +1690,7 @@ loc-111948848efdf201,"Ewell, Epsom",Ewell,South East England,51.341191,-0.250554
 loc-ce93767a9c78a83c,"Falmer, Brighton",Falmer,South East England,50.865299,-0.076314,gb
 loc-bb332e2f4ec75c11,"Fareham, Hampshire",Fareham,South East England,50.851501,-1.17902,gb
 loc-b7246b0c9242853d,"Fareham Common, Fareham",Fareham Common,South East England,50.852137,-1.193255,gb
-loc-97097e4341f237d3,"Farnborough, Hampshire",Farnborough,South East England,51.279337,-0.792424,gb
+loc-97097e4341f237d3,"Farnborough, Hampshire",Farnborough,South East England,51.293999,-0.754624,gb
 loc-3793947a0361435b,"Fetcham, Leatherhead",Fetcham,South East England,51.301474,-0.339243,gb
 loc-d0eed3dd47932992,"Folkestone, Kent",Folkestone,South East England,51.078701,1.17409,gb
 loc-2e9e2452844eefa0,"Frimley, Camberley",Frimley,South East England,51.3134,-0.737861,gb

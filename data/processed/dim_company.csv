@@ -480,13 +480,11 @@ co-d9308f3f77f28c9d,BAHAG AG,True,de
 co-7da3a7839d2e358e,BANKPOWER Personaldienstleistungen,True,de
 co-8c4fda4b2b7ebf07,BAUAKADEMIE Unternehmensgruppe GmbH,True,de
 co-dd23c3802a3a4d05,BAUER Maschinen GmbH,True,de
-co-3676693df403073c,BAUHAUS,True,de
 co-73fab6c44fbeaac6,BAYARD GmbH,True,de
 co-00af1cc69f53d514,BBC Cellpack GmbH,True,de
 co-602d97c2f3498f14,BBHT Beratungsgesellschaft mbH & Co. KG,True,de
 co-de74f12c567e6e0d,BBU Verband Berlin-Brandenburgischer Wohnungsunternehmen e. V.,True,de
 co-e43ef27cf82e625a,BBU Verband Berlin-Brandenburgischer Wohnungsunternehmen e.V.,True,de
-co-92bbb736318c5a00,BENNET Consulting,True,de
 co-ad1b0008a30ac4a4,BERG Personalmanagement GmbH,True,de
 co-8512ae73cae019d4,BEW Berliner Energie und Wärme GmbH,True,de
 co-519e591fcbb9adde,BGS Solutions GmbH,True,de
@@ -517,6 +515,7 @@ co-d8a7dccb8a53b4b6,Barilla,True,de
 co-b1e088b783b560e8,BarmeniaGothaer AG,True,de
 co-3336f14928afa48d,Basler AG,True,de
 co-ef5da07afa5fcf8f,Baugewerbe/-industrie Karriere,True,de
+co-3676693df403073c,Bauhaus,True,de
 co-71fb79e373886cda,Bausparkasse Schwäbisch Hall,True,de
 co-0b1237d5ba3f6bd3,Bausparkasse Schwäbisch Hall AG,True,de
 co-e34eeac56250e580,BayWa,True,de
@@ -527,6 +526,7 @@ co-80bc59a06c1980a2,Bayerisches Landesamt für Statistik,True,de
 co-600683a7cb74003a,Bechtle,True,de
 co-fc1cc58b0c4a279a,Bechtle AG,True,de
 co-9c6241c4dba91aa6,BellandVision GmbH,True,de
+co-92bbb736318c5a00,Bennet Consulting,True,de
 co-7f553ab2b733fe65,Berenberg,True,de
 co-d57ef06927f3cc9c,Berentzen-Gruppe AG,True,de
 co-a622457fcb166a6b,Berghof,True,de
@@ -1357,6 +1357,7 @@ co-f7a61f6b56361d0b,SVA System Vertrieb Alexander,True,de
 co-c2f4c02453d79715,SYNERGIE Personal Deutschland GmbH,True,de
 co-26b80acf96f93dfa,SYNERGIE Personal Solutions,True,de
 co-c4f6b5e7f14540e6,SYNLAB International,True,de
+co-ef2252769edda112,Safran,True,de
 co-8ac9afb48dd41d3e,Salon Hagel GmbH,True,de
 co-ce223afda6016452,Samsung,True,de
 co-059750b246156461,Sana Kliniken,True,de
@@ -1453,6 +1454,7 @@ co-1d79e455fee6c161,TARGOBANK,True,de
 co-3360a370e0192598,TARGOBANK AG,True,de
 co-b4d6f802c4f62ba0,TAS ToolBox,True,de
 co-9b2f0218c1abc03b,TAS ToolBox GmbH,True,de
+co-71126e1870615b8a,TCHIBO GmbH,True,de
 co-b5a303e3f4535569,TECHLISTER GmbH,True,de
 co-771c24b05ec12536,TECVIA GmbH,True,de
 co-f979ec5cc9fa58eb,TELUS Digital,True,de
@@ -1465,7 +1467,6 @@ co-0aee57176f1384ca,TP Germany,True,de
 co-8533f78c50b909ad,TTI,True,de
 co-bfefa5bd0c63c861,TUI Cruises GmbH,True,de
 co-090f1aa845dbb005,TalentExpress GmbH,True,de
-co-71126e1870615b8a,Tchibo GmbH,True,de
 co-c235136d232fef36,TechBiz Global GmbH,True,de
 co-2801524195dbbd5d,TechMinds GmbH,True,de
 co-bad250a08972ea56,Techem,True,de
@@ -1741,6 +1742,7 @@ co-86b5c71cacac18ce,muli cycles,True,de
 co-4bcbebf6e7e53504,n8n,True,de
 co-c35f6314b01f20bb,node.energy GmbH,True,de
 co-aefa72cc4c9e55ac,on-geo,True,de
+co-3d503931c8a6a3d4,opta data Gruppe,True,de
 co-f3ab1333e56b75f6,parasus GmbH,True,de
 co-9a557324ab440107,parcIT,True,de
 co-245121f1f873d2df,people to business GmbH,True,de
@@ -2003,6 +2005,7 @@ co-e980e24b781ecefc,BBVA Research,True,es
 co-6971e16f60136faa,BERNESLAI HOMES,True,es
 co-741008130690a9f4,BETWEEN Group,True,es
 co-19c40db003f14148,BME | Bolsas y Mercados Españoles,True,es
+co-200ef2a3340f094b,BNP PARIBAS España,True,es
 co-29e480f9c8c9fcec,BNP Paribas,True,es
 co-65852472e0740acc,BNP Paribas Personal Finance,True,es
 co-2f84e82b0801c51e,BTS,True,es
@@ -2049,7 +2052,6 @@ co-2fd299ec91a2319f,Bluecrux,True,es
 co-71c30f841ae35590,"Bluetab, an IBM Company",True,es
 co-bab56a0924c880e1,Bme Spain,True,es
 co-960d115b89f06b78,Bnb Bank,True,es
-co-200ef2a3340f094b,Bnp Paribas España,True,es
 co-387fe5ac4eb31a43,BoF Careers,True,es
 co-464c2bfac489ea80,Boehringer Ingelheim,True,es
 co-1de968e8effd2c6f,"Boehringer Ingelheim Pharmaceuticals, Inc.",True,es
@@ -2945,6 +2947,7 @@ co-cd23b1e9c02a1ecb,RES,True,es
 co-f6b357783a2ecd98,RGP,True,es
 co-1533259652079c30,RJC Group,True,es
 co-6c21ab0cd3f66798,RM TRADE SAU,True,es
+co-ae1beaa17dc171b1,ROINTE,True,es
 co-4dbaf5e65ab498ed,Radiometer,True,es
 co-ae120013e3635cd7,Radisson Hotel Group,True,es
 co-a9ff2d9e95667e30,Randstad Digital España,True,es
@@ -3444,6 +3447,7 @@ co-a48bb79cd7ecca09,AESN Limited,True,gb
 co-2a949502e8087562,AFH Financial Group,True,gb
 co-c0f5dbebdc071998,AGF,True,gb
 co-60109568a3c351bc,AGILICO WORKPLACE TECHNOLOGY LIMITED,True,gb
+co-7bfb5c06152fae4f,AGS Airports,True,gb
 co-a4f8fb974f26b6c6,AIG Insurance,True,gb
 co-02065d18935560da,AIMCo,True,gb
 co-007ee62482d26c15,AJ BELL BUSINESS SOLUTIONS LIMITED,True,gb
@@ -3938,6 +3942,7 @@ co-98b222bdcfe9a90e,Celltrion Group,True,gb
 co-d57ca89cbc6faa3d,Cencora,True,gb
 co-cdf98994d18e3544,Centellic,True,gb
 co-0b30e027cd0fc956,Centene,True,gb
+co-4b302d75d42291ce,Centene Management Company LLC,True,gb
 co-91eda0c6f5b79b87,Center Parcs,True,gb
 co-165f6974f7b0962d,CenterParcs,True,gb
 co-5faa6a88104a7910,Centorrino Technologies,True,gb
@@ -4474,6 +4479,7 @@ co-06c7d4b73ab6f29e,GBR Group Ltd,True,gb
 co-091eb59c261c4228,GBST,True,gb
 co-5b358887fdb0bdfb,GCS,True,gb
 co-3c984cc603147961,GCS Associates,True,gb
+co-bd90eb26a837f6dd,"GD Information Technology, Inc.",True,gb
 co-7cad57e84483cb9a,GDIT,True,gb
 co-2f38d98b259fbba9,GE Aerospace,True,gb
 co-287d233ecfeb2552,GE Vernova,True,gb
@@ -5479,6 +5485,7 @@ co-740c3e8f2341a504,Pertemps Ltd,True,gb
 co-16fbd150af7a4a66,Pertemps Plymouth,True,gb
 co-80054a3d0658e314,Pertemps Specialist Division,True,gb
 co-03c4af5ef8ff0659,Pertemps Thames Water,True,gb
+co-fd6f15c4898646fb,Petroineos Trading Limited,True,gb
 co-b9be47757fcfff23,Pets at Home,True,gb
 co-d9415de3f18da5a7,Pharmaceutical Strategies Group,True,gb
 co-692232a511a9b1a7,Pharos Resource Partners Ltd,True,gb
