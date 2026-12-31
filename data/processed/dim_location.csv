@@ -83,6 +83,7 @@ loc-f7cfe1f749b412e4,"Bioggio, Lugano",Bioggio,Kanton Tessin,46.015093,8.907052,
 loc-4419144bfae2b032,"Chiasso, Mendrisio",Chiasso,Kanton Tessin,45.834287,9.029718,ch
 loc-800ad308d63665e6,"Kanton Tessin, Schweiz",Kanton Tessin,Kanton Tessin,,,ch
 loc-5a80926f8dfdc20c,Lugano,Lugano,Kanton Tessin,46.003591,8.953397,ch
+loc-929c87d392f47127,"Mezzovico-Vira, Lugano",Mezzovico-Vira,Kanton Tessin,46.094251,8.928586,ch
 loc-4c12ed056e4af25a,"Paradiso, Lugano",Paradiso,Kanton Tessin,45.987488,8.945398,ch
 loc-4472435923e3a099,"Tenero-Contra, Locarno",Tenero-Contra,Kanton Tessin,46.17744,8.850222,ch
 loc-a851d7e169ca3cad,Arbon,Arbon,Kanton Thurgau,47.515064,9.436832,ch
@@ -211,6 +212,7 @@ loc-4190222b9091a621,"Lörrach, Lörrach (Kreis)",Lörrach,Baden-Württemberg,47
 loc-45f0fd3b9425da05,"Mannheim, Baden-Württemberg",Mannheim,Baden-Württemberg,49.496025,8.491505,de
 loc-5971784400b4b4a4,"Metzingen, Reutlingen (Kreis)",Metzingen,Baden-Württemberg,48.53647,9.28507,de
 loc-2c441b51c3c54ec2,"Mitte, Stuttgart",Mitte,Baden-Württemberg,48.77713,9.18071,de
+loc-6f7d2c9e3d424f7c,"Möhringen, Stuttgart",Möhringen,Baden-Württemberg,48.72881,9.15038,de
 loc-454db63114495ca3,"Mössingen, Tübingen (Kreis)",Mössingen,Baden-Württemberg,48.40473,9.0524,de
 loc-04b3968edb03ed3f,"Neckarsulm, Heilbronn (Kreis)",Neckarsulm,Baden-Württemberg,49.18975,9.2274,de
 loc-118ab758de7ac15e,"Neuostheim, Mannheim",Neuostheim,Baden-Württemberg,49.46856,8.50014,de
@@ -521,6 +523,7 @@ loc-4a3c2492e6c27fb1,"Haren (Ems), Emsland (Kreis)",Haren (Ems),Niedersachsen,52
 loc-027d06fae9cf61a0,"Haselünne, Emsland (Kreis)",Haselünne,Niedersachsen,52.67418,7.48365,de
 loc-4fe645d81543d8de,"Hellern, Osnabrück",Hellern,Niedersachsen,52.25485,7.9902,de
 loc-0eb88d12ffbd1cb9,"Hemmingen, Region Hannover (Kreis)",Hemmingen,Niedersachsen,52.31405,9.72278,de
+loc-7665a1553cc8a515,"Hoya, Nienburg (Kreis)",Hoya,Niedersachsen,52.80645,9.13596,de
 loc-08f28c1ecc578341,"Innenstadt, Aurich",Innenstadt,Niedersachsen,53.46707,7.48029,de
 loc-f521ac3a8b135326,"Innenstadt, Braunschweig",Innenstadt,Niedersachsen,52.2652,10.52228,de
 loc-82f77d96c94844b0,"Isernhagen-Süd, Hannover",Isernhagen-Süd,Niedersachsen,52.47635,9.79751,de
@@ -1635,7 +1638,7 @@ loc-1d31e0bb2f89d9d5,"Blackwater, Camberley",Blackwater,South East England,51.33
 loc-7fac08ad8732a814,"Bluewater, Greenhithe",Bluewater,South East England,51.447325,0.276396,gb
 loc-eb838eccd9085326,"Bobbing, Sittingbourne",Bobbing,South East England,51.352533,0.715736,gb
 loc-ada834c119d3e9aa,"Bodicote, Banbury",Bodicote,South East England,52.062235,-1.341226,gb
-loc-23a1d7e772639a38,"Botley, Oxford",Botley,South East England,51.753658,-1.295228,gb
+loc-23a1d7e772639a38,"Botley, Oxford",Botley,South East England,51.754028,-1.293976,gb
 loc-b5b0aeec8dcbd03a,"Bourne End, Buckinghamshire",Bourne End,South East England,51.574902,-0.709768,gb
 loc-8f671b22c63dd32b,"Boxford, Newbury",Boxford,South East England,51.445578,-1.377547,gb
 loc-92206410fa339829,"Bracknell, Berkshire",Bracknell,South East England,51.417,-0.746479,gb
