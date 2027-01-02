@@ -142,6 +142,7 @@ loc-e81b5fe7ffa508f6,Schweiz,,,46.206338,6.146335,ch
 loc-a1fa94b04bcef335,"Aalen, Ostalbkreis",Aalen,Baden-Württemberg,48.85489,10.10995,de
 loc-8461d0fe7c546bcf,"Achalm, Reutlingen",Achalm,Baden-Württemberg,48.49388,9.24135,de
 loc-81ffadeecebc4ab6,"Achern, Ortenaukreis",Achern,Baden-Württemberg,48.63176,8.07465,de
+loc-ec3cafd906d69b2e,"Albstadt, Zollernalbkreis",Albstadt,Baden-Württemberg,48.239986,8.979502,de
 loc-e24b48442e2958c4,"Altstadt, Heidelberg",Altstadt,Baden-Württemberg,49.3936,8.73075,de
 loc-99209a6684dcf66e,"Bad Buchau, Biberach (Kreis)",Bad Buchau,Baden-Württemberg,48.02833,9.59342,de
 loc-c44f42d4aeaa9f3f,"Bad Cannstatt, Stuttgart",Bad Cannstatt,Baden-Württemberg,48.80499,9.21546,de
@@ -150,6 +151,7 @@ loc-3b443198856670a7,"Bad Saulgau, Sigmaringen (Kreis)",Bad Saulgau,Baden-Württ
 loc-6f8fda82550cf031,"Bad Schussenried, Biberach (Kreis)",Bad Schussenried,Baden-Württemberg,48.00484,9.65972,de
 loc-f45c99e8b958f901,"Baden-Baden, Baden-Württemberg",Baden-Baden,Baden-Württemberg,48.754667,8.235274,de
 loc-cac98c356bb150b2,"Balg, Baden-Baden",Balg,Baden-Württemberg,48.79007,8.22763,de
+loc-6c88a10efdf24530,"Beiertheim-Bulach, Karlsruhe",Beiertheim-Bulach,Baden-Württemberg,48.98773,8.38083,de
 loc-549686085eb06007,"Bergheim, Heidelberg",Bergheim,Baden-Württemberg,49.40574,8.68437,de
 loc-3feeb09cb2884d7f,"Betzenhausen, Freiburg im Breisgau",Betzenhausen,Baden-Württemberg,48.01513,7.82367,de
 loc-b8c6d8954dd0e8c0,"Biberach, Heilbronn",Biberach,Baden-Württemberg,49.19277,9.14146,de
@@ -170,6 +172,7 @@ loc-2918ea80cbcaa144,"Dagersheim, Böblingen",Dagersheim,Baden-Württemberg,48.6
 loc-662c7d3abbc4baa1,"Degerloch, Stuttgart",Degerloch,Baden-Württemberg,48.74475,9.16896,de
 loc-0cfdc1b6deb54eef,"Durlach, Karlsruhe",Durlach,Baden-Württemberg,49.00018,8.47624,de
 loc-c9910b194ea68677,"Dürrlewang, Stuttgart",Dürrlewang,Baden-Württemberg,48.71937,9.11792,de
+loc-efa07acb65dfd0d6,"Ebingen, Albstadt",Ebingen,Baden-Württemberg,48.2134,9.02406,de
 loc-a925c6126d9283ee,"Eggenstein-Leopoldshafen, Karlsruhe (Kreis)",Eggenstein-Leopoldshafen,Baden-Württemberg,49.09022,8.42763,de
 loc-046e03851206f450,"Eglosheim, Ludwigsburg",Eglosheim,Baden-Württemberg,48.90555,9.17494,de
 loc-37a895a928246c12,"Ehingen (Donau), Alb-Donau-Kreis",Ehingen (Donau),Baden-Württemberg,48.28207,9.72719,de
@@ -219,12 +222,13 @@ loc-04b3968edb03ed3f,"Neckarsulm, Heilbronn (Kreis)",Neckarsulm,Baden-Württembe
 loc-118ab758de7ac15e,"Neuostheim, Mannheim",Neuostheim,Baden-Württemberg,49.46856,8.50014,de
 loc-c68b75704f7d151f,"Offenburg, Ortenaukreis",Offenburg,Baden-Württemberg,48.42392,7.94837,de
 loc-619fe88cc3734319,"Pforzheim, Baden-Württemberg",Pforzheim,Baden-Württemberg,48.883606,8.697363,de
+loc-940098d29b0cd448,"Pliensauvorstadt, Esslingen am Neckar",Pliensauvorstadt,Baden-Württemberg,48.73986,9.30568,de
 loc-742904f38c63d4b5,"Rastatt, Rastatt (Kreis)",Rastatt,Baden-Württemberg,48.85746,8.20168,de
 loc-c9f84b339f2f015b,"Reutlingen, Reutlingen (Kreis)",Reutlingen,Baden-Württemberg,48.506053,9.202888,de
 loc-5c40a4c04f0d5d81,"Rhein-Neckar-Kreis, Baden-Württemberg",Rhein-Neckar-Kreis,Baden-Württemberg,,,de
 loc-8e8e392ee5425e02,"Rheinau, Mannheim",Rheinau,Baden-Württemberg,49.43332,8.52741,de
 loc-c9a7e183dcb033b2,"Rheinmünster, Rastatt (Kreis)",Rheinmünster,Baden-Württemberg,48.74656,8.04618,de
-loc-5c54b56c014ac059,"Schmiden, Fellbach",Schmiden,Baden-Württemberg,48.82807,9.26652,de
+loc-5c54b56c014ac059,"Schmiden, Fellbach",Schmiden,Baden-Württemberg,48.80923,9.27429,de
 loc-82117e440706a269,"Schramberg, Rottweil (Kreis)",Schramberg,Baden-Württemberg,48.206785,8.36941,de
 loc-5ac7c4972fb7884f,"Schwäbisch Hall, Schwäbisch Hall (Kreis)",Schwäbisch Hall,Baden-Württemberg,49.11098,9.74079,de
 loc-50b407c6e1c5f0d3,"Sindelfingen, Böblingen (Kreis)",Sindelfingen,Baden-Württemberg,48.720071,9.026231,de
@@ -237,6 +241,8 @@ loc-f0d6831e93eba030,"Todtnau, Lörrach (Kreis)",Todtnau,Baden-Württemberg,47.8
 loc-e4d578d5f8fd9807,"Tumringen, Lörrach",Tumringen,Baden-Württemberg,47.62711,7.65565,de
 loc-10d8d549286b1d68,"Tübingen, Tübingen (Kreis)",Tübingen,Baden-Württemberg,48.516993,9.038559,de
 loc-da065b0c16d5669e,"Ulm, Baden-Württemberg",Ulm,Baden-Württemberg,48.383137,9.856945,de
+loc-25c39184d4e388bd,"Villingen, Villingen-Schwenningen",Villingen,Baden-Württemberg,48.05571,8.44495,de
+loc-cb1a1c183d6d1951,"Villingen-Schwenningen, Schwarzwald-Baar-Kreis",Villingen-Schwenningen,Baden-Württemberg,48.051558,8.481195,de
 loc-28d61fadf7a0c7d4,"Waldshut-Tiengen, Waldshut (Kreis)",Waldshut-Tiengen,Baden-Württemberg,47.6383,8.28431,de
 loc-f8091ac3fd7ba6cd,"Walldorf, Rhein-Neckar-Kreis",Walldorf,Baden-Württemberg,49.30315,8.64276,de
 loc-3c75c7c2da6f49bb,"Wasseralfingen, Aalen",Wasseralfingen,Baden-Württemberg,48.83597,10.08991,de
@@ -335,6 +341,7 @@ loc-7f011d422f92c3bf,"Nürnberg, Bayern",Nürnberg,Bayern,49.443967,11.083642,de
 loc-291ed37c69582559,"Obergiesing, München",Obergiesing,Bayern,48.10471,11.58933,de
 loc-d2a2dfdc1ef22191,"Oberhausen, Weilheim-Schongau (Kreis)",Oberhausen,Bayern,47.77625,11.12773,de
 loc-111a3adf6e672262,"Otterfing, Miesbach (Kreis)",Otterfing,Bayern,47.90861,11.67583,de
+loc-6376ce4da55ec78d,"Passau, Passau (Kreis)",Passau,Bayern,48.578446,13.43091,de
 loc-bcb61c8b4a193b31,"Pegnitz, Bayreuth (Kreis)",Pegnitz,Bayern,49.7566,11.54102,de
 loc-f96b232ffb0bdca3,"Penzberg, Weilheim-Schongau (Kreis)",Penzberg,Bayern,47.75261,11.3775,de
 loc-2ba53ab8381329ac,"Planegg, München (Kreis)",Planegg,Bayern,48.10315,11.42153,de
@@ -504,6 +511,7 @@ loc-07528db06300e3cb,"Altenmelle, Melle",Altenmelle,Niedersachsen,52.18836,8.337
 loc-b7eff875725c5561,"Aurich, Aurich (Kreis)",Aurich,Niedersachsen,53.483854,7.5146,de
 loc-8bffd21cd6ddafc7,"Bad Essen, Osnabrück (Kreis)",Bad Essen,Niedersachsen,52.31968,8.34222,de
 loc-bccd8988fadc28b4,"Bant, Wilhelmshaven",Bant,Niedersachsen,53.52022,8.09062,de
+loc-7e4f4b77bcab2974,"Barum, Salzgitter",Barum,Niedersachsen,52.12168,10.41909,de
 loc-5368c3e2a4ae65d2,"Bemerode, Hannover",Bemerode,Niedersachsen,52.34613,9.82666,de
 loc-b761c9450cc35d97,"Bloherfelde, Oldenburg",Bloherfelde,Niedersachsen,53.14036,8.14601,de
 loc-24a42dd25e9e12ad,"Braunschweig, Niedersachsen",Braunschweig,Niedersachsen,52.263026,10.517347,de
@@ -512,9 +520,11 @@ loc-229cef52308d97b6,"Burgwedel, Region Hannover (Kreis)",Burgwedel,Niedersachse
 loc-be29cf95861899be,"Cuxhaven, Cuxhaven (Kreis)",Cuxhaven,Niedersachsen,53.84785,8.700295,de
 loc-775de4b378760bad,"Delmenhorst, Niedersachsen",Delmenhorst,Niedersachsen,53.053321,8.650058,de
 loc-291172b039cdf3a4,"Dorum, Cuxhaven (Kreis)",Dorum,Niedersachsen,53.68719,8.56512,de
+loc-0260f36f5470eec0,"Eichelkamp, Wolfsburg",Eichelkamp,Niedersachsen,52.41001,10.76094,de
 loc-68cc8a3ff120993e,"Einbeck, Northeim (Kreis)",Einbeck,Niedersachsen,51.81648,9.86732,de
 loc-eda71ac961d97e0f,"Freiburg (Elbe), Stade (Kreis)",Freiburg (Elbe),Niedersachsen,53.82393,9.2879,de
 loc-953e4126b98c7b35,"Gartlage, Osnabrück",Gartlage,Niedersachsen,52.29175,8.06871,de
+loc-9b6afa1269aebff7,"Gifhorn, Gifhorn (Kreis)",Gifhorn,Niedersachsen,52.48539,10.54704,de
 loc-993ddd2160e78ce7,"Groden, Cuxhaven",Groden,Niedersachsen,53.84076,8.72776,de
 loc-5edfd28127f9edfd,"Groß Buchholz, Hannover",Groß Buchholz,Niedersachsen,52.3917,9.80457,de
 loc-3a889c59d55949cf,"Göttingen (Kreis), Niedersachsen",Göttingen (Kreis),Niedersachsen,51.533161,10.004526,de
@@ -524,6 +534,7 @@ loc-4a3c2492e6c27fb1,"Haren (Ems), Emsland (Kreis)",Haren (Ems),Niedersachsen,52
 loc-027d06fae9cf61a0,"Haselünne, Emsland (Kreis)",Haselünne,Niedersachsen,52.67418,7.48365,de
 loc-4fe645d81543d8de,"Hellern, Osnabrück",Hellern,Niedersachsen,52.25485,7.9902,de
 loc-0eb88d12ffbd1cb9,"Hemmingen, Region Hannover (Kreis)",Hemmingen,Niedersachsen,52.31405,9.72278,de
+loc-58f3b3c9510b6c37,"Hohenkörben, Nordhorn",Hohenkörben,Niedersachsen,52.50922,7.08321,de
 loc-7665a1553cc8a515,"Hoya, Nienburg (Kreis)",Hoya,Niedersachsen,52.80645,9.13596,de
 loc-08f28c1ecc578341,"Innenstadt, Aurich",Innenstadt,Niedersachsen,53.46707,7.48029,de
 loc-f521ac3a8b135326,"Innenstadt, Braunschweig",Innenstadt,Niedersachsen,52.2652,10.52228,de
@@ -538,6 +549,7 @@ loc-b9dff765ad5d579f,"Marl, Diepholz (Kreis)",Marl,Niedersachsen,52.48477,8.3665
 loc-3581580a7c251213,"Melle, Osnabrück (Kreis)",Melle,Niedersachsen,52.198822,8.385976,de
 loc-78ea90ff6aa7ab22,"Mitte, Hannover",Mitte,Niedersachsen,52.37685,9.7368,de
 loc-35cd28b954bdc50a,"Mühlenberg, Hannover",Mühlenberg,Niedersachsen,52.34589,9.68893,de
+loc-5882fc3ba1d272f8,"Nordhorn, Grafschaft Bentheim (Kreis)",Nordhorn,Niedersachsen,52.50922,7.08321,de
 loc-a1419e069ea8f1d1,"Oldenburg (Kreis), Niedersachsen",Oldenburg (Kreis),Niedersachsen,,,de
 loc-4bcca900ef6dd364,"Osnabrück, Osnabrück (Kreis)",Osnabrück,Niedersachsen,52.274227,8.055137,de
 loc-e236df3262066912,"Osnabrück (Kreis), Niedersachsen",Osnabrück (Kreis),Niedersachsen,52.388866,7.995761,de
@@ -556,12 +568,14 @@ loc-122973b94c0923d6,"Wolfenbüttel, Wolfenbüttel (Kreis)",Wolfenbüttel,Nieder
 loc-cafcbe287f436a9b,"Wolfsburg, Niedersachsen",Wolfsburg,Niedersachsen,52.41453,10.786696,de
 loc-91b11aa5daa7cc03,"Aachen, Aachen (Kreis)",Aachen,Nordrhein-Westfalen,50.773914,6.089788,de
 loc-5150eda757b5bc64,"Ahlen, Warendorf (Kreis)",Ahlen,Nordrhein-Westfalen,51.76884,7.923134,de
+loc-a830772a4a56ebe4,"Allrath, Grevenbroich",Allrath,Nordrhein-Westfalen,51.06649,6.62869,de
 loc-3a50c85f8bb21186,"Alsdorf, Aachen (Kreis)",Alsdorf,Nordrhein-Westfalen,50.8742,6.16172,de
 loc-2389bdfce9ea57fa,"Altenbochum, Bochum",Altenbochum,Nordrhein-Westfalen,51.47188,7.24666,de
 loc-c0b9547074b59405,"Altendorf, Essen",Altendorf,Nordrhein-Westfalen,51.46121,6.96735,de
 loc-0d10eb5e39b6282a,"Altstadt, Gelsenkirchen",Altstadt,Nordrhein-Westfalen,51.51247,7.09726,de
 loc-7962b5d685e2e8c7,"Altstadt, Düsseldorf",Altstadt,Nordrhein-Westfalen,51.22896,6.77315,de
 loc-c50d42923b4a8096,"Altstadt, Duisburg",Altstadt,Nordrhein-Westfalen,51.43626,6.76373,de
+loc-803c88b485f4bfdc,"Altstadt-Mitte, Oberhausen",Altstadt-Mitte,Nordrhein-Westfalen,51.47339,6.85662,de
 loc-d0a07b34ccba2556,"Altstadt-Nord, Köln",Altstadt-Nord,Nordrhein-Westfalen,50.93917,6.95684,de
 loc-0bb9ca5f518211de,"Altstadt-Süd, Köln",Altstadt-Süd,Nordrhein-Westfalen,50.93355,6.9594,de
 loc-773093de619870f9,"Am Stapp, Dinslaken",Am Stapp,Nordrhein-Westfalen,51.56083,6.69504,de
@@ -570,6 +584,7 @@ loc-cf380a3ee3a29431,"Auerberg, Bonn",Auerberg,Nordrhein-Westfalen,50.75777,7.07
 loc-3be00611e29dcce1,"Bad Godesberg, Bonn",Bad Godesberg,Nordrhein-Westfalen,50.68902,7.14599,de
 loc-14515453a169bd83,"Barbaraviertel, Neuss",Barbaraviertel,Nordrhein-Westfalen,51.21349,6.69279,de
 loc-3c3c6edace49b93d,"Barmen, Wuppertal",Barmen,Nordrhein-Westfalen,51.27066,7.19463,de
+loc-498ca44b32e22736,"Baukau-Ost, Herne",Baukau-Ost,Nordrhein-Westfalen,51.53284,7.04317,de
 loc-f540530592ff7357,"Baukau-West, Herne",Baukau-West,Nordrhein-Westfalen,51.54386,7.21585,de
 loc-7edee55ece00984e,"Bayenthal, Köln",Bayenthal,Nordrhein-Westfalen,50.91237,6.96679,de
 loc-d251c96eb2adf401,"Beckrath, Mönchengladbach",Beckrath,Nordrhein-Westfalen,51.10845,6.3837,de
@@ -642,6 +657,8 @@ loc-693695fac85dc665,"Heerdt, Düsseldorf",Heerdt,Nordrhein-Westfalen,51.23222,6
 loc-4ba88446c9800843,"Heiligenkirchen, Detmold",Heiligenkirchen,Nordrhein-Westfalen,51.90883,8.87193,de
 loc-a66080b5c7bf5e5e,"Herford (Kreis), Nordrhein-Westfalen",Herford (Kreis),Nordrhein-Westfalen,52.173919,8.618683,de
 loc-1eed4e6fd264d76f,"Herne, Nordrhein-Westfalen",Herne,Nordrhein-Westfalen,51.536192,7.197737,de
+loc-cabbe8acc8c9dd9d,"Hervest, Dorsten",Hervest,Nordrhein-Westfalen,51.67304,7.02106,de
+loc-7bfac2d2582b94ff,"Herzogenrath, Aachen (Kreis)",Herzogenrath,Nordrhein-Westfalen,50.8688,6.09671,de
 loc-af393bc8875bb6be,"Hilden, Düsseldorf",Hilden,Nordrhein-Westfalen,51.16672,6.93125,de
 loc-b6ca65cb79aa3176,"Hochschulviertel, Hagen",Hochschulviertel,Nordrhein-Westfalen,51.38077,7.49518,de
 loc-60cf5052dd3facbb,"Holthausen, Hattingen",Holthausen,Nordrhein-Westfalen,51.39329,7.22415,de
@@ -661,6 +678,7 @@ loc-762b3d6b9405de0b,"Köln, Nordrhein-Westfalen",Köln,Nordrhein-Westfalen,50.9
 loc-b71b142675dd0be1,"Königsborn, Unna",Königsborn,Nordrhein-Westfalen,51.53447,7.68588,de
 loc-3610bd7c54e75922,"Küppersteg, Leverkusen",Küppersteg,Nordrhein-Westfalen,51.01614,7.00414,de
 loc-ce86edbee7122d78,"Langenfeld (Rheinland), Mettmann (Kreis)",Langenfeld (Rheinland),Nordrhein-Westfalen,51.10245,6.94712,de
+loc-e209a993e6d83bef,"Langenhorst, Velbert",Langenhorst,Nordrhein-Westfalen,51.35329,7.03498,de
 loc-3ee691ce2fb0897f,"Lennestadt, Olpe (Kreis)",Lennestadt,Nordrhein-Westfalen,51.11967,8.06677,de
 loc-d7293e398f4c358f,"Leverkusen, Nordrhein-Westfalen",Leverkusen,Nordrhein-Westfalen,51.048715,7.007059,de
 loc-918871c9fd457e7e,"Lörick, Düsseldorf",Lörick,Nordrhein-Westfalen,51.24579,6.72238,de
@@ -678,6 +696,7 @@ loc-48233bc9ed563627,"Mönchengladbach, Nordrhein-Westfalen",Mönchengladbach,No
 loc-5b87b72b927e894c,"Mülheim, Köln",Mülheim,Nordrhein-Westfalen,50.96313,7.00488,de
 loc-d3e6c967c2ced1a1,"Mülheim an der Ruhr, Nordrhein-Westfalen",Mülheim an der Ruhr,Nordrhein-Westfalen,51.432764,6.947305,de
 loc-936f3362bc10592e,"Münster, Nordrhein-Westfalen",Münster,Nordrhein-Westfalen,51.955292,7.621504,de
+loc-03ecc40faf8a177c,"Nettetal, Viersen (Kreis)",Nettetal,Nordrhein-Westfalen,51.31208,6.27648,de
 loc-282cf279302a74b6,"Neuss, Rhein-Kreis Neuss",Neuss,Nordrhein-Westfalen,51.175121,6.684807,de
 loc-4c55a3ae36f4b57a,"Niehl, Köln",Niehl,Nordrhein-Westfalen,50.9898,6.96142,de
 loc-bcdd6a37878e288f,"Nordlünen, Lünen",Nordlünen,Nordrhein-Westfalen,51.62931,7.52301,de
@@ -690,6 +709,7 @@ loc-e81583f084799e4f,"Polsum, Marl",Polsum,Nordrhein-Westfalen,51.62574,7.05197,
 loc-6ffbb96ebda6d237,"Pützchen, Bonn",Pützchen,Nordrhein-Westfalen,50.75024,7.15283,de
 loc-7f51438545a8a54c,"Ratingen, Mettmann (Kreis)",Ratingen,Nordrhein-Westfalen,51.311737,6.868113,de
 loc-dfaf1cd9644cb4f4,"Recklinghausen, Recklinghausen (Kreis)",Recklinghausen,Nordrhein-Westfalen,51.597395,7.21614,de
+loc-fa8e2e8071d55a36,"Remscheid, Nordrhein-Westfalen",Remscheid,Nordrhein-Westfalen,51.187748,7.198744,de
 loc-a024fe1b2a80d392,"Rheda-Wiedenbrück, Gütersloh (Kreis)",Rheda-Wiedenbrück,Nordrhein-Westfalen,51.83627,8.31048,de
 loc-a3074014bb7afd4a,"Rhein-Sieg-Kreis, Nordrhein-Westfalen",Rhein-Sieg-Kreis,Nordrhein-Westfalen,,,de
 loc-5e7ccffd077f9dd2,"Rheine, Steinfurt (Kreis)",Rheine,Nordrhein-Westfalen,52.287917,7.433043,de
@@ -698,6 +718,7 @@ loc-56ee941e1466f173,"Rüttenscheid, Essen",Rüttenscheid,Nordrhein-Westfalen,51
 loc-0c6cd450764455c1,"Senne, Bielefeld",Senne,Nordrhein-Westfalen,51.96255,8.55281,de
 loc-78e6fe465c64b026,"Siegburg, Rhein-Sieg-Kreis",Siegburg,Nordrhein-Westfalen,50.77249,7.19069,de
 loc-babc28a31bbb83c0,"Siegen, Siegen-Wittgenstein (Kreis)",Siegen,Nordrhein-Westfalen,50.886993,8.045585,de
+loc-0ce3ac6f9ce75c1f,"Soest, Soest (Kreis)",Soest,Nordrhein-Westfalen,51.57005,8.10829,de
 loc-9ac6d6ede0f3ea09,"Stadt Ascheberg, Münster",Stadt Ascheberg,Nordrhein-Westfalen,51.89167,7.57826,de
 loc-c2bb156e313375e8,"Stadtmitte, Recklinghausen",Stadtmitte,Nordrhein-Westfalen,51.61871,7.19241,de
 loc-3ac5835001b86d77,"Straelen, Kleve (Kreis)",Straelen,Nordrhein-Westfalen,51.44521,6.26844,de
@@ -705,11 +726,14 @@ loc-09272806332844eb,"Strombach, Gummersbach",Strombach,Nordrhein-Westfalen,51.0
 loc-4f588aa00f7e1b18,"Südostviertel, Essen",Südostviertel,Nordrhein-Westfalen,51.45049,7.02843,de
 loc-51276dad79d826ca,"Unna, Unna (Kreis)",Unna,Nordrhein-Westfalen,51.53447,7.68588,de
 loc-26461ef5e7b7948b,"Unterbach, Düsseldorf",Unterbach,Nordrhein-Westfalen,51.20188,6.89704,de
+loc-55da2ae958e02007,"Velbert, Mettmann (Kreis)",Velbert,Nordrhein-Westfalen,51.336182,7.076879,de
 loc-2976fdd74f238918,"Verl, Gütersloh (Kreis)",Verl,Nordrhein-Westfalen,51.88209,8.5107,de
 loc-3fe3cfd081399570,"Walheim, Aachen",Walheim,Nordrhein-Westfalen,50.70724,6.18254,de
 loc-2d932d5096b450a9,"Weeze, Kleve (Kreis)",Weeze,Nordrhein-Westfalen,51.62819,6.20014,de
 loc-571fd2a0a6de37c4,"Wegberg, Heinsberg (Kreis)",Wegberg,Nordrhein-Westfalen,51.14304,6.27878,de
+loc-747a0a9ecaa5a909,"Weidenau, Siegen",Weidenau,Nordrhein-Westfalen,50.89519,8.03896,de
 loc-bc54eaf90ab02c7d,"Wesel, Wesel (Kreis)",Wesel,Nordrhein-Westfalen,51.673777,6.594913,de
+loc-d2572447dbae605d,"West, Remscheid",West,Nordrhein-Westfalen,51.18433,7.18177,de
 loc-7069c32ecc9cb04d,"Wickede, Dortmund",Wickede,Nordrhein-Westfalen,51.53209,7.60902,de
 loc-5cb17580f030dbb1,"Wickede (Ruhr), Soest (Kreis)",Wickede (Ruhr),Nordrhein-Westfalen,51.49406,7.86906,de
 loc-4445a8abe3a5800f,"Wietesch/Schleupe, Rheine",Wietesch/Schleupe,Nordrhein-Westfalen,52.28585,7.42524,de
@@ -732,6 +756,7 @@ loc-7c54eaa5e6e9bbb8,"Gerolstein, Vulkaneifel (Kreis)",Gerolstein,Rheinland-Pfal
 loc-44ee863d72217bd7,"Gonsenheim, Mainz",Gonsenheim,Rheinland-Pfalz,50.00262,8.19851,de
 loc-948f53862ed00804,"Haardt, Neustadt an der Weinstraße",Haardt,Rheinland-Pfalz,49.36603,8.13833,de
 loc-632d80a7360e886d,"Heiligkreuz, Trier",Heiligkreuz,Rheinland-Pfalz,49.74176,6.6454,de
+loc-ce91947df4a9eb87,"Innenstadt, Trier",Innenstadt,Rheinland-Pfalz,49.74673,6.63841,de
 loc-0566a74359a3069d,"Kaiserslautern, Kaiserslautern (Kreis)",Kaiserslautern,Rheinland-Pfalz,49.441814,7.744091,de
 loc-5e8c5ac0dd9e66f1,"Kirchberg (Hunsrück), Rhein-Hunsrück-Kreis",Kirchberg (Hunsrück),Rheinland-Pfalz,49.94302,7.40754,de
 loc-a16301274b639f8f,"Koblenz, Rheinland-Pfalz",Koblenz,Rheinland-Pfalz,50.354959,7.59437,de
@@ -743,6 +768,7 @@ loc-f43d2fc1238234ee,"Mainz, Rheinland-Pfalz",Mainz,Rheinland-Pfalz,49.979007,8.
 loc-2ed4a06677b44ad4,"Mayen, Mayen-Koblenz (Kreis)",Mayen,Rheinland-Pfalz,50.3271,7.22469,de
 loc-b779203d93762c7b,"Mitte, Ludwigshafen am Rhein",Mitte,Rheinland-Pfalz,49.47766,8.43196,de
 loc-255c0d41ff22da20,"Mülheim-Kärlich, Mayen-Koblenz (Kreis)",Mülheim-Kärlich,Rheinland-Pfalz,50.38682,7.49194,de
+loc-779caae953f398db,"Neuhausen, Worms",Neuhausen,Rheinland-Pfalz,49.63573,8.37261,de
 loc-5615591f4bafa0f8,"Neuwied, Neuwied (Kreis)",Neuwied,Rheinland-Pfalz,50.4438,7.475025,de
 loc-82bffdb1acfff157,"Sembach, Kaiserslautern (Kreis)",Sembach,Rheinland-Pfalz,49.51474,7.85428,de
 loc-da27c285a7dffe92,"Speyer, Speyer (Kreis)",Speyer,Rheinland-Pfalz,49.31728,8.43101,de
@@ -753,6 +779,7 @@ loc-8910cbeabbede447,"Bübingen, Saarbrücken",Bübingen,Saarland,49.17851,7.032
 loc-e402a98753390c72,"Illingen, Neunkirchen (Kreis)",Illingen,Saarland,49.37779,7.05016,de
 loc-efea716e2f971fd7,"Malstatt, Saarbrücken",Malstatt,Saarland,49.253,6.96191,de
 loc-130c49ba29f12150,"Merzig, Merzig-Wadern (Kreis)",Merzig,Saarland,49.44205,6.63566,de
+loc-79e61f495fa2d967,"Neunkirchen, Neunkirchen (Kreis)",Neunkirchen,Saarland,49.349949,7.202403,de
 loc-ad4315313ff438f2,"Saarbrücken, Regionalverband Saarbrücken (Kreis)",Saarbrücken,Saarland,49.232146,7.013165,de
 loc-c830d98a79eaf843,"Saarlouis, Saarlouis (Kreis)",Saarlouis,Saarland,49.31568,6.75035,de
 loc-0a2251a501327cfd,"St. Ingbert, Saarpfalz-Kreis",St. Ingbert,Saarland,49.28004,7.11782,de
@@ -778,6 +805,7 @@ loc-dff12ad152bbd02a,"Zwickau, Zwickau (Kreis)",Zwickau,Sachsen,50.721393,12.481
 loc-52efacae80a0ee7f,"Äußere Neustadt, Dresden",Äußere Neustadt,Sachsen,51.07848,13.74739,de
 loc-ed02fe57b28f96a1,"Altstadt, Magdeburg",Altstadt,Sachsen-Anhalt,52.1286,11.63517,de
 loc-d42fa08563b226d8,"Dessau-Roßlau, Sachsen-Anhalt",Dessau-Roßlau,Sachsen-Anhalt,51.84932,12.232203,de
+loc-7e77668786667794,"Halle (Saale), Sachsen-Anhalt",Halle (Saale),Sachsen-Anhalt,51.478828,11.967086,de
 loc-6c9a90fb9570bc34,"Landsberg, Saalekreis",Landsberg,Sachsen-Anhalt,51.44628,12.10747,de
 loc-ab72ef235e69d749,"Lutherstadt Wittenberg, Wittenberg (Kreis)",Lutherstadt Wittenberg,Sachsen-Anhalt,51.883272,12.642533,de
 loc-1826a3eeee12c59b,"Magdeburg, Sachsen-Anhalt",Magdeburg,Sachsen-Anhalt,52.125867,11.638721,de
@@ -983,6 +1011,7 @@ loc-1c18b08e33c21a60,"Las Palmas de Gran Canaria, Las Palmas",Las Palmas de Gran
 loc-f5f76876fdd712aa,"San Cristóbal de La Laguna, Santa Cruz de Tenerife",San Cristóbal de La Laguna,Islas Canarias,28.490422,-16.315581,es
 loc-4ab184369690f100,Santa Cruz de Tenerife,Santa Cruz de Tenerife,Islas Canarias,28.462854,-16.247206,es
 loc-8474a1b2061ba959,"Santa Cruz de Tenerife, Islas Canarias",Santa Cruz de Tenerife,Islas Canarias,28.4636,-16.2518,es
+loc-9120dbdced482ae3,"Logroño, La Rioja",Logroño,La Rioja,42.46612,-2.439668,es
 loc-e1ea59ad262c8e76,Melilla,Melilla,Melilla,35.294786,-2.938784,es
 loc-ec367e04ba185c8c,"Arantzazu, Vizcaya",Arantzazu,País Vasco,43.156885,-2.791277,es
 loc-6aeaa95d358ce07b,"Arrasate/Mondragón, Guipúzcoa",Arrasate/Mondragón,País Vasco,43.065678,-2.490078,es
@@ -1064,7 +1093,7 @@ loc-da270688a8a35501,"Mansfield, Nottinghamshire",Mansfield,East Midlands,53.143
 loc-6010ae9f4f258488,"Mansfield Woodhouse, Mansfield",Mansfield Woodhouse,East Midlands,53.144079,-1.197067,gb
 loc-b7d9703210389521,"Marehay, Ripley",Marehay,East Midlands,53.032398,-1.40674,gb
 loc-94284ac2a634d53c,"Netherfield, Nottingham",Netherfield,East Midlands,52.956763,-1.0798,gb
-loc-89132046a853583d,"New Ollerton, Newark",New Ollerton,East Midlands,53.214001,-1.00655,gb
+loc-89132046a853583d,"New Ollerton, Newark",New Ollerton,East Midlands,53.202058,-1.010569,gb
 loc-b0ddf17f967e4094,"New York, Lincoln",New York,East Midlands,53.080399,-0.138838,gb
 loc-c62ad5bb89a341b9,"Newark, Nottinghamshire",Newark,East Midlands,53.0765,-0.81,gb
 loc-df7bc308dce5641f,"Newnham, Daventry",Newnham,East Midlands,52.242083,-1.145641,gb
@@ -1227,7 +1256,7 @@ loc-2f54b422c437d84f,"Archway, North London",Archway,London,51.573531,-0.140839,
 loc-f577a323ae876739,"Bankside, South East London",Bankside,London,51.506744,-0.094911,gb
 loc-bf7409043cc58cf6,"Barbican, Central London",Barbican,London,51.516721,-0.09277,gb
 loc-c4dc9ea003284fba,"Barn Hill, North West London",Barn Hill,London,51.557909,-0.283515,gb
-loc-02e399885fc88f3c,"Beddington, Croydon",Beddington,London,51.375209,-0.094945,gb
+loc-02e399885fc88f3c,"Beddington, Croydon",Beddington,London,51.371444,-0.101222,gb
 loc-5421b4c5037ec16f,"Bedfont, Feltham",Bedfont,London,51.448426,-0.412381,gb
 loc-bf068b15940f8421,"Belmont, Sutton",Belmont,London,51.361627,-0.194738,gb
 loc-a1bd6cd799989c26,"Bermondsey, South East London",Bermondsey,London,51.498534,-0.074593,gb
@@ -1299,7 +1328,7 @@ loc-7068b6b558197a22,"Lea Bridge, East London",Lea Bridge,London,51.569302,-0.02
 loc-2e52c7f8c9afcb91,"Leamouth, East London",Leamouth,London,51.501571,0.005531,gb
 loc-87571b25a7a8f720,"Lewisham, South East London",Lewisham,London,51.457447,-0.013159,gb
 loc-5ab3922e0812c356,"Leyton, East London",Leyton,London,51.560212,-0.011886,gb
-loc-6832699ee5d1be26,"Liverpool Street, Central London",Liverpool Street,London,51.517617,-0.087798,gb
+loc-6832699ee5d1be26,"Liverpool Street, Central London",Liverpool Street,London,51.515078,-0.082082,gb
 loc-a297889e3d16bdb9,"London, UK",London,London,51.503378,-0.139134,gb
 loc-e974f06a5ee98bc7,"London Fields, East London",London Fields,London,51.5355,-0.060243,gb
 loc-622a664352096c66,"Marylebone, North West London",Marylebone,London,51.521209,-0.15998,gb
@@ -1428,7 +1457,7 @@ loc-6e0efd48eed25ff5,"Cheadle, Greater Manchester",Cheadle,North West England,53
 loc-d9a2a7b2a03d1284,"Cheshire, North West England",Cheshire,North West England,53.206334,-2.612653,gb
 loc-b4b9b47ad4e7bc08,"Chester, Cheshire",Chester,North West England,53.191502,-2.89501,gb
 loc-2401ce2633da01d3,"Chorley, Lancashire",Chorley,North West England,53.652699,-2.63241,gb
-loc-11969d72efcafc07,"Chorlton Cum Hardy, Manchester",Chorlton Cum Hardy,North West England,53.425428,-2.25737,gb
+loc-11969d72efcafc07,"Chorlton Cum Hardy, Manchester",Chorlton Cum Hardy,North West England,53.425215,-2.260062,gb
 loc-82c902704fbc8fd4,"Civic Centre, Wythenshawe",Civic Centre,North West England,53.382159,-2.260386,gb
 loc-b754f548e059dda9,"Clitheroe, Lancashire",Clitheroe,North West England,53.872799,-2.39072,gb
 loc-f3322e9dc0a702e5,"Collyhurst, Manchester",Collyhurst,North West England,53.48475,-2.232111,gb
@@ -1560,6 +1589,7 @@ loc-cda98908c909fa14,"Saintfield, Ballynahinch",Saintfield,Northern Ireland,54.4
 loc-d47b1e2fad2636cf,"Stranmillis, Belfast",Stranmillis,Northern Ireland,54.586701,-5.945023,gb
 loc-454c27f50383003e,"Sydenham, Belfast",Sydenham,Northern Ireland,54.607992,-5.886176,gb
 loc-c34632c894bb2ea7,"The Collon, Londonderry",The Collon,Northern Ireland,55.004128,-7.321413,gb
+loc-2738791c4aecfd22,"Tullaghgarley, Ballymena",Tullaghgarley,Northern Ireland,54.863635,-6.284865,gb
 loc-beca7e1bbf179d70,"Tullyhogue, Cookstown",Tullyhogue,Northern Ireland,54.684758,-6.749514,gb
 loc-428ede14e08cdd0e,"Tullynagee, Comber",Tullynagee,Northern Ireland,54.570952,-5.707663,gb
 loc-c42e2a68dde0ee43,"Umgola, Armagh",Umgola,Northern Ireland,54.348303,-6.653864,gb
